@@ -8,7 +8,7 @@ name: Rebuild master chronology
 #
 # Fail-safe by construction: build-chronology.js throws on any project fetch
 # failure, so a partial aggregation is never committed — the page either
-# covers all nine projects or this run turns red.
+# covers every project or this run turns red.
 #
 # The generated date in the footer/captions moves on every rebuild, so a
 # quiet week still produces a small date-refresh commit. That is intentional:
@@ -42,6 +42,9 @@ jobs:
         run: |
           node build-chronology.js
           node build-index.js
+
+      - name: Check the rebuilt pages
+        run: node --test
 
       - name: Commit and push if anything changed
         run: |
