@@ -21,7 +21,7 @@
  *
  * URLs (issue #16 / core#9): this repo serves the DOMAIN ROOT, so the locale
  * is the FIRST path segment — /{en,es,pt}/ — and / becomes the redirect stub.
- * Event figures come from chronology/stats.json (written by
+ * Event figures and card dates come from chronology/stats.json (written by
  * build-chronology.js — run that first).
  *
  * Usage: node build-chronology.js && node build-index.js
@@ -95,7 +95,7 @@ const esc = (s) =>
 const NUMBER_WORDS = {
   en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'],
   es: ['cero', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte'],
-  pt: ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezasseis', 'dezassete', 'dezoito', 'dezanove', 'vinte'],
+  pt: ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezesseis', 'dezessete', 'dezoito', 'dezenove', 'vinte'],
 };
 const numberWord = (lang, n) => (NUMBER_WORDS[lang] || NUMBER_WORDS.en)[n] || String(n);
 
@@ -118,67 +118,68 @@ function makeT(lang) {
   return t;
 }
 
-// The four groups and ten cards. Structure (order, colors, hrefs, years)
-// lives here; every visible string routes through t().
+// The groups and their cards. Structure (order, colors, hrefs) lives here;
+// every visible string routes through t(). A card's dates are not written
+// here: they are its dataset's first and last event year, from stats.json.
 const GROUPS = [
   {
     heading: 'The Catholic Church',
     desc: 'Movements, institutions and disputes inside the Catholic Church — traditionalist opposition, charismatic renewal, liberation theology, and the Latin American episcopate they all argue about. Grouped by the institution whose history they belong to, not by any shared position within it.',
     cards: [
-      { id: 'fsspx', cls: 'p-fsspx', years: '1970–present', title: 'Society of Saint Pius X', desc: 'The traditionalist priestly society founded by Marcel Lefebvre and its relationship with the Holy See — from Écône 1988 to the 2026 rupture, with the full episcopal genealogy of the traditionalist lines.' },
-      { id: 'tfp', cls: 'p-tfp', years: '1908–present', title: 'TFP / Plinio Corrêa de Oliveira', desc: "The lay traditionalist movement founded in 1960 — the campaigns, the 1985 CNBB note, the succession dispute, and the two branches of today: the Heralds of the Gospel and the IPCO." },
-      { id: 'rcc', cls: 'p-rcc', years: '1967–present', title: 'Catholic Charismatic Renewal', desc: "The Catholic Charismatic Renewal from the 1967 Duquesne Weekend to CHARIS — with the Brazilian movement: Rahm and Dougherty, Canção Nova, Shalom, the CNBB's 1994 guidelines and the media wave." },
-      { id: 'tl', cls: 'p-tl', years: '1960s–present', title: 'Liberation Theology', desc: 'The Latin American theological movement — Medellín, Gutiérrez, the Vatican instructions, the martyrs and the later reception — with a map of where its story happened.' },
-      { id: 'celam', cls: 'p-celam', years: '1955–present', title: 'CELAM', desc: "The Latin American bishops' council as an institution — the five General Conferences (Rio to Aparecida), the assemblies, presidencies and reforms; the interpretation wars live in the TL project." },
-      { id: 'kofc', cls: 'p-kofc', years: '1882–present', title: 'Knights of Columbus', desc: 'The Catholic fraternal benefit society founded in New Haven in 1882 by Bl. Michael McGivney — the Order’s growth and papal relations, and the documented conflict with organized anti-Catholicism in the United States: the fabricated “bogus oath”, the libel trials that answered it, and the Ku Klux Klan of the 1920s.' },
+      { id: 'fsspx', cls: 'p-fsspx', title: 'Society of Saint Pius X', desc: 'The traditionalist priestly society founded by Marcel Lefebvre and its relationship with the Holy See — from Écône 1988 to the 2026 rupture, with the full episcopal genealogy of the traditionalist lines.' },
+      { id: 'tfp', cls: 'p-tfp', title: 'TFP / Plinio Corrêa de Oliveira', desc: "The lay traditionalist movement founded in 1960 — the campaigns, the 1985 CNBB note, the succession dispute, and the two branches of today: the Heralds of the Gospel and the IPCO." },
+      { id: 'rcc', cls: 'p-rcc', title: 'Catholic Charismatic Renewal', desc: "The Catholic Charismatic Renewal from the 1967 Duquesne Weekend to CHARIS — with the Brazilian movement: Rahm and Dougherty, Canção Nova, Shalom, the CNBB's 1994 guidelines and the media wave." },
+      { id: 'tl', cls: 'p-tl', title: 'Liberation Theology', desc: 'The Latin American theological movement — Medellín, Gutiérrez, the Vatican instructions, the martyrs and the later reception — with a map of where its story happened.' },
+      { id: 'celam', cls: 'p-celam', title: 'CELAM', desc: "The Latin American bishops' council as an institution — the five General Conferences (Rio to Aparecida), the assemblies, presidencies and reforms; the interpretation wars live in the TL project." },
+      { id: 'kofc', cls: 'p-kofc', title: 'Knights of Columbus', desc: 'The Catholic fraternal benefit society founded in New Haven in 1882 by Bl. Michael McGivney — the Order’s growth and papal relations, and the documented conflict with organized anti-Catholicism in the United States: the fabricated “bogus oath”, the libel trials that answered it, and the Ku Klux Klan of the 1920s.' },
     ],
   },
   {
     heading: 'The Latin American left',
     desc: 'The regional forums where left-wing parties and politicians of Latin America and the Caribbean meet — two distinct bodies, with different founders, memberships and forms, that are routinely conflated and are documented separately here.',
     cards: [
-      { id: 'fsp', cls: 'p-fsp', years: '1990–present', title: 'Foro de São Paulo', desc: 'The conference of left-wing parties and organizations of Latin America and the Caribbean: every meeting, member parties, presidencies, legislatures and courts — with a year-by-year map of the region.' },
-      { id: 'grupopuebla', cls: 'p-puebla', years: '2019–present', title: 'Grupo de Puebla', desc: 'The progressive forum of individuals founded in Puebla 2019 — encuentros, declarations, CLAJUD — and the documented disambiguation from the Foro de São Paulo, with which it is constantly conflated.' },
+      { id: 'fsp', cls: 'p-fsp', title: 'Foro de São Paulo', desc: 'The conference of left-wing parties and organizations of Latin America and the Caribbean: every meeting, member parties, presidencies, legislatures and courts — with a year-by-year map of the region.' },
+      { id: 'grupopuebla', cls: 'p-puebla', title: 'Grupo de Puebla', desc: 'The progressive forum of individuals founded in Puebla 2019 — encuentros, declarations, CLAJUD — and the documented disambiguation from the Foro de São Paulo, with which it is constantly conflated.' },
     ],
   },
   {
     heading: 'Esoteric and perennialist currents',
     desc: "The Traditionalist School of René Guénon and Frithjof Schuon — a twentieth-century current of ideas about a perennial philosophy, and the initiatic order that grew out of it. These are chronologies of that school's own history, not of the religious traditions its authors wrote about.",
     cards: [
-      { id: 'tariqa', cls: 'p-tariqa', years: '1886–present', title: 'Tariqa Maryamiyya', desc: 'The Sufi order of Frithjof Schuon and the Traditionalist School (Guénon–Schuon perennialism) — and its documented connections to Catholic traditionalism and to Brazil.' },
-      { id: 'perennialism', cls: 'p-peren', years: '1540–present', title: 'Perennialism', desc: "The Traditionalist School as a movement of ideas — Guénon's corpus, the journals, Evola's political adaptation and its receptions, and the academic institutionalization of the perennial philosophy." },
+      { id: 'tariqa', cls: 'p-tariqa', title: 'Tariqa Maryamiyya', desc: 'The Sufi order of Frithjof Schuon and the Traditionalist School (Guénon–Schuon perennialism) — and its documented connections to Catholic traditionalism and to Brazil.' },
+      { id: 'perennialism', cls: 'p-peren', title: 'Perennialism', desc: "The Traditionalist School as a movement of ideas — Guénon's corpus, the journals, Evola's political adaptation and its receptions, and the academic institutionalization of the perennial philosophy." },
     ],
   },
   {
     heading: 'Marian apparitions and the Church\'s judgments',
     desc: "Reported apparitions of the Virgin Mary, and what Church authority actually did about each one. These chronologies record two different kinds of thing and never confuse them: who reported what and when, and which bishop or dicastery ruled and when, citing the act. They do not assert that any apparition took place. Each carries a chart of how far its case got \u2014 local inquiry, the bishop's judgment, referral to Rome \u2014 in which \u201cno ruling found\u201d is kept distinct from \u201cruled against\u201d and from \u201cnever went there\u201d.",
     cards: [
-      { id: 'guadalupe', cls: 'p-guadalupe', years: '1521\u20132025', title: 'Our Lady of Guadalupe', desc: 'The Tepeyac account of 1531 and the documentary record behind it \u2014 Nican Mopohua, the 1556 Bustamante controversy, the 1666 Informaciones \u2014 with the historicity dispute carried as a live disagreement between named scholars, not settled.' },
-      { id: 'gracas', cls: 'p-gracas', years: '1806\u20131947', title: 'Our Lady of Grace — the Miraculous Medal', desc: 'The 1830 Rue du Bac reports and the medal struck from them \u2014 with the attestation chain made explicit: Catherine Labour\u00e9 stayed publicly anonymous for life, and the account reached the Church through her confessor.' },
-      { id: 'lasalette', cls: 'p-lasalette', years: '1826\u20132016', title: 'Our Lady of La Salette', desc: 'The 1846 Alpine apparition, approved by the bishop of Grenoble in 1851 \u2014 and the separate Holy Office condemnations of M\u00e9lanie\'s expanded \u201csecrets\u201d in 1915 and 1923, kept apart from it because they judge a different object.' },
-      { id: 'lourdes', cls: 'p-lourdes', years: '1854\u20132024', title: 'Our Lady of Lourdes', desc: 'The 1858 grotto reports, Bishop Laurence\'s 1862 decree, and the Medical Bureau \u2014 where the datable events are the bishops\u2019 recognition acts for individual cures, and the cure counts are attributed to the Sanctuary that keeps them.' },
-      { id: 'fatima', cls: 'p-fatima', years: '1881\u20132017', title: 'Our Lady of Fátima', desc: 'The 1917 Cova da Iria reports and the 1930 pastoral letter that judged them \u2014 with the anticlerical First Republic before, the memoirs that attest much of it retrospectively, and the Roman acts named for what each actually is.' },
-      { id: 'lagrimas', cls: 'p-lagrimas', years: '1901\u20132023', title: 'Our Lady of Tears', desc: 'The apparitions reported to Am\u00e1lia Aguirre in Campinas around 1929\u201330 \u2014 where no Church judgment on the apparitions has been located, and the recognitions devotional literature reports are recorded as reported, without the documents.' },
-      { id: 'cimbres', cls: 'p-cimbres', years: '1676\u20132026', title: 'Our Lady of Grace of Cimbres', desc: 'The 1936 reports at Cimbres, in Xukuru territory in Pernambuco \u2014 no diocesan ruling from the period has been found, and the diocese\u2019s own 2021 pastoral letter calls itself the Church\u2019s first response.' },
-      { id: 'medjugorje', cls: 'p-medjugorje', years: '1981\u2013present', title: 'Medjugorje', desc: 'The apparitions reported since 1981 and every Church act about them \u2014 the 1991 Zadar \u201cnon constat\u201d, the delivered-but-unpublished Ruini report, and the 2024 nihil obstat whose own text says it does not declare the phenomenon supernatural.' },
-      { id: 'aparecida', cls: 'p-aparecida', years: '1717\u2013present', title: 'Nossa Senhora Aparecida', desc: 'The image found in the Para\u00edba do Sul in 1717 and the honours that followed \u2014 coronation, patronage of Brazil, the basilica \u2014 where the earliest account dates from 1757 and honours are recorded as honours, never as findings.' },
-      { id: 'santos', cls: 'p-santos', years: '1531\u20132017', title: 'Saints', desc: 'The canonization paths of the seers themselves \u2014 Juan Diego, Catherine Labour\u00e9, Bernadette Soubirous, Francisco and Jacinta Marto \u2014 recorded as dated Church judgments about persons, which is not the same as authenticating an apparition.' },
+      { id: 'guadalupe', cls: 'p-guadalupe', title: 'Our Lady of Guadalupe', desc: 'The Tepeyac account of 1531 and the documentary record behind it \u2014 Nican Mopohua, the 1556 Bustamante controversy, the 1666 Informaciones \u2014 with the historicity dispute carried as a live disagreement between named scholars, not settled.' },
+      { id: 'gracas', cls: 'p-gracas', title: 'Our Lady of Grace — the Miraculous Medal', desc: 'The 1830 Rue du Bac reports and the medal struck from them \u2014 with the attestation chain made explicit: Catherine Labour\u00e9 stayed publicly anonymous for life, and the account reached the Church through her confessor.' },
+      { id: 'lasalette', cls: 'p-lasalette', title: 'Our Lady of La Salette', desc: 'The 1846 Alpine apparition, approved by the bishop of Grenoble in 1851 \u2014 and the separate Holy Office condemnations of M\u00e9lanie\'s expanded \u201csecrets\u201d in 1915 and 1923, kept apart from it because they judge a different object.' },
+      { id: 'lourdes', cls: 'p-lourdes', title: 'Our Lady of Lourdes', desc: 'The 1858 grotto reports, Bishop Laurence\'s 1862 decree, and the Medical Bureau \u2014 where the datable events are the bishops\u2019 recognition acts for individual cures, and the cure counts are attributed to the Sanctuary that keeps them.' },
+      { id: 'fatima', cls: 'p-fatima', title: 'Our Lady of Fátima', desc: 'The 1917 Cova da Iria reports and the 1930 pastoral letter that judged them \u2014 with the anticlerical First Republic before, the memoirs that attest much of it retrospectively, and the Roman acts named for what each actually is.' },
+      { id: 'lagrimas', cls: 'p-lagrimas', title: 'Our Lady of Tears', desc: 'The apparitions reported to Am\u00e1lia Aguirre in Campinas around 1929\u201330 \u2014 where no Church judgment on the apparitions has been located, and the recognitions devotional literature reports are recorded as reported, without the documents.' },
+      { id: 'cimbres', cls: 'p-cimbres', title: 'Our Lady of Grace of Cimbres', desc: 'The 1936 reports at Cimbres, in Xukuru territory in Pernambuco \u2014 no diocesan ruling from the period has been found, and the diocese\u2019s own 2021 pastoral letter calls itself the Church\u2019s first response.' },
+      { id: 'medjugorje', cls: 'p-medjugorje', title: 'Medjugorje', desc: 'The apparitions reported since 1981 and every Church act about them \u2014 the 1991 Zadar \u201cnon constat\u201d, the delivered-but-unpublished Ruini report, and the 2024 nihil obstat whose own text says it does not declare the phenomenon supernatural.' },
+      { id: 'aparecida', cls: 'p-aparecida', title: 'Nossa Senhora Aparecida', desc: 'The image found in the Para\u00edba do Sul in 1717 and the honours that followed \u2014 coronation, patronage of Brazil, the basilica \u2014 where the earliest account dates from 1757 and honours are recorded as honours, never as findings.' },
+      { id: 'santos', cls: 'p-santos', title: 'Saints', desc: 'The canonization paths of the seers themselves \u2014 Juan Diego, Catherine Labour\u00e9, Bernadette Soubirous, Francisco and Jacinta Marto \u2014 recorded as dated Church judgments about persons, which is not the same as authenticating an apparition.' },
     ],
   },
   {
     heading: 'Jesus of Nazareth and the relics',
     desc: "The life of Jesus of Nazareth as the Gospels, ancient historians and modern scholars date it, and the objects venerated as his relics — each one's first appearance in the record, the tests run on it, the acts of Church authorities about it, and where it is kept today. As in the apparition chronologies, an act of cult is recorded as what it is, never as a ruling on authenticity.",
     cards: [
-      { id: 'cristo', cls: 'p-cristo', years: '6 BCE–present', title: 'Jesus of Nazareth and the relics', desc: "The life as the sources date it, with every disagreement kept — the birth before 4 BCE by Matthew or at the census of 6 CE by Luke, the crucifixion in 30 or 33 — and fourteen relics from the Shroud of Turin to the Holy Chalice, mapped where they are kept, with no Church act declaring any of them authentic located." },
+      { id: 'cristo', cls: 'p-cristo', title: 'Jesus of Nazareth and the relics', desc: "The life as the sources date it, with every disagreement kept — the birth before 4 BCE by Matthew or at the census of 6 CE by Luke, the crucifixion in 30 or 33 — and fourteen relics from the Shroud of Turin to the Holy Chalice, mapped where they are kept, with no Church act declaring any of them authentic located." },
     ],
   },
   {
     heading: 'Intellectual biographies',
     desc: 'Chronologies of individual authors whose trajectories cross several of the other projects — documented as lives and works, with contested characterizations attributed, never adjudicated.',
     cards: [
-      { id: 'olavo', cls: 'p-olavo', years: '1947–2022', title: 'Olavo de Carvalho', desc: 'Self-taught philosopher, polemicist and central reference of the Brazilian New Right, earlier a journalist — his life and works, and reception pages for the philosophers his 585-lecture course engaged most.' },
-      { id: 'corcao', cls: 'p-corcao', years: '1896–1978', title: 'Gustavo Corção', desc: 'Brazil’s leading Catholic conservative columnist — the conversion, the rupture with Alceu Amoroso Lima, Permanência and the regime years — with the contested characterizations attributed on all sides, and no rupture asserted that the sources do not document.' },
-      { id: 'marioferreirasantos', cls: 'p-mfs', years: '1907–1968', title: 'Mário Ferreira dos Santos', desc: 'The self-published Brazilian philosopher of the Enciclopédia das Ciências Filosóficas — his life, the works whose very years the sources dispute, and a posthumous revival driven largely by one admirer, with every volume count attributed and none asserted.' },
+      { id: 'olavo', cls: 'p-olavo', title: 'Olavo de Carvalho', desc: 'Self-taught philosopher, polemicist and central reference of the Brazilian New Right, earlier a journalist — his life and works, and reception pages for the philosophers his 585-lecture course engaged most.' },
+      { id: 'corcao', cls: 'p-corcao', title: 'Gustavo Corção', desc: 'Brazil’s leading Catholic conservative columnist — the conversion, the rupture with Alceu Amoroso Lima, Permanência and the regime years — with the contested characterizations attributed on all sides, and no rupture asserted that the sources do not document.' },
+      { id: 'marioferreirasantos', cls: 'p-mfs', title: 'Mário Ferreira dos Santos', desc: 'The self-published Brazilian philosopher of the Enciclopédia das Ciências Filosóficas — his life, the works whose very years the sources dispute, and a posthumous revival driven largely by one admirer, with every volume count attributed and none asserted.' },
     ],
   },
 ];
@@ -202,6 +203,8 @@ const S = {
   glossarySpan: 'Cited definitions of the recurring terms, one page per term, so every chronology links to the same stable explanation instead of redefining it.',
   groupingStrong: 'Twenty-four chronologies, grouped by subject area.',
   groupingNote: 'The groups below are a navigational aid, not a claim about the subjects. Projects listed together are not thereby asserted to share a programme, an alliance, an origin or an identity — several of them are opposed to each other, and the datasets document that with sources. Each chronology stands on its own.',
+  cardYears: 'Events {from}–{to}',
+  bce: 'BCE',
   howHeading: 'How these sites work',
   nextHeading: "What's next",
   roadmap: 'Candidate chronologies — the Partido dos Trabalhadores, the Fórum Social Mundial, the Brazilian New Right and more — are tracked as issues in the {link}. Suggestions welcome.',
@@ -243,6 +246,15 @@ function hreflangCluster(route) {
   return `${alt}\n  <link rel="alternate" hreflang="x-default" href="${SITE}/${route}">`;
 }
 
+// A negative year is BCE, as in build-chronology.js.
+const yearText = (y, t) => (y > 0 ? String(y) : `${-y} ${t(S.bce)}`);
+
+function cardYears(id, stats, t) {
+  const range = (stats.years || {})[id];
+  if (!range) throw new Error(`chronology/stats.json has no years for "${id}" — run build-chronology.js first`);
+  return t(S.cardYears).replace('{from}', yearText(range[0], t)).replace('{to}', yearText(range[1], t));
+}
+
 function renderLanding(lang, stats, locales, t) {
   const masterSpan = t(S.masterSpan)
     .replace('{events}', String(stats.events))
@@ -252,7 +264,7 @@ function renderLanding(lang, stats, locales, t) {
 
   const groups = GROUPS.map((g) => {
     const cards = g.cards.map((c) => `        <a class="project ${c.cls}" href="${projectHref(c.id, lang, locales)}">
-          <span class="years">${esc(t(c.years))}</span>
+          <span class="years">${esc(cardYears(c.id, stats, t))}</span>
           <h3>${esc(t(c.title))}</h3>
           <p>${esc(t(c.desc))}</p>
         </a>`).join('\n');
@@ -535,4 +547,6 @@ async function main() {
   console.log(`Wrote {${LOCALES.join(',')}}/index.html, index.html (stub), sitemap.xml, robots.txt (stats: ${stats.events} events, ${stats.projects} projects).`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
+
+module.exports = { GROUPS, S, PRINCIPLES };

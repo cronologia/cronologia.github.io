@@ -54,6 +54,21 @@ page and check the same sources.
 | [`grupopuebla`](https://github.com/cronologia/grupopuebla) | **Grupo de Puebla** — the progressive forum of individuals founded 2019, disambiguated from the Foro de São Paulo | [/grupopuebla/](https://cronologia.github.io/grupopuebla/) |
 | [`tfp`](https://github.com/cronologia/tfp) | **TFP / Plinio Corrêa de Oliveira** — the lay traditionalist movement founded 1960, its campaigns, split and heirs | [/tfp/](https://cronologia.github.io/tfp/) |
 | [`rcc`](https://github.com/cronologia/rcc) | **Renovação Carismática Católica** — the Catholic Charismatic Renewal, 1967–, with the Brazilian movement | [/rcc/](https://cronologia.github.io/rcc/) |
+| [`kofc`](https://github.com/cronologia/kofc) | **Knights of Columbus** — the Catholic fraternal benefit society founded in New Haven, 1882 | [/kofc/](https://cronologia.github.io/kofc/) |
+| [`olavo`](https://github.com/cronologia/olavo) | **Olavo de Carvalho** — the life, works and reception of the Brazilian philosopher and polemicist | [/olavo/](https://cronologia.github.io/olavo/) |
+| [`corcao`](https://github.com/cronologia/corcao) | **Gustavo Corção** — the Brazilian Catholic conservative columnist, and Permanência | [/corcao/](https://cronologia.github.io/corcao/) |
+| [`marioferreirasantos`](https://github.com/cronologia/marioferreirasantos) | **Mário Ferreira dos Santos** — the self-published Brazilian philosopher and his posthumous revival | [/marioferreirasantos/](https://cronologia.github.io/marioferreirasantos/) |
+| [`guadalupe`](https://github.com/cronologia/guadalupe) | **Our Lady of Guadalupe** — the Tepeyac account of 1531 and the documentary record behind it | [/guadalupe/](https://cronologia.github.io/guadalupe/) |
+| [`gracas`](https://github.com/cronologia/gracas) | **Our Lady of Grace** — the 1830 Rue du Bac reports and the Miraculous Medal | [/gracas/](https://cronologia.github.io/gracas/) |
+| [`lasalette`](https://github.com/cronologia/lasalette) | **Our Lady of La Salette** — the 1846 reports, the 1851 approval, and the separate rulings on the “secrets” | [/lasalette/](https://cronologia.github.io/lasalette/) |
+| [`lourdes`](https://github.com/cronologia/lourdes) | **Our Lady of Lourdes** — the 1858 reports, the 1862 decree, and the recognized cures | [/lourdes/](https://cronologia.github.io/lourdes/) |
+| [`fatima`](https://github.com/cronologia/fatima) | **Our Lady of Fátima** — the 1917 reports and the 1930 pastoral letter that judged them | [/fatima/](https://cronologia.github.io/fatima/) |
+| [`lagrimas`](https://github.com/cronologia/lagrimas) | **Our Lady of Tears** — the apparitions reported in Campinas around 1929–30 | [/lagrimas/](https://cronologia.github.io/lagrimas/) |
+| [`cimbres`](https://github.com/cronologia/cimbres) | **Our Lady of Grace of Cimbres** — the 1936 reports in Pernambuco | [/cimbres/](https://cronologia.github.io/cimbres/) |
+| [`medjugorje`](https://github.com/cronologia/medjugorje) | **Medjugorje** — the apparitions reported since 1981 and the Church acts about them | [/medjugorje/](https://cronologia.github.io/medjugorje/) |
+| [`aparecida`](https://github.com/cronologia/aparecida) | **Nossa Senhora Aparecida** — the image found in 1717 and the honours that followed | [/aparecida/](https://cronologia.github.io/aparecida/) |
+| [`santos`](https://github.com/cronologia/santos) | **Saints** — the canonization paths of the seers | [/santos/](https://cronologia.github.io/santos/) |
+| [`cristo`](https://github.com/cronologia/cristo) | **Jesus of Nazareth and the relics** — the life as the sources date it, and fourteen relics | [/cristo/](https://cronologia.github.io/cristo/) |
 
 ### Support repositories
 
@@ -63,11 +78,13 @@ page and check the same sources.
 | [`glossary`](https://github.com/cronologia/glossary) | Shared glossary — cited definitions, one dedicated page per term for stable cross-referencing ([site](https://cronologia.github.io/glossary/)) |
 | `archive` (private) | Internal vault for sources shared across projects; reader-facing citations use original URLs + Wayback snapshots |
 
-The chronologies form two threads that cross in Brazil: the **Latin American left**
-(fsp, fed by the church base communities documented in tl) and **Catholicism
-after Vatican II** (tl on one side, fsspx on the other). Candidate projects to
-extend those threads — Vatican II, the PT, the Grupo de Puebla, CELAM, the TFP
-and more — are tracked as issues in this repository.
+The first chronologies form two threads that cross in Brazil: the **Latin American
+left** (fsp, fed by the church base communities documented in tl) and
+**Catholicism after Vatican II** (tl on one side, fsspx on the other). Later ones
+add reported Marian apparitions and the Church's judgments on them, the relics
+attributed to Christ, and intellectual biographies. Candidate projects — the PT,
+the Fórum Social Mundial, the Brazilian New Right and more — are tracked as
+issues in this repository.
 
 ## Architecture (shared by all projects)
 
@@ -103,7 +120,10 @@ build-chronology.js  aggregates every project's public dataset →
 build-index.js       landing page (English authored INSIDE the script) →
                      {en,es,pt}/index.html, the / and /chronology/ redirect
                      stubs, sitemap.xml, robots.txt. Run it second — it bakes
-                     stats.json's figures into the banner (issue #21).
+                     stats.json's figures into the banner (issue #21) and
+                     each dataset's first and last event year into its card.
+test/                offline checks on both builders and the committed pages:
+                     `node --test`, after a build.
 i18n/{es,pt}.json    hub UI translations, keyed by the exact English string;
                      a missing key falls back to English and is reported by
                      the build. Event text on /chronology/ reuses each

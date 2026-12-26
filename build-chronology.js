@@ -6,8 +6,8 @@
  * Fetches every project's public dataset (raw.githubusercontent.com, branch
  * main), merges all events into one timeline tagged by project, and writes
  * one page per locale — {en,es,pt}/chronology/index.html — each with the
- * project × decade grid (the aggregate view, issue #22) above the filterable
- * card list. Zero dependencies (Node 18+, global fetch).
+ * project × period grid (the aggregate view, issue #22: decades from 1800,
+ * centuries before) above the filterable card list. Zero dependencies (Node 18+, global fetch).
  *
  * i18n (issues #20/#16, core#9): the hub serves the DOMAIN ROOT, so the
  * locale is the FIRST path segment. UI strings come from i18n/{es,pt}.json
@@ -17,9 +17,10 @@
  * that locale — the hub never re-translates; English is the fallback, and
  * non-English pages carry the family's machine-translation disclaimer.
  *
- * It also writes chronology/stats.json (event total, project count), which
- * build-index.js bakes into the landing banner so the figure is right by
- * construction instead of hand-maintained (issue #21). The /chronology/
+ * It also writes chronology/stats.json (event total, project count, and each
+ * project's first and last event year), which build-index.js bakes into the
+ * landing banner and the cards so the figures are right by construction
+ * instead of hand-maintained (issues #21, #60). The /chronology/
  * redirect stub is written by build-index.js. Run this script first:
  *
  * Usage: node build-chronology.js && node build-index.js
@@ -118,10 +119,26 @@ const DISCLAIMERS = {
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// ---- glossary cross-links ----------------------------------------------------
+// The projects' text may carry [[term-id]] or [[term-id|visible text]] markers.
+// Same grammar and output as the project template's build.js (cronologia/core).
+
+const GLOSSARY_BASE = `${SITE}/glossary/`;
+const GLOSSARY_MARKER = /\[\[([a-z0-9][a-z0-9-]*)(?:\|([^\]|]*))?\]\]/g;
+const markerLabel = (id, label) => (label && label.trim() ? label : id);
+
+/** Escape a prose field, then expand its markers into glossary links. */
+const renderText = (s) =>
+  esc(s).replace(GLOSSARY_MARKER, (_m, id, label) =>
+    `<a class="glossary-link" href="${GLOSSARY_BASE}${id}/">${markerLabel(id, label)}</a>`);
+
+/** Markers reduced to their visible text, for titles (already inside a link). */
+const stripMarkers = (s) => String(s ?? '').replace(GLOSSARY_MARKER, (_m, id, label) => markerLabel(id, label));
+
 const NUMBER_WORDS = {
   en: ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'],
   es: ['cero', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte'],
-  pt: ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezasseis', 'dezassete', 'dezoito', 'dezanove', 'vinte'],
+  pt: ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezesseis', 'dezessete', 'dezoito', 'dezenove', 'vinte'],
 };
 const numberWord = (lang, n) => (NUMBER_WORDS[lang] || NUMBER_WORDS.en)[n] || String(n);
 
@@ -133,24 +150,30 @@ const S = {
   h1: 'Master chronology',
   headerLead: 'All {events} events of the {projects} project chronologies on one timeline — filter by project, click any event for the full cited entry on its project site. Intersections the projects document separately become visible side by side here.',
   chipAll: 'All',
-  gridHeading: 'Events by project and decade',
-  gridLive: 'Hover, tap or tab through the cells for details; a cell filters the timeline to its project and jumps to its decade.',
+  gridHeading: 'Events by project and period',
+  gridLive: 'Hover, tap or tab through the cells for details; a cell filters the timeline to its project and jumps to its period.',
+  gridScroll: '← Scroll the grid sideways for earlier periods.',
   capEncoding: 'Cell shade and the printed count encode the same number (never colour alone).',
   capOrder: "Rows are ordered by each project's first event — a narrative choice, not a neutral ordering.",
-  capBuckets: 'Decade buckets hide within-decade bursts, so an even shade does not imply an even spread.',
+  capBuckets: 'Years before 1800 are grouped by century, so a cell there covers ten times as many years as a decade cell. Both hide bursts within them: an even shade does not imply an even spread.',
   capBreak: 'The ⋯ column is an explicit break — {gaps} — not a dense stretch.',
   gapNote: 'no events {from}–{to}',
-  capGenerated: "Counts are generated from the projects' public datasets ({date}); each event carries its citations on its project page.",
+  capGenerated: "Counts are generated from the projects' public datasets ({date}).",
   colProject: 'project',
   colTotal: 'total',
-  before1900: 'Before 1900',
+  byCentury: 'By century',
+  byDecade: 'By decade',
+  // A translation may use {roman} instead of {ordinal} ("siglo XVI").
+  century: '{ordinal} century',
+  centuryShort: '{ordinal}',
   // Suffix for years before the common era: a negative year is that many
   // years BCE (-4 is 4 BCE; there is no year 0), as in core#100.
   bce: 'BCE',
   flagTitle: 'date not fully verified — see the project page',
   eventOne: 'event',
   eventMany: 'events',
-  footer: "Generated {date} from the projects' public datasets — every event carries its citations on its project page.",
+  footer: "Generated {date} from the projects' public datasets. Each event's citations are on its project page.",
+  footerUncited: 'No source is linked there yet for: {list}.',
   langLabel: 'Language',
 };
 
@@ -193,10 +216,11 @@ function adaptFsp(data) {
     year: m.year,
     date: m.dates || String(m.year),
     dateVerified: m.datesVerified !== false,
-    title: `${m.edition ? `${m.edition} ` : ''}Encontro — ${m.city}, ${m.country}`,
+    title: `${m.edition && m.edition !== '—' ? `${m.edition} ` : ''}Encontro — ${m.city}, ${m.country}`,
     text: m.notes || '',
     link: `${SITE}/fsp/meetings/${m.year}.html`,
     sub: `meetings/${m.year}.html`, // locale-aware deep link target within the project
+    cited: Boolean(m.declarationUrl || (m.officialDocs || []).length || (m.sources || []).length),
   }));
 }
 
@@ -208,56 +232,97 @@ function adaptStandard(data, id) {
     title: ev.title,
     text: ev.text || '',
     link: `${SITE}/${id}/#chronology`,
+    cited: (ev.sources || []).length > 0,
   }));
 }
 
-// ---- project × decade grid (issue #22) --------------------------------------
+// ---- project × period grid (issues #22, #60) --------------------------------
 
-const decadeOf = (year) => Math.floor(year / 10) * 10;
-// The card list groups everything before 1900 under one heading; grid cells
-// for pre-1900 decades link there.
-const decadeAnchor = (d) => (d < 1900 ? 'd-early' : `d${d}`);
-// A negative year is BCE (core#100): -4 is 4 BCE, and bucket -10 holds the
-// years 10 BCE to 1 BCE. Common-era labels are unchanged.
+// Decades from here on; everything earlier is grouped by century. One project
+// reaches back to 6 BCE, and decades all the way down made a 98-column grid.
+const DECADES_FROM = 1800;
+
+// A negative year is BCE (core#100): -4 is 4 BCE, and there is no year 0.
 const yearText = (y, t) => (y > 0 ? String(y) : `${-y} ${t(S.bce)}`);
-const decadeLabel = (d, t) => (d >= 0 ? `${d}s` : `${-d}–${-(d + 9)} ${t(S.bce)}`);
+
+/**
+ * The period a year falls in. Both the grid columns and the headings of the
+ * card list use it, so a cell always has a heading to jump to. `n` is the
+ * decade (1890) or the century (16; -1 is the 1st century BCE).
+ */
+function periodOf(year) {
+  if (year >= DECADES_FROM) {
+    const n = Math.floor(year / 10) * 10;
+    return { id: `d${n}`, decade: true, n, from: n, to: n + 9 };
+  }
+  if (year > 0) {
+    const n = Math.ceil(year / 100);
+    return { id: `c${n}`, decade: false, n, from: n * 100 - 99, to: Math.min(n * 100, DECADES_FROM - 1) };
+  }
+  const n = -Math.ceil(-year / 100);
+  return { id: `c${n}`, decade: false, n, from: n * 100, to: n * 100 + 99 };
+}
+
+/** The first year after a period, skipping the year 0 that does not exist. */
+const yearAfter = (period) => (period.to === -1 ? 1 : period.to + 1);
+
+function ordinal(n) {
+  const teen = n % 100 >= 11 && n % 100 <= 13;
+  return `${n}${(!teen && ['th', 'st', 'nd', 'rd'][n % 10]) || 'th'}`;
+}
+
+function roman(n) {
+  let out = '';
+  for (const [v, s] of [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) {
+    while (n >= v) { out += s; n -= v; }
+  }
+  return out;
+}
+
+function centuryText(template, n, t) {
+  const text = t(template).replace('{ordinal}', ordinal(Math.abs(n))).replace('{roman}', roman(Math.abs(n)));
+  return n < 0 ? `${text} ${t(S.bce)}` : text;
+}
+const periodLabel = (p, t) => (p.decade ? `${p.n}s` : centuryText(S.century, p.n, t));
+const columnLabel = (p, t) => (p.decade ? String(p.n) : centuryText(S.centuryShort, p.n, t));
 
 function buildMatrix(all, projects) {
   const perProject = new Map(projects.map((p) => [p.id, new Map()]));
-  const decadesWith = new Set();
+  const present = new Set();
   const firstEvent = new Map();
   for (const ev of all) {
-    const d = decadeOf(ev.year);
-    decadesWith.add(d);
+    const { id } = periodOf(ev.year);
+    present.add(id);
     const m = perProject.get(ev.project);
-    m.set(d, (m.get(d) || 0) + 1);
+    m.set(id, (m.get(id) || 0) + 1);
     if (!firstEvent.has(ev.project) || ev.year < firstEvent.get(ev.project)) {
       firstEvent.set(ev.project, ev.year);
     }
   }
-  const present = [...decadesWith].sort((a, b) => a - b);
-  // Columns: single empty decades stay as visible empty columns; a run of two
-  // or more empty decades becomes ONE explicit labelled break column — a gap
-  // is information, and it must not read as a dense stretch (same rule as the
+  // Columns: a single empty period stays as a visible empty column; a run of
+  // two or more becomes ONE explicit labelled break column — a gap is
+  // information, and it must not read as a dense stretch (same rule as the
   // chronology spine, core#22).
+  const years = all.map((ev) => ev.year);
+  const last = Math.max(...years);
   const columns = [];
-  for (let i = 0; i < present.length; i++) {
-    if (i > 0) {
-      const gap = (present[i] - present[i - 1]) / 10 - 1;
-      if (gap >= 2) {
-        columns.push({ break: true, from: present[i - 1] + 10, to: present[i] - 1 });
-      } else if (gap === 1) {
-        columns.push({ decade: present[i - 1] + 10 });
-      }
+  let empty = [];
+  for (let p = periodOf(Math.min(...years)); p.from <= last; p = periodOf(yearAfter(p))) {
+    if (!present.has(p.id)) { empty.push(p); continue; }
+    if (empty.length >= 2) {
+      columns.push({ break: true, decade: empty[0].decade, from: empty[0].from, to: empty[empty.length - 1].to });
+    } else {
+      columns.push(...empty);
     }
-    columns.push({ decade: present[i] });
+    empty = [];
+    columns.push(p);
   }
   const rows = projects
     .filter((p) => firstEvent.has(p.id))
     .sort((a, b) => firstEvent.get(a.id) - firstEvent.get(b.id))
     .map((p) => {
       const m = perProject.get(p.id);
-      const cells = columns.map((c) => (c.break ? null : m.get(c.decade) || 0));
+      const cells = columns.map((c) => (c.break ? null : m.get(c.id) || 0));
       return { project: p, cells, total: [...m.values()].reduce((a, b) => a + b, 0) };
     });
   const max = Math.max(...rows.flatMap((r) => r.cells.filter((n) => n !== null)));
@@ -270,9 +335,14 @@ function renderGrid({ columns, rows, max }, generatedAt, t) {
     .map((c) =>
       c.break
         ? `<th scope="col" class="col-break" title="${esc(t(S.gapNote).replace('{from}', yearText(c.from, t)).replace('{to}', yearText(c.to, t)))}">⋯</th>`
-        : `<th scope="col">${decadeLabel(c.decade, t)}</th>`
+        : `<th scope="col" title="${esc(periodLabel(c, t))}">${esc(columnLabel(c, t))}</th>`
     )
     .join('');
+
+  const centuries = columns.filter((c) => !c.decade).length;
+  const decades = columns.length - centuries;
+  const group = (n, label) => (n ? `<th scope="colgroup" colspan="${n}" class="era"><span>${esc(t(label))}</span></th>` : '');
+  const eras = group(centuries, S.byCentury) + group(decades, S.byDecade);
 
   const body = rows
     .map(({ project: p, cells, total }) => {
@@ -282,9 +352,9 @@ function renderGrid({ columns, rows, max }, generatedAt, t) {
           if (c.break) return '<td class="c gap" aria-hidden="true"></td>';
           if (!n) return '<td class="c c0"><span aria-hidden="true">·</span></td>';
           const ratio = n / max;
-          const say = `${p.label}, ${decadeLabel(c.decade, t)}: ${n} ${n === 1 ? t(S.eventOne) : t(S.eventMany)}`;
+          const say = `${p.label}, ${periodLabel(c, t)}: ${n} ${n === 1 ? t(S.eventOne) : t(S.eventMany)}`;
           return `<td class="c${ratio > 0.55 ? ' hi' : ''}" style="--i:${ratio.toFixed(2)}">` +
-            `<a href="#${decadeAnchor(c.decade)}" data-project="${p.id}" data-say="${esc(say)}" aria-label="${esc(say)}">${n}</a></td>`;
+            `<a href="#${c.id}" data-project="${p.id}" data-say="${esc(say)}" aria-label="${esc(say)}">${n}</a></td>`;
         })
         .join('');
       return `        <tr><th scope="row"><span class="sw" style="background:${p.color}"></span>${esc(p.label)}</th>${tds}<td class="tot">${total}</td></tr>`;
@@ -297,9 +367,13 @@ function renderGrid({ columns, rows, max }, generatedAt, t) {
   return `    <section class="grid-section" aria-labelledby="grid-h">
       <h2 id="grid-h">${esc(t(S.gridHeading))}</h2>
       <p class="grid-live" id="grid-live" aria-live="polite">${esc(t(S.gridLive))}</p>
-      <div class="viz-scroll">
+      <p class="grid-scroll" id="grid-scroll" hidden>${esc(t(S.gridScroll))}</p>
+      <div class="viz-scroll" id="grid-box">
         <table class="pd-grid">
-          <thead><tr><th scope="col" class="corner">${esc(t(S.colProject))}</th>${head}<th scope="col" class="tot">${esc(t(S.colTotal))}</th></tr></thead>
+          <thead>
+            <tr><th scope="col" rowspan="2" class="corner">${esc(t(S.colProject))}</th>${eras}<th scope="col" rowspan="2" class="tot">${esc(t(S.colTotal))}</th></tr>
+            <tr>${head}</tr>
+          </thead>
           <tbody>
 ${body}
           </tbody>
@@ -335,24 +409,28 @@ function renderPage(lang, t, events, counts, matrix, generatedAt) {
   ).join('\n');
 
   let body = '';
-  let lastDecade = null;
+  let lastPeriod = null;
   for (const ev of events) {
-    const decade = ev.year < 1900 ? t(S.before1900) : `${decadeOf(ev.year)}s`;
-    if (decade !== lastDecade) {
-      const id = ev.year < 1900 ? 'd-early' : `d${decadeOf(ev.year)}`;
-      body += `      <h2 class="decade" id="${id}">${esc(decade)}</h2>\n`;
-      lastDecade = decade;
+    const period = periodOf(ev.year);
+    if (period.id !== lastPeriod) {
+      body += `      <h2 class="decade" id="${period.id}">${esc(periodLabel(period, t))}</h2>\n`;
+      lastPeriod = period.id;
     }
     const flag = ev.dateVerified ? '' : ` <span class="flag" title="${esc(t(S.flagTitle))}">?</span>`;
     body += `      <article class="ev ev-${ev.project}" data-project="${ev.project}">
         <div class="ev-year">${esc(yearText(ev.year, t))}${flag}</div>
         <div class="ev-body">
           <span class="ev-project">${esc(ev.projectLabel)}</span>
-          <h3><a href="${esc(ev.link)}">${esc(ev.title)}</a></h3>
-          ${ev.text ? `<p>${esc(ev.text)}</p>` : ''}
+          <h3><a href="${esc(ev.link)}">${esc(stripMarkers(ev.title))}</a></h3>
+          ${ev.text ? `<p>${renderText(ev.text)}</p>` : ''}
         </div>
       </article>\n`;
   }
+
+  const uncited = events
+    .filter((ev) => !ev.cited)
+    .map((ev) => `<a href="${esc(ev.link)}">${esc(stripMarkers(ev.title))} (${esc(yearText(ev.year, t))})</a>`);
+  const uncitedNote = uncited.length ? ` ${esc(t(S.footerUncited)).replace('{list}', () => uncited.join('; '))}` : '';
 
   const total = events.length;
   const nWord = numberWord(lang, PROJECTS.length);
@@ -395,16 +473,22 @@ ${ANALYTICS}
     .chip-all { --pc: #3b4257; --pd: #23283a; }
 ${chipCss}
     main { padding: 1.5rem 1.25rem 3rem; }
+    /* The grid needs more room than the text column, so it widens past it. */
+    .grid-section { width: min(1240px, 100vw - 2.5rem); margin-left: 50%; transform: translateX(-50%); }
     .grid-section h2 { margin: .25rem 0 .35rem; font-size: 1.25rem; }
     .grid-live { margin: 0 0 .6rem; font-size: .82rem; color: var(--muted); min-height: 1.2em; }
     .viz-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .pd-grid { border-collapse: collapse; font-size: .78rem; min-width: 720px; }
-    .pd-grid th, .pd-grid td { padding: 0; border: 1px solid var(--line); }
-    .pd-grid thead th { font-size: .66rem; font-weight: 600; color: var(--muted); padding: .2rem .25rem; background: var(--surface); }
+    .grid-scroll { margin: 0 0 .4rem; font-size: .78rem; color: var(--muted); }
+    .pd-grid { border-collapse: separate; border-spacing: 0; font-size: .75rem; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+    .pd-grid th, .pd-grid td { padding: 0; border: 0 solid var(--line); border-width: 0 1px 1px 0; }
+    .pd-grid thead th { font-size: .62rem; font-weight: 600; color: var(--muted); padding: .2rem .05rem; line-height: 1.25; background: var(--surface); }
+    .pd-grid thead th.era { font-size: .68rem; }
+    .pd-grid th.era span { position: sticky; left: 9.5rem; right: 3rem; padding: 0 .4rem; }
     .pd-grid thead th.corner { text-align: left; padding-left: .4rem; }
-    .pd-grid tbody th { text-align: left; font-size: .74rem; font-weight: 600; white-space: nowrap; padding: 0 .5rem 0 .4rem; background: var(--surface); }
+    .pd-grid thead th.corner, .pd-grid tbody th { position: sticky; left: 0; z-index: 1; }
+    .pd-grid tbody th { text-align: left; font-size: .72rem; font-weight: 600; white-space: nowrap; padding: 0 .4rem; background: var(--surface); }
     .pd-grid .sw { display: inline-block; width: .6em; height: .6em; border-radius: 2px; margin-right: .35em; }
-    .pd-grid td.c { width: 2.4rem; height: 1.9rem; text-align: center; background: rgba(35, 40, 58, calc(var(--i, 0) * .85)); }
+    .pd-grid td.c { min-width: 1.55rem; height: 1.9rem; text-align: center; background: rgba(35, 40, 58, calc(var(--i, 0) * .85)); }
     .pd-grid td.c a { display: block; width: 100%; height: 100%; line-height: 1.9rem; color: var(--ink); text-decoration: none; font-variant-numeric: tabular-nums; }
     .pd-grid td.c.hi a { color: #fff; }
     /* White text needs a dark enough cell: a 'hi' cell never sits in the band
@@ -412,11 +496,10 @@ ${chipCss}
     .pd-grid td.c.hi { background: rgba(35, 40, 58, calc(max(var(--i, 0), .8) * .85)); }
     .pd-grid td.c a:hover, .pd-grid td.c a:focus { outline: 2px solid #b8252b; outline-offset: -2px; }
     .pd-grid td.c0 { color: #c9c4ba; }
-    .pd-grid td.gap { background: repeating-linear-gradient(-45deg, transparent 0 3px, var(--line) 3px 4px); width: 1.1rem; }
-    .pd-grid th.col-break { width: 1.1rem; }
-    .pd-grid td.tot, .pd-grid th.tot { width: 2.6rem; text-align: center; font-weight: 700; background: var(--surface); font-variant-numeric: tabular-nums; }
+    .pd-grid td.gap { background: repeating-linear-gradient(-45deg, transparent 0 3px, var(--line) 3px 4px); min-width: .9rem; }
+    .pd-grid td.tot, .pd-grid th.tot { min-width: 2.2rem; text-align: center; font-weight: 700; background: var(--surface); font-variant-numeric: tabular-nums; }
     .grid-caption { font-size: .78rem; color: var(--muted); max-width: 78ch; margin: .6rem 0 0; }
-    .decade { font-size: 1.15rem; border-bottom: 2px solid var(--line); padding-bottom: .3rem; margin: 2rem 0 .8rem; color: var(--muted); scroll-margin-top: 3.2rem; }
+    .decade { font-size: 1.15rem; border-bottom: 2px solid var(--line); padding-bottom: .3rem; margin: 2rem 0 .8rem; color: var(--muted); scroll-margin-top: calc(var(--filters, 2.4rem) + .8rem); }
     .ev { display: grid; grid-template-columns: 4.2rem 1fr; gap: .9rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #888; border-radius: 6px; padding: .65rem .9rem; margin: 0 0 .55rem; }
     .ev.hidden { display: none; }
     .ev-year { font-weight: 700; font-size: .95rem; padding-top: .1rem; }
@@ -425,6 +508,8 @@ ${chipCss}
     .ev-body h3 a { color: inherit; text-decoration: none; }
     .ev-body h3 a:hover { text-decoration: underline; }
     .ev-body p { margin: 0; font-size: .88rem; color: var(--muted); }
+    .glossary-link { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+    .glossary-link:hover { border-bottom-style: solid; }
     .flag { color: #b45309; font-weight: 700; }
     .site-footer { border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted); font-size: .85rem; }
     .site-footer a { color: var(--muted); }
@@ -432,13 +517,15 @@ ${chipCss}
       .site-header { padding: 1.3rem 0 1rem; }
       .site-header h1 { font-size: 1.4rem; }
       .lang-switch { top: .55rem; }
+      .pd-grid tbody th { font-size: .66rem; max-width: 8.5rem; white-space: normal; line-height: 1.2; }
       .filters .wrap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
       .filters .wrap::-webkit-scrollbar { display: none; }
       .ev { grid-template-columns: 3.2rem 1fr; gap: .6rem; }
     }
     @media print {
       .filters { display: none; }
-      .grid-live { display: none; }
+      .grid-live, .grid-scroll { display: none; }
+      .grid-section { width: auto; margin-left: 0; transform: none; }
       .lang-switch { display: none; }
       .i18n-disclaimer { display: none; }
       .pd-grid td.c { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -481,7 +568,7 @@ ${chips}
 ${renderGrid(matrix, generatedAt, t)}${body}  </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>${esc(t(S.footer).replace('{date}', generatedAt))} <a href="https://github.com/cronologia">github.com/cronologia</a></p>
+      <p>${esc(t(S.footer).replace('{date}', generatedAt))}${uncitedNote} <a href="https://github.com/cronologia">github.com/cronologia</a></p>
     </div>
   </footer>
   <script>
@@ -511,7 +598,22 @@ ${renderGrid(matrix, generatedAt, t)}${body}  </main>
         apply();
       });
 
-      // Project × decade grid: live caption + click-through filtering.
+      // The sticky filter bar wraps to several rows on a wide screen; headings
+      // reached from the grid must stop below it.
+      var bar = document.querySelector('.filters');
+      var measure = function () { document.documentElement.style.setProperty('--filters', bar.offsetHeight + 'px'); };
+      measure();
+      window.addEventListener('resize', measure);
+
+      // Where the grid is wider than the screen, open it on the most recent
+      // periods: that is where every project has events.
+      var box = document.getElementById('grid-box');
+      if (box && box.scrollWidth > box.clientWidth + 1) {
+        box.scrollLeft = box.scrollWidth;
+        document.getElementById('grid-scroll').hidden = false;
+      }
+
+      // Project × period grid: live caption + click-through filtering.
       var live = document.getElementById('grid-live');
       var grid = document.querySelector('.pd-grid');
       if (grid && live) {
@@ -525,7 +627,7 @@ ${renderGrid(matrix, generatedAt, t)}${body}  </main>
           var a = e.target.closest ? e.target.closest('a[data-project]') : null;
           if (!a) return;
           // Filter to the clicked project, then let the anchor jump proceed —
-          // the decade heading recomputes visibility before navigation.
+          // the period heading recomputes visibility before navigation.
           chips.forEach(function (c) { c.classList.toggle('on', c.dataset.project === a.dataset.project); });
           apply();
         });
@@ -563,7 +665,11 @@ async function main() {
   }
 
   const generatedAt = new Date().toISOString().slice(0, 10);
-  const outStats = { events: 0, projects: PROJECTS.length, generatedAt };
+  const outStats = { events: 0, projects: PROJECTS.length, generatedAt, years: {} };
+  for (const { p, events } of loaded) {
+    const years = events.map((ev) => ev.year);
+    outStats.years[p.id] = [Math.min(...years), Math.max(...years)];
+  }
 
   for (const lang of LOCALES) {
     const t = makeT(lang);
@@ -612,4 +718,6 @@ async function main() {
   console.log(`Wrote chronology/stats.json (${outStats.events} events, ${outStats.projects} projects).`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
+
+module.exports = { PROJECTS, S, renderText, stripMarkers, periodOf, buildMatrix };
