@@ -95,3 +95,20 @@ test('translations cover every English string and keep no stale one', () => {
     assert.deepStrictEqual(keys.filter((k) => !used.has(k)), [], `${lang}: stale`);
   }
 });
+
+test('a download that fails for a moment is tried again; a missing file is not', async (t) => {
+  const answers = (...codes) => {
+    let n = 0;
+    t.mock.method(globalThis, 'fetch', async () => { const status = codes[Math.min(n, codes.length - 1)]; n += 1; return { ok: status === 200, status, json: async () => 'data' }; });
+    return () => n;
+  };
+  let calls = answers(503, 503, 200);
+  assert.strictEqual(await chronology.fetchJson('u', { wait: 1 }), 'data');
+  assert.strictEqual(calls(), 3);
+  calls = answers(404);
+  await assert.rejects(chronology.fetchJson('u', { wait: 1 }), /^Error: 404 u$/);
+  assert.strictEqual(calls(), 1);
+  calls = answers(503);
+  await assert.rejects(chronology.fetchJson('u', { wait: 1 }), /503 u/);
+  assert.strictEqual(calls(), 5);
+});

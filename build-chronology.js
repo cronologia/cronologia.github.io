@@ -196,10 +196,19 @@ function makeT(lang) {
   return t;
 }
 
-async function fetchJson(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  return res.json();
+/** One file that GitHub refuses for a moment must not lose the whole rebuild. */
+async function fetchJson(url, { tries = 5, wait = 2000 } = {}) {
+  for (let n = 1; ; n += 1) {
+    let status = 'network error';
+    try {
+      const res = await fetch(url);
+      if (res.ok) return await res.json();
+      status = res.status;
+      if (status < 500 && status !== 429) n = tries; // a real answer, such as 404
+    } catch (e) { status = e.message; }
+    if (n >= tries) throw new Error(`${status} ${url}`);
+    await new Promise((done) => { setTimeout(done, wait * 2 ** (n - 1)); });
+  }
 }
 
 async function headOk(url) {
@@ -720,4 +729,4 @@ async function main() {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { PROJECTS, S, renderText, stripMarkers, periodOf, buildMatrix };
+module.exports = { PROJECTS, S, renderText, stripMarkers, periodOf, buildMatrix, fetchJson };
