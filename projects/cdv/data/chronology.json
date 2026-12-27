@@ -813,7 +813,7 @@
       "dateVerified": false,
       "place": "São Paulo, Brazil",
       "title": "Plinio's group leaves Catholic Action",
-      "text": "The new archbishop of São Paulo, Dom Carlos Carmelo de Vasconcelos Motta, ends Plinio's presidency of the archdiocesan board. The DHBB says that the group left because it opposed the new ideas of the Belgian priest Joseph Cardijn; Zanotto says that Plinio lost the post. What the group did next is told in the TFP chronology.",
+      "text": "According to the DHBB, the group left in 1943 because it opposed the new ideas of the Belgian priest Joseph Cardijn. Zanotto says that Plinio lost the presidency of the archdiocesan board, and links this to the appointment of Dom Carlos Carmelo de Vasconcelos Motta as archbishop, which Zanotto also places in 1943. But the DHBB dates that appointment to August 1944, so the loss of the post may belong to that year. What the group did next is told in the TFP chronology.",
       "dateClaims": [
         {
           "year": 1943,
@@ -825,10 +825,12 @@
         },
         {
           "year": 1944,
-          "by": "English Wikipedia, followed by the TFP chronology of this family",
+          "by": "English Wikipedia and the TFP chronology of this family for the loss of the post; the DHBB and Soares (2014) for the arrival of the new archbishop",
           "sources": [
             "wikipedia-plinio",
-            "cronologia-tfp"
+            "cronologia-tfp",
+            "dhbb-mota",
+            "soares-2014"
           ]
         }
       ],
@@ -839,8 +841,10 @@
         "plinio-correa-de-oliveira"
       ],
       "sources": [
-        "zanotto-2020",
         "dhbb-acb",
+        "zanotto-2020",
+        "dhbb-mota",
+        "soares-2014",
         "wikipedia-plinio",
         "cronologia-tfp"
       ]
@@ -1934,6 +1938,15 @@
       "type": "encyclopedia",
       "lang": "pt",
       "evidence": "Em 17 de outubro de 1942, a morte do cardeal dom Sebastião Leme"
+    },
+    {
+      "id": "dhbb-mota",
+      "title": "Mota, Carlos Carmelo de Vasconcelos",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/mota-carlos-carmelo-de-vasconcelos",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "lang": "pt",
+      "evidence": "Permaneceu no Maranhão até 1944, quando foi nomeado, em agosto, para a arquidiocese de São Paulo"
     },
     {
       "id": "godoy-miguel-2017",

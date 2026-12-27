@@ -45,7 +45,7 @@ entries on the Centro, the ACB, the LEC and the JUC have the same author.
 | Statutes of the ACB | 9 June; 9 July 1935 | 9 June, the feast of Pentecost |
 | *Em Defesa da Ação Católica* | March; June 1943 | the year only |
 | Start of the LEC | 1932; 1933 | 1932 |
-| Plinio's loss of the post | 1943; 1944 | 1943 |
+| Plinio's loss of the post | 1943; 1944 (the new archbishop was appointed in August 1944) | 1943, the group's departure |
 | Manifesto of the PUC students | April; June 1961 | April 1961 |
 | Aldo Arantes elected to lead the UNE | 1961; 1960 | 1961 |
 | Ação Popular | May–June 1962; February 1963 | June 1962 |
