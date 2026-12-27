@@ -40,21 +40,22 @@ jobs:
 
       - name: Rebuild the aggregation and the landing
         run: |
+          node build-projects.js
           node build-chronology.js
           node build-index.js
 
       - name: Check the rebuilt pages
-        run: node --test
+        run: node --test test/*.test.js
 
       - name: Commit and push if anything changed
         run: |
-          if git diff --quiet; then
+          git add -A   # first, so a page that is new counts as a change
+          if git diff --cached --quiet; then
             echo "No changes — datasets unchanged since the committed build."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
           events=$(node -e "process.stdout.write(String(require('./chronology/stats.json').events))")
           git commit -m "Rebuild master chronology (${events} events) [skip ci]" \
             -m "Scheduled aggregation refresh — see .github/workflows/rebuild-chronology.yml."

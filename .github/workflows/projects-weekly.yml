@@ -1,0 +1,100 @@
+name: Hosted projects, weekly
+
+# What wayback.yml and link-health.yml do in a project repository, for each
+# project kept in projects/: archive the references that have no snapshot yet,
+# and keep one "Link health report: <id>" issue per project up to date. It
+# never edits a dataset.
+
+on:
+  schedule:
+    - cron: '29 6 * * 1' # weekly, Monday 06:29 UTC
+  push:
+    branches: [main]
+    paths:
+      - 'projects/*/data/chronology.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: projects-weekly
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Archive reference URLs
+        run: |
+          for dir in projects/*/; do
+            [ -f "$dir/build.js" ] || continue
+            echo "== $dir"; (cd "$dir" && node scripts/archive-refs.js)
+          done
+
+      - name: Rebuild the projects
+        id: rebuild
+        run: node build-projects.js
+
+      # A project that does not build must not cost the others their new
+      # snapshots: then the archive files alone are committed, and the run
+      # still ends red. Half-rebuilt pages are never committed.
+      - name: Commit updated archives
+        if: ${{ !cancelled() }}
+        run: |
+          shopt -s nullglob
+          archives=(projects/*/data/archives.json)
+          if [ "${{ steps.rebuild.outcome }}" = "success" ]; then
+            git add -A
+          elif [ ${#archives[@]} -gt 0 ]; then
+            git add -- "${archives[@]}"
+          fi
+          if git diff --cached --quiet; then
+            echo "No archive changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Wayback: refresh the hosted projects' archives"
+          git pull --rebase --autostash origin main
+          git push
+
+  link-health:
+    if: ${{ !cancelled() && github.event_name != 'push' }}
+    needs: archive
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check links and update one issue per project
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for dir in projects/*/; do
+            [ -f "$dir/build.js" ] || continue
+            id=$(basename "$dir"); title="Link health report: $id"
+            (cd "$dir" && node scripts/check-links.js --json link-health-report.json --md link-health-issue.md)
+            cat "$dir/link-health-issue.md" >> "$GITHUB_STEP_SUMMARY"
+            flagged=$(node -p "require('./$dir/link-health-report.json').summary.flagged")
+            existing=$(gh issue list --state open --search "in:title \"$title\"" --json number,title \
+              --jq ".[] | select(.title==\"$title\") | .number" | head -n1)
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file "$dir/link-health-issue.md"
+            elif [ "$flagged" != "0" ]; then
+              gh issue create --title "$title" --body-file "$dir/link-health-issue.md"
+            fi
+          done

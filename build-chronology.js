@@ -4,7 +4,7 @@
  * build-chronology.js — master chronology for the Cronologia portal.
  *
  * Fetches every project's public dataset (raw.githubusercontent.com, branch
- * main), merges all events into one timeline tagged by project, and writes
+ * main; a project hosted in projects/ is read from disk), merges all events into one timeline tagged by project, and writes
  * one page per locale — {en,es,pt}/chronology/index.html — each with the
  * project × period grid (the aggregate view, issue #22: decades from 1800,
  * centuries before) above the filterable card list. Zero dependencies (Node 18+, global fetch).
@@ -23,11 +23,12 @@
  * instead of hand-maintained (issues #21, #60). The /chronology/
  * redirect stub is written by build-index.js. Run this script first:
  *
- * Usage: node build-chronology.js && node build-index.js
+ * Usage: node build-projects.js && node build-chronology.js && node build-index.js
  */
 
 const fs = require('fs');
 const path = require('path');
+const { isHosted, projectDir } = require('./build-projects.js');
 
 const SITE = 'https://cronologia.github.io';
 const RAW = 'https://raw.githubusercontent.com/cronologia';
@@ -648,26 +649,38 @@ ${renderGrid(matrix, generatedAt, t)}${body}  </main>
 `;
 }
 
+/** One file of a project: from projects/<id>/ when hosted here, else from its repository. */
+async function projectJson(id, file) {
+  if (isHosted(id)) return JSON.parse(fs.readFileSync(path.join(projectDir(id), file), 'utf8'));
+  return fetchJson(`${RAW}/${id}/main/${file}`);
+}
+
+/** Does the project publish this locale? */
+async function shipsLocale(id, lang) {
+  if (isHosted(id)) return fs.existsSync(path.join(__dirname, id, lang, 'index.html'));
+  return headOk(`${RAW}/${id}/main/docs/${lang}/index.html`);
+}
+
 async function main() {
   // One fetch pass per project: dataset, shipped locales, committed i18n
   // caches (the hub reuses the projects' own translations — it never
   // re-translates event text).
   const loaded = [];
   for (const p of PROJECTS) {
-    const data = await fetchJson(`${RAW}/${p.id}/main/${p.file}`);
+    const data = await projectJson(p.id, p.file);
     const langs = new Set(['en']);
     const dicts = {};
     for (const lang of ['es', 'pt']) {
-      if (await headOk(`${RAW}/${p.id}/main/docs/${lang}/index.html`)) {
+      if (await shipsLocale(p.id, lang)) {
         langs.add(lang);
         try {
-          dicts[lang] = (await fetchJson(`${RAW}/${p.id}/main/data/i18n/${lang}.json`)).strings || {};
+          dicts[lang] = (await projectJson(p.id, `data/i18n/${lang}.json`)).strings || {};
         } catch {
           dicts[lang] = {};
         }
       }
     }
-    if (!(await headOk(`${RAW}/${p.id}/main/docs/en/index.html`))) langs.delete('en');
+    if (!(await shipsLocale(p.id, 'en'))) langs.delete('en');
     const events = p.id === 'fsp' ? adaptFsp(data) : adaptStandard(data, p.id);
     loaded.push({ p, events, langs, dicts });
     console.log(`${p.id}: ${events.length} events${langs.size ? ` (locales: ${[...langs].sort().join(',')})` : ''}`);
@@ -729,4 +742,4 @@ async function main() {
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { PROJECTS, S, renderText, stripMarkers, periodOf, buildMatrix, fetchJson };
+module.exports = { PROJECTS, S, renderText, stripMarkers, periodOf, buildMatrix, fetchJson, projectJson };

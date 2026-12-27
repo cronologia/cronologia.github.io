@@ -1,0 +1,8 @@
+# A hosted project's own build output. What readers get is its copy at /<id>/,
+# written by build-projects.js. The rule goes away when the project moves out.
+projects/*/docs/
+
+node_modules/
+.core-template/
+link-health-report.json
+link-health-issue.md

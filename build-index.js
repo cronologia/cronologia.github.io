@@ -29,6 +29,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { isHosted } = require('./build-projects.js');
 
 const SITE = 'https://cronologia.github.io';
 const RAW = 'https://raw.githubusercontent.com/cronologia';
@@ -221,6 +222,10 @@ async function localeMap() {
   for (const id of ids) {
     map[id] = new Set();
     for (const lang of LOCALES) {
+      if (isHosted(id)) {
+        if (fs.existsSync(path.join(__dirname, id, lang, 'index.html'))) map[id].add(lang);
+        continue;
+      }
       try {
         const res = await fetch(`${RAW}/${id}/main/docs/${lang}/index.html`, { method: 'HEAD' });
         if (res.ok) map[id].add(lang);
