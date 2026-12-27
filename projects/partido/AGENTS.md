@@ -436,10 +436,12 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 ## Working agreements
 
 1. **Edit data, not output.** Change `data/chronology.json`, run
-   `node build.js`, commit the regenerated `docs/` in the same change.
+   `node build.js` here, then `node build-projects.js && node build-chronology.js
+   && node build-index.js` in the repository root. Commit the data with `/partido/`
+   and the portal's pages; `docs/` is not committed while the project is hosted.
 2. **Keep the build green.** `node scripts/validate-data.js`, `node build.js`
    and `node --test` must all pass, in that order (some tests read the built
-   `docs/`); CI fails if `docs/` drifts.
+   `docs/`); CI fails if `/partido/` is not the current build.
 3. **Cite every fact; flag every uncertainty; attribute every contested
    characterization.** The validator enforces non-empty `sources[]`.
 4. **A merged PR is finished** — branch fresh from `main` for new work.

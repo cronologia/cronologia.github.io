@@ -172,6 +172,8 @@ const S = {
   // Suffix for years before the common era: a negative year is that many
   // years BCE (-4 is 4 BCE; there is no year 0), as in core#100.
   bce: 'BCE',
+  // An entry's own check date (`asOf`): the page's build date cannot stand for it.
+  asOf: 'as of {date}',
   flagTitle: 'date not fully verified — see the project page',
   eventOne: 'event',
   eventMany: 'events',
@@ -243,6 +245,7 @@ function adaptStandard(data, id) {
     dateVerified: ev.dateVerified !== false,
     title: ev.title,
     text: ev.text || '',
+    asOf: ev.asOf || '',
     link: `${SITE}/${id}/#chronology`,
     cited: (ev.sources || []).length > 0,
   }));
@@ -410,6 +413,11 @@ function langSwitch(lang, t) {
   return `<nav class="lang-switch" aria-label="${esc(t(S.langLabel))}">${links}</nav>`;
 }
 
+/** An ISO day in the page's language, e.g. "27 December 2026". */
+const DAY_LOCALE = { en: 'en-GB', es: 'es', pt: 'pt-BR' };
+const dayText = (iso, lang) => new Date(`${iso}T00:00:00Z`)
+  .toLocaleDateString(DAY_LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
 function renderPage(lang, t, events, counts, matrix, generatedAt) {
   const chipCss = PROJECTS.map(
     (p) => `    .chip-${p.id} { --pc: ${p.color}; --pd: ${p.dark}; }\n    .ev-${p.id} { --pc: ${p.color}; --pd: ${p.dark}; border-left-color: ${p.color}; } .ev-${p.id} .ev-project { color: ${p.dark}; }`
@@ -429,12 +437,13 @@ function renderPage(lang, t, events, counts, matrix, generatedAt) {
       lastPeriod = period.id;
     }
     const flag = ev.dateVerified ? '' : ` <span class="flag" title="${esc(t(S.flagTitle))}">?</span>`;
+    const asOf = ev.asOf ? ` <span class="as-of">(${esc(t(S.asOf).replace('{date}', dayText(ev.asOf, lang)))})</span>` : '';
     body += `      <article class="ev ev-${ev.project}" data-project="${ev.project}">
         <div class="ev-year">${esc(yearText(ev.year, t))}${flag}</div>
         <div class="ev-body">
           <span class="ev-project">${esc(ev.projectLabel)}</span>
           <h3><a href="${esc(ev.link)}">${esc(stripMarkers(ev.title))}</a></h3>
-          ${ev.text ? `<p>${renderText(ev.text)}</p>` : ''}
+          ${ev.text ? `<p>${renderText(ev.text)}${asOf}</p>` : ''}
         </div>
       </article>\n`;
   }

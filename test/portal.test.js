@@ -112,3 +112,13 @@ test('a download that fails for a moment is tried again; a missing file is not',
   await assert.rejects(chronology.fetchJson('u', { wait: 1 }), /503 u/);
   assert.strictEqual(calls(), 5);
 });
+
+test('master chronology prints an entry\'s own check date', () => {
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'projects', 'partido', 'data', 'chronology.json'), 'utf8'));
+  const dated = data.events.filter((ev) => ev.asOf).length;
+  assert.ok(dated > 0);
+  for (const lang of ['en', 'es', 'pt']) {
+    const html = fs.readFileSync(path.join(ROOT, lang, 'chronology', 'index.html'), 'utf8');
+    assert.ok((html.match(/class="as-of"/g) || []).length >= dated, lang);
+  }
+});
