@@ -67,30 +67,39 @@ function publish(from, to) {
   fs.cpSync(from, to, { recursive: true });
 }
 
+/**
+ * Compare a built project with its published copy /<id>/ and, unless checking,
+ * bring the copy up to date. Returns { ok, message }.
+ */
+function settle(id, { listed, check, root = ROOT }) {
+  const docs = path.join(projectDir(id, root), 'docs');
+  const out = path.join(root, id);
+  if (!listed) {
+    if (!fs.existsSync(out)) return { ok: true, message: `${id}: draft, not published (the portal does not list it).` };
+    return { ok: false, message: `${id}: the portal does not list it, but /${id}/ is still published. List it, or delete that folder.` };
+  }
+  if (!fs.existsSync(path.join(docs, 'index.html'))) return { ok: false, message: `${id}: its build wrote no docs/index.html.` };
+  const changed = differences(docs, out);
+  if (!changed.length) return { ok: true, message: `${id}: /${id}/ is up to date.` };
+  if (check) return { ok: false, message: `${id}: /${id}/ is out of date in ${changed.length} file(s), first ${changed[0]}. Run node build-projects.js and commit the result.` };
+  publish(docs, out);
+  return { ok: true, message: `${id}: /${id}/ updated, ${changed.length} file(s).` };
+}
+
 function main(argv = process.argv.slice(2)) {
-  const check = argv.includes('--check');
   const { PROJECTS } = require('./build-chronology.js');
   const listed = new Set(PROJECTS.map((p) => p.id));
-  let stale = 0;
+  let ok = true;
   for (const id of hostedIds()) {
-    const cwd = projectDir(id);
-    for (const script of ['scripts/validate-data.js', 'build.js']) execFileSync(process.execPath, [script], { cwd, stdio: 'inherit' });
-    if (!listed.has(id)) { console.log(`${id}: draft, not published (the portal does not list it).`); continue; }
-    const docs = path.join(cwd, 'docs');
-    const out = path.join(ROOT, id);
-    const changed = differences(docs, out);
-    if (check && changed.length) {
-      stale += 1;
-      console.error(`${id}: /${id}/ is out of date in ${changed.length} file(s), first ${changed[0]}. Run node build-projects.js and commit the result.`);
-    } else {
-      if (changed.length) publish(docs, out);
-      console.log(`${id}: /${id}/ ${changed.length ? `updated, ${changed.length} file(s)` : 'is up to date'}.`);
-    }
+    for (const script of ['scripts/validate-data.js', 'build.js']) execFileSync(process.execPath, [script], { cwd: projectDir(id), stdio: 'inherit' });
+    const result = settle(id, { listed: listed.has(id), check: argv.includes('--check') });
+    (result.ok ? console.log : console.error)(result.message);
+    ok = ok && result.ok;
   }
-  return stale ? 1 : 0;
+  return ok ? 0 : 1;
 }
 
 // Before main(): build-chronology.js, which main() loads, requires this file.
-module.exports = { isHosted, hostedIds, projectDir, differences, publish, RESERVED };
+module.exports = { isHosted, hostedIds, projectDir, differences, publish, settle, RESERVED };
 
 if (require.main === module) process.exitCode = main();

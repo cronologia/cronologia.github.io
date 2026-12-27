@@ -6,7 +6,7 @@ const assert = require('node:assert');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { hostedIds, isHosted, differences, publish, RESERVED } = require('../build-projects.js');
+const { hostedIds, isHosted, differences, publish, settle, RESERVED } = require('../build-projects.js');
 const { PROJECTS, projectJson } = require('../build-chronology.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -50,6 +50,17 @@ test('publishing makes an exact copy, and removes what the build no longer write
   publish(from, to);
   assert.deepStrictEqual(differences(from, to), []);
   assert.ok(!fs.existsSync(path.join(to, 'gone.html')));
+});
+
+test('a draft with a published copy, a build without pages and a stale copy all fail', (t) => {
+  const root = tmp(t);
+  const at = (listed, check = true) => settle('abc', { listed, check, root }).ok;
+  assert.ok(at(false), 'a draft that is not published is fine');
+  assert.ok(!at(true) && !at(true, false), 'a build that wrote nothing is not up to date');
+  write(path.join(root, 'projects', 'abc', 'docs', 'index.html'), 'page');
+  assert.ok(!at(true), 'not published yet');
+  assert.ok(at(true, false) && at(true), 'published, then up to date');
+  assert.ok(!at(false), 'no longer listed, still published');
 });
 
 test('every folder the portal keeps at the root is a reserved name', () => {
