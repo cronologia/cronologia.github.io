@@ -116,7 +116,7 @@
     },
     {
       "label": "Why did it move to the centre?",
-      "value": "Scholars differ. David Samuels says that the members themselves gave power to the moderates in order to win. Oswaldo Amaral describes adaptation by the leadership, and resistance by the left inside. For Antonio Ozaí da Silva, writing from the left, the party adapted to the “bourgeois order”. Ricardo Vélez, a liberal-conservative, as Lucas Berlanza presents him, holds that it kept the old habit of treating the state as private property; he also credits it with keeping Cardoso’s economic policy until 2008.",
+      "value": "Scholars differ. David Samuels says that the members themselves gave power to the moderates in order to win. Oswaldo Amaral describes adaptation by the leadership, and resistance by the left inside. For Antonio Ozaí da Silva, writing from the left, the party adapted to the “bourgeois order”. Ricardo Vélez, a liberal-conservative, as Lucas Berlanza presents him, holds that it kept the old habit of treating the state as private property, with “unbridled corruption” as a direct result of the party’s strategy; he also credits it with keeping Cardoso’s economic policy until 2008.",
       "sources": [
         "fapesp-outono",
         "amaral-2010",
@@ -1078,6 +1078,40 @@
       ]
     },
     {
+      "id": "lava-jato-2014",
+      "year": 2014,
+      "date": "2014-03-17",
+      "dateVerified": true,
+      "asOf": "2026-12-27",
+      "place": "Curitiba, Brazil",
+      "title": "Operation Lava Jato begins; the PT and two allies are accused",
+      "text": "The federal police start with money changers accused of laundering; the inquiry later reaches contracts of the state oil company Petrobras. In October 2014 the company’s former director Paulo Roberto Costa and the money changer Alberto Youssef testify that 3% of contracts went to politicians of three parties: the PT, the PMDB and the PP. In March 2015 the prosecutor general, Rodrigo Janot, says that groups of all three acted as a criminal association, and that João Vaccari Neto, the treasurer, received for the PT. The party denies it all: its donations “follow the legal rules” and are registered with the electoral court. Petrobras writes off R$6.194 billion in its 2014 accounts for overpayments, an estimate based on that 3%. Between 2015 and 2017 Judge Sergio Moro convicts Vaccari, Dirceu, Palocci and Lula. An appeals court acquits Vaccari of two convictions in 2017; the Supreme Court annuls the others’ (see 2021, 2024 and 2025). In June 2019 The Intercept publishes messages attributed to Moro and the prosecutors, and says they show a “prohibited collaboration”. Moro answers that they show no “abnormality” and were taken out of context. The Curitiba task force ends on 1 February 2021. It had recovered R$4.3 billion, reports the Gazeta do Povo.",
+      "threads": [
+        "government",
+        "party"
+      ],
+      "figures": [
+        "jose-dirceu",
+        "lula",
+        "sergio-moro"
+      ],
+      "sources": [
+        "agbr-lavajato-2014",
+        "conjur-vaccari-2015",
+        "gazeta-costa-youssef-2014",
+        "agbr-inquerito-2015",
+        "congresso-pt-nota-2014",
+        "gazeta-petrobras-2015",
+        "migalhas-vaccari-2015",
+        "migalhas-dirceu-2016",
+        "agbr-palocci-2017",
+        "sul21-vaccari-2017",
+        "migalhas-trf4-2017",
+        "agbr-mensagens-2019",
+        "gazeta-forca-tarefa-2021"
+      ]
+    },
+    {
       "id": "impeachment-2016",
       "year": 2016,
       "date": "2016-08-31",
@@ -1086,7 +1120,7 @@
       "place": "Brasília, Brazil",
       "highlight": "Rousseff removed",
       "title": "The Senate removes Dilma Rousseff from office",
-      "text": "By 61 votes to 20 the Senate convicts her of a “crime of responsibility”: three decrees that opened extra credits without Congress, and delayed payments to a public bank for farm loans, known as “pedaladas”. In a second vote, 42 to 36, it falls short of the 54 needed to bar her from public office, so she keeps that right. Vice-president Michel Temer takes over. Those who accept the removal and those who reject it still use different words: Rousseff and her party call it a coup (“golpe”); the liberal-conservative writer Ricardo Vélez, as Lucas Berlanza presents him, says that weakened controls on public spending had made the manoeuvres possible. Later rulings: the Supreme Court refused to undo the process (single-judge decisions of December 2018; vote closed on 22 September 2023), holding that the merits belong to the Senate. In August 2023 a federal appeals court kept a civil suit against her closed without judging its substance. On 25 November 2026 the federal audit court (TCU) closed its case on the 2014 accounts without penalties, finding no intent or gross error; its 2015 advice that Congress reject those accounts still stands, and Congress has not decided. None of these decisions annuls the Senate’s, and none is an acquittal.",
+      "text": "By 61 votes to 20 the Senate convicts her of a “crime of responsibility”: three decrees that opened extra credits without Congress, and delayed payments to a public bank for farm loans, known as “pedaladas”. In a second vote, 42 to 36, it falls short of the 54 needed to bar her from public office, so she keeps that right. Vice-president Michel Temer takes over. Those who accept the removal and those who reject it still use different words: Rousseff and her party call it a coup (“golpe”); the liberal-conservative writer Ricardo Vélez, as Lucas Berlanza presents him, says that weakened controls on public spending had made the manoeuvres possible. Later rulings: in December 2018 a Supreme Court justice rejected Rousseff’s three requests to undo the process, holding that the merits belong to the Senate. In a vote closed on 22 September 2023 the Court also rejected four requests from the other side, by parties and former senators who objected to the separate vote that let her keep her political rights. In August 2023 a federal appeals court kept a civil suit against her closed without judging its substance. On 25 November 2026 the federal audit court (TCU) closed its case on the 2014 accounts without penalties, finding no intent or gross error; its 2015 advice that Congress reject those accounts still stands, and Congress has not decided. None of these decisions annuls the Senate’s, and none is an acquittal.",
       "threads": [
         "government",
         "party"
@@ -1232,14 +1266,17 @@
       "asOf": "2026-12-27",
       "place": "Brasília, Brazil",
       "title": "Annulments for Antonio Palocci and João Vaccari Neto",
-      "text": "A panel of the Supreme Court upholds by three votes to two an earlier decision of Justice Dias Toffoli: the acts of Moro and the Curitiba prosecutors against Palocci, a former finance minister, are void. Palocci’s plea agreement stays valid. The same day Toffoli, deciding alone, annuls the acts against Vaccari, a former party treasurer. Both decisions are about how the cases were run, not about guilt.",
+      "text": "A panel of the Supreme Court upholds by three votes to two an earlier decision of Justice Dias Toffoli: the acts of Moro and the Curitiba prosecutors against Palocci, a former finance minister, are void. Palocci’s plea agreement stays valid. The same day Toffoli, deciding alone, annuls the acts against Vaccari, a former party treasurer. An appeals court had already acquitted Vaccari of two convictions in 2017, for insufficient evidence. Both decisions are about how the cases were run, not about guilt.",
       "threads": [
         "government",
         "party"
       ],
       "sources": [
         "conjur-palocci-2025",
-        "jbr-vaccari-2025"
+        "jbr-vaccari-2025",
+        "sul21-vaccari-2017",
+        "migalhas-trf4-2017",
+        "agbr-vaccari-2025"
       ]
     },
     {
@@ -1271,7 +1308,7 @@
       "asOf": "2026-12-27",
       "place": "Brazil",
       "title": "Lula is elected for a fourth term",
-      "text": "He beats Senator Flávio Bolsonaro of the PL by 51.79% to 48.21%, with 64,256,232 votes. He had been second in the first round. Bolsonaro says that the result cannot be recognised, because a Supreme Court justice had extended voting time at the request of Lula’s campaign, and announces that he will ask for annulment. His own campaign had asked for more time in 17 other towns because of heavy rain. The president of the electoral court says that the extension changed nothing in the count, and also that not every possible effect could be assessed within hours. We found no formal ruling on such a request. The PT elects 70 federal deputies; the PL has the largest group, with 121. The new term begins on 5 January 2027.",
+      "text": "He beats Senator Flávio Bolsonaro of the PL by 51.79% to 48.21%, with 64,256,232 votes. He had been second in the first round. Bolsonaro says that the result cannot be recognised, because a Supreme Court justice had extended voting time at the request of Lula’s campaign, and announces that he will ask for annulment. His own campaign had asked for more time in 17 other towns because of heavy rain. The president of the electoral court says that the extension changed nothing in the count, and also that not every possible effect could be assessed within hours. Judges of the electoral court and the Supreme Court, speaking to the press, saw no ground for annulment. We found no report that the request was filed, and no ruling on it. On 10 December the electoral court certifies Lula as elected. The PT elects 70 federal deputies; the PL has the largest group, with 121. The new term begins on 5 January 2027.",
       "threads": [
         "government",
         "party"
@@ -1283,7 +1320,8 @@
         "senado-2026",
         "agbr-votos-2026",
         "metro1-2026",
-        "senado-camara-2026"
+        "senado-camara-2026",
+        "itatiaia-diploma-2026"
       ]
     }
   ],
@@ -1398,7 +1436,8 @@
       "country": "Brazil",
       "sources": [
         "dhbb-lula",
-        "senado-2026"
+        "senado-2026",
+        "keck-1991"
       ]
     },
     {
@@ -1534,13 +1573,14 @@
     {
       "id": "sergio-moro",
       "name": "Sergio Moro",
-      "role": "Judge in Curitiba who sentenced Lula in 2017; minister of justice from 2019. The Supreme Court found him partial in Lula’s case in 2021.",
+      "role": "Judge in Curitiba who sentenced Lula in 2017; minister of justice from 2019, later a senator for Paraná. The Supreme Court found him partial in Lula’s case in 2021.",
       "country": "Brazil",
       "sources": [
         "conjur-solto-2019",
         "agbr-moro-2021",
         "migalhas-moro-2021",
-        "jbr-processos-2025"
+        "jbr-processos-2025",
+        "jbr-vaccari-2025"
       ]
     },
     {
@@ -2500,6 +2540,141 @@
       "publisher": "Cronologia",
       "type": "web",
       "lang": "en"
+    },
+    {
+      "id": "agbr-lavajato-2014",
+      "title": "Operação Lava Jato: Polícia Federal prende 24 suspeitos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2014-03/operacao-lava-jato-policia-federal-prende-24-suspeitos",
+      "publisher": "Agência Brasil",
+      "type": "news",
+      "issued": "2014-03-17",
+      "lang": "pt"
+    },
+    {
+      "id": "conjur-vaccari-2015",
+      "title": "Tesoureiro do PT é alvo de nova denúncia da operação “lava jato”",
+      "url": "https://conjur.com.br/2015-mar-16/tesoureiro-pt-alvo-denuncia-operacao-lava-jato/",
+      "publisher": "Consultor Jurídico",
+      "type": "news",
+      "issued": "2015-03-16",
+      "lang": "pt"
+    },
+    {
+      "id": "gazeta-costa-youssef-2014",
+      "title": "Costa e Youssef confirmam desvio de contratos da Petrobras para partidos",
+      "url": "https://www.gazetadopovo.com.br/vida-publica/costa-e-youssef-confirmam-desvio-de-contratos-da-petrobras-para-partidos-eepr9y4k7on0es0o0ft7yhl5a/",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "issued": "2014-10-09",
+      "lang": "pt"
+    },
+    {
+      "id": "agbr-inquerito-2015",
+      "title": "Formação de quadrilha será investigada em inquérito específico com 37 nomes",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2015-03/formacao-de-quadrilha-sera-investigada-em-inquerito-especifico",
+      "publisher": "Agência Brasil",
+      "type": "news",
+      "issued": "2015-03-07",
+      "lang": "pt"
+    },
+    {
+      "id": "congresso-pt-nota-2014",
+      "title": "Em nota, PT rejeita ter recebido propina da Petrobras",
+      "url": "https://www.congressoemfoco.com.br/noticia/49444/em-nota-pt-rejeita-ter-recebido-propina-da-petrobras",
+      "publisher": "Congresso em Foco",
+      "type": "news",
+      "issued": "2014-10-09",
+      "lang": "pt"
+    },
+    {
+      "id": "gazeta-petrobras-2015",
+      "title": "Com perdas em corrupção, Petrobras tem prejuízo de R$ 21 bi em 2014",
+      "url": "https://www.gazetadopovo.com.br/economia/com-perdas-em-corrupcao-petrobras-tem-prejuizo-de-r-21-bi-em-2014-e1yv4z1ebf3d75nzvtvzekaus/",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "issued": "2015-04-22",
+      "lang": "pt"
+    },
+    {
+      "id": "migalhas-vaccari-2015",
+      "title": "Duque e Vaccari são condenados por envolvimento em esquema da Lava Jato",
+      "url": "https://www.migalhas.com.br/quentes/227223/duque-e-vaccari-sao-condenados-por-envolvimento-em-esquema-da-lava-jato",
+      "publisher": "Migalhas",
+      "type": "news",
+      "issued": "2015-09-21",
+      "lang": "pt"
+    },
+    {
+      "id": "migalhas-dirceu-2016",
+      "title": "José Dirceu é condenado a 23 anos na Lava Jato",
+      "url": "https://www.migalhas.com.br/quentes/239430/jose-dirceu-e-condenado-a-23-anos-na-lava-jato",
+      "publisher": "Migalhas",
+      "type": "news",
+      "issued": "2016-05-18",
+      "lang": "pt"
+    },
+    {
+      "id": "agbr-palocci-2017",
+      "title": "Palocci é condenado a 12 anos de prisão por corrupção e lavagem de dinheiro",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2017-06/palocci-e-condenado-12-anos-de-prisao-por-corrupcao-e-lavagem-de-dinheiro",
+      "publisher": "Agência Brasil",
+      "type": "news",
+      "issued": "2017-06-26",
+      "lang": "pt"
+    },
+    {
+      "id": "sul21-vaccari-2017",
+      "title": "TRF-4 considera provas insuficientes e absolve ex-tesoureiro do PT condenado por Moro",
+      "url": "https://sul21.com.br/ultimas-noticiaspolitica/2017/06/trf-4-considera-provas-insuficientes-e-absolve-ex-tesoureiro-do-pt-condenado-por-moro/",
+      "publisher": "Sul21",
+      "type": "news",
+      "issued": "2017-06-27",
+      "lang": "pt"
+    },
+    {
+      "id": "migalhas-trf4-2017",
+      "title": "TRF da 4ª Região aumenta penas de Dirceu e Duque e absolve Vaccari",
+      "url": "https://www.migalhas.com.br/quentes/266017/trf-da-4--regiao-aumenta-penas-de-dirceu-e-duque-e-absolve-vaccari",
+      "publisher": "Migalhas",
+      "type": "news",
+      "issued": "2017-09-26",
+      "lang": "pt"
+    },
+    {
+      "id": "agbr-vaccari-2025",
+      "title": "Toffoli anula atos de Moro contra Vaccari Neto na Lava Jato",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/toffoli-anula-atos-de-moro-contra-vaccari-neto-na-lava-jato",
+      "publisher": "Agência Brasil",
+      "type": "news",
+      "issued": "2025-08-15",
+      "lang": "pt"
+    },
+    {
+      "id": "agbr-mensagens-2019",
+      "title": "Site publica mensagens atribuídas a Moro e à força-tarefa da Lava Jato",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-06/site-publica-mensagens-atribuidas-moro-e-forca-tarefa-da-lava-jato",
+      "publisher": "Agência Brasil",
+      "type": "news",
+      "issued": "2019-06-10",
+      "lang": "pt"
+    },
+    {
+      "id": "gazeta-forca-tarefa-2021",
+      "title": "MPF acaba com a força-tarefa da Lava Jato; investigação continua com estrutura reduzida",
+      "url": "https://www.gazetadopovo.com.br/republica/mpf-acaba-com-a-forca-tarefa-da-lava-jato-investigacao-continua-com-estrutura-reduzida/",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "issued": "2021-02-03",
+      "lang": "pt"
+    },
+    {
+      "id": "itatiaia-diploma-2026",
+      "title": "TSE diploma Lula e Alckmin e oficializa vitória da chapa",
+      "url": "https://www.itatiaia.com.br/politica/tse-diploma-lula-e-alckmin-e-oficializa-vitoria-da-chapa/",
+      "publisher": "Rádio Itatiaia",
+      "type": "news",
+      "issued": "2026-12-10",
+      "lang": "pt"
     }
   ]
 }

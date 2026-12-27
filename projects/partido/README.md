@@ -25,8 +25,8 @@ is hosted in the portal's repository, in `projects/partido/`. (The id `pt` is ta
 
 ## Status
 
-Written on 2026-12-27: 50 events, 7 facts, 17 figures, 6 organizations, 4
-disambiguation items, 87 references. The main figures are five threads (unions,
+Written on 2026-12-27: 51 events, 7 facts, 17 figures, 6 organizations, 4
+disambiguation items, 102 references. The main figures are five threads (unions,
 Catholics, organised left, party, government) and the timeline of departures.
 
 Known limits:

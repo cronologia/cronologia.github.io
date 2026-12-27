@@ -32,9 +32,9 @@ voted against the pension reform. That is where the detailed part ends.
 | Lula, Atibaia | appeal of the prosecutors rejected, reported 30 July 2025 | the appeal reported as pending in the Supreme Court |
 | Dirceu, Lava Jato | annulled by one justice, 28 October 2024 | the Prosecutor General's appeal of 5 November 2024 |
 | Palocci | annulment confirmed by a panel, 15 August 2025 | none known |
-| Vaccari | annulled by one justice, 15 August 2025 | whether there was an appeal |
+| Vaccari | acquitted of two convictions by the TRF-4 in 2017; the rest annulled by one justice, 15 August 2025 | whether there was an appeal |
 | Rousseff, 2014 accounts | closed by the TCU, 25 November 2026 | Congress had not decided on those accounts |
-| Election of 2026 | result declared 25 October 2026 | the announced request for annulment |
+| Election of 2026 | Lula certified by the electoral court, 10 December 2026 | whether the announced request for annulment was filed |
 
 ## Sources that depend on each other
 
