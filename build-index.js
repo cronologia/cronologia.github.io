@@ -138,10 +138,11 @@ const GROUPS = [
   },
   {
     heading: 'The Latin American left',
-    desc: 'The regional forums where left-wing parties and politicians of Latin America and the Caribbean meet — two distinct bodies, with different founders, memberships and forms, that are routinely conflated and are documented separately here.',
+    desc: 'A Brazilian party, and the two regional forums where left-wing parties and politicians of Latin America and the Caribbean meet. The forums are distinct bodies, with different founders, memberships and forms, that are routinely conflated and are documented separately here.',
     cards: [
       { id: 'fsp', cls: 'p-fsp', title: 'Foro de São Paulo', desc: 'The conference of left-wing parties and organizations of Latin America and the Caribbean: every meeting, member parties, presidencies, legislatures and courts — with a year-by-year map of the region.' },
       { id: 'grupopuebla', cls: 'p-puebla', title: 'Grupo de Puebla', desc: 'The progressive forum of individuals founded in Puebla 2019 — encuentros, declarations, CLAJUD — and the documented disambiguation from the Foro de São Paulo, with which it is constantly conflated.' },
+      { id: 'partido', cls: 'p-partido', title: 'Partido dos Trabalhadores (PT)', desc: 'Brazil’s Workers’ Party, from the strikes of 1978 to the elections of 2026 — how unionists, Catholics from base communities and the organised left met in one party, the expulsions of 2003, and the court cases with their latest outcome.' },
     ],
   },
   {
@@ -196,14 +197,14 @@ const PRINCIPLES = [
 
 const S = {
   title: 'Cronologia — source-referenced chronologies of contested subjects',
-  metaDesc: 'Open, source-referenced chronologies of contested subjects in political and religious history — twenty-five projects covering movements and institutions of the Catholic Church, the Latin American left, the Traditionalist School, reported Marian apparitions and the Church judgments on them, the relics attributed to Christ, and the intellectuals between them. Every fact cited to a public source.',
+  metaDesc: 'Open, source-referenced chronologies of contested subjects in political and religious history — twenty-six projects covering movements and institutions of the Catholic Church, the Latin American left, the Traditionalist School, reported Marian apparitions and the Church judgments on them, the relics attributed to Christ, and the intellectuals between them. Every fact cited to a public source.',
   subtitle: 'Source-referenced chronologies of contested subjects',
   lead: 'Timelines of organizations, movements and reported events in political and religious history — centred on Latin America, and following subjects beyond it where their story goes. Every fact cited to a public source, every uncertain date flagged, every contested claim attributed to its author. On argued-about ground, a verifiable timeline is more useful than another opinion.',
   masterStrong: '⏳ Master chronology →',
   masterSpan: 'All {events} events of the {projects} projects on one filterable timeline — see the intersections side by side.',
   glossaryStrong: '📖 Shared glossary →',
   glossarySpan: 'Cited definitions of the recurring terms, one page per term, so every chronology links to the same stable explanation instead of redefining it.',
-  groupingStrong: 'Twenty-five chronologies, grouped by subject area.',
+  groupingStrong: 'Twenty-six chronologies, grouped by subject area.',
   groupingNote: 'The groups below are a navigational aid, not a claim about the subjects. Projects listed together are not thereby asserted to share a programme, an alliance, an origin or an identity — several of them are opposed to each other, and the datasets document that with sources. Each chronology stands on its own.',
   cardYears: 'Events {from}–{to}',
   bce: 'BCE',
@@ -325,6 +326,7 @@ ${ANALYTICS}
       --puebla: #c2410c; --puebla-dark: #8a2d08;
       --tfp: #713f12; --tfp-dark: #4a290b;
       --cdv: #4d6127; --cdv-dark: #35431b;
+      --partido: #a626b3; --partido-dark: #74187f;
       --rcc: #be185d; --rcc-dark: #831244;
       --olavo: #7d5a1a; --olavo-dark: #4e3810;
       --guadalupe: #9c3848; --guadalupe-dark: #6e2733;
@@ -358,6 +360,7 @@ ${ANALYTICS}
         --puebla-dark: oklch(from var(--puebla) calc(l * .76) c h);
         --tfp-dark: oklch(from var(--tfp) calc(l * .76) c h);
         --cdv-dark: oklch(from var(--cdv) calc(l * .76) c h);
+        --partido-dark: oklch(from var(--partido) calc(l * .76) c h);
         --rcc-dark: oklch(from var(--rcc) calc(l * .76) c h);
         --olavo-dark: oklch(from var(--olavo) calc(l * .76) c h);
         --guadalupe-dark: oklch(from var(--guadalupe) calc(l * .76) c h);
@@ -410,6 +413,7 @@ ${ANALYTICS}
     .p-puebla { --c: var(--puebla); border-top-color: var(--puebla); } .p-puebla .years, .p-puebla h3 { color: var(--puebla-dark); }
     .p-tfp { --c: var(--tfp); border-top-color: var(--tfp); } .p-tfp .years, .p-tfp h3 { color: var(--tfp-dark); }
     .p-cdv { --c: var(--cdv); border-top-color: var(--cdv); } .p-cdv .years, .p-cdv h3 { color: var(--cdv-dark); }
+    .p-partido { --c: var(--partido); border-top-color: var(--partido); } .p-partido .years, .p-partido h3 { color: var(--partido-dark); }
     .p-rcc { --c: var(--rcc); border-top-color: var(--rcc); } .p-rcc .years, .p-rcc h3 { color: var(--rcc-dark); }
     .p-olavo { --c: var(--olavo); border-top-color: var(--olavo); } .p-olavo .years, .p-olavo h3 { color: var(--olavo-dark); }
     .p-guadalupe { --c: var(--guadalupe); border-top-color: var(--guadalupe); } .p-guadalupe .years, .p-guadalupe h3 { color: var(--guadalupe-dark); }

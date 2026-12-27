@@ -10,6 +10,7 @@ Sitemap: https://cronologia.github.io/celam/sitemap.xml
 Sitemap: https://cronologia.github.io/kofc/sitemap.xml
 Sitemap: https://cronologia.github.io/fsp/sitemap.xml
 Sitemap: https://cronologia.github.io/grupopuebla/sitemap.xml
+Sitemap: https://cronologia.github.io/partido/sitemap.xml
 Sitemap: https://cronologia.github.io/tariqa/sitemap.xml
 Sitemap: https://cronologia.github.io/perennialism/sitemap.xml
 Sitemap: https://cronologia.github.io/guadalupe/sitemap.xml
