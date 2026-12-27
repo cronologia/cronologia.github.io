@@ -1465,11 +1465,13 @@
     {
       "id": "ze-maria",
       "name": "José Maria de Almeida (Zé Maria)",
-      "role": "Metalworker of the Convergência Socialista, arrested in the strike of 1980; expelled in 1992, later leader of the PSTU.",
+      "role": "Metalworker of the Convergência Socialista, one of the leaders of the strikes of 1979 and 1980; expelled in 1992, later leader of the PSTU.",
       "country": "Brazil",
       "sources": [
         "ze-maria-2014",
-        "gazeta-pstu-2010"
+        "gazeta-pstu-2010",
+        "sul21-zemaria-2010",
+        "prudencio-2021"
       ]
     },
     {
@@ -1552,7 +1554,9 @@
       "country": "Brazil",
       "sources": [
         "marina-2009",
-        "ihu-marina-2009"
+        "ihu-marina-2009",
+        "ips-marina-2009",
+        "gazeta-marina-2010"
       ]
     },
     {
@@ -1595,7 +1599,8 @@
       "country": "Brazil",
       "sources": [
         "gleisi-2017",
-        "bdf-gleisi-2017"
+        "bdf-gleisi-2017",
+        "opcao-gleisi-2017"
       ]
     },
     {
@@ -2689,7 +2694,8 @@
       "url": "https://www.gazetadopovo.com.br/republica/edinho-silva-novo-presidente-do-pt/",
       "publisher": "Gazeta do Povo",
       "type": "news",
-      "lang": "pt"
+      "lang": "pt",
+      "issued": "2025-07-08"
     },
     {
       "id": "bdf-gleisi-2017",
@@ -2717,6 +2723,44 @@
       "type": "news",
       "lang": "pt",
       "issued": "2010-06-27"
+    },
+    {
+      "id": "sul21-zemaria-2010",
+      "title": "Zé Maria: “As eleições no Brasil são profundamente antidemocráticas”",
+      "url": "https://sul21.com.br/ultimas-noticiaspolitica/2010/09/ze-maria-as-eleicoes-no-brasil-sao-profundamente-antidemocraticas/",
+      "publisher": "Sul21",
+      "type": "news",
+      "issued": "2010-09-11",
+      "lang": "pt"
+    },
+    {
+      "id": "ips-marina-2009",
+      "title": "BRAZIL: Former Environment Minister Shakes Up Political Scene",
+      "url": "https://www.ipsnews.net/2009/08/brazil-former-environment-minister-shakes-up-political-scene/",
+      "publisher": "Inter Press Service",
+      "type": "news",
+      "issued": "2009-08-20",
+      "lang": "en",
+      "author": "Frayssinet, Fabiana"
+    },
+    {
+      "id": "gazeta-marina-2010",
+      "title": "Em ato falho, Marina admite saudades de petistas",
+      "url": "https://www.gazetadopovo.com.br/vida-publica/em-ato-falho-marina-admite-saudades-de-petistas-07dxgwy7uyti5kf20gub5rxhq/",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "issued": "2010-04-16",
+      "lang": "pt"
+    },
+    {
+      "id": "opcao-gleisi-2017",
+      "title": "Senadora Gleisi Hoffmannn é eleita presidente nacional do PT",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/senadora-gleisi-hoffmannn-e-eleita-presidente-nacional-do-pt-96499/",
+      "publisher": "Jornal Opção",
+      "type": "news",
+      "issued": "2017-06-03",
+      "lang": "pt",
+      "author": "Gouveia, Marcelo"
     }
   ]
 }

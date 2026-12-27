@@ -110,6 +110,7 @@
     "Verifiability over completeness": "Verificabilidad antes que exhaustividad",
     "What's next": "Qué sigue",
     "Years before 1800 are grouped by century, so a cell there covers ten times as many years as a decade cell. Both hide bursts within them: an even shade does not imply an even spread.": "Los años anteriores a 1800 se agrupan por siglo, de modo que una celda de esa parte abarca diez veces más años que una celda de década. Ambas ocultan concentraciones internas: un tono uniforme no implica una distribución uniforme.",
+    "as of {date}": "situación al {date}",
     "date not fully verified — see the project page": "fecha no verificada por completo — vea la página del proyecto",
     "event": "evento",
     "events": "eventos",
@@ -122,7 +123,6 @@
     "← Cronologia": "← Cronologia",
     "← Scroll the grid sideways for earlier periods.": "← Desplace la cuadrícula hacia los lados para ver los períodos anteriores.",
     "⏳ Master chronology →": "⏳ Cronología general →",
-    "📖 Shared glossary →": "📖 Glosario compartido →",
-    "as of {date}": "situación al {date}"
+    "📖 Shared glossary →": "📖 Glosario compartido →"
   }
 }
