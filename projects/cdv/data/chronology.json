@@ -128,7 +128,7 @@
     },
     {
       "label": "How scholars disagree about it",
-      "value": "For Margaret Todaro, cited in the DHBB, the early Centro saw fascism as the natural ally of Catholicism against socialism. Velloso finds veiled sympathy for integralism in A Ordem, but no open support, and quotes an article of 1931 that calls fascism incompatible with Catholic doctrine. Guilherme Arduini warns against treating the group as uniform.",
+      "value": "For Margaret Todaro, cited in the DHBB, the early Centro saw fascism as the natural ally of Catholicism against socialism. The DHBB says that the Centro supported integralism. Velloso finds in A Ordem veiled sympathy for integralism, but no open support; words of sympathy for Mussolini and Hitler; and an article of 1931 that calls fascism incompatible with Catholic doctrine. Guilherme Arduini warns against treating the group as uniform.",
       "sources": [
         "dhbb-cdv",
         "velloso-1978",
@@ -484,6 +484,27 @@
         "goncalves-zulian-2024",
         "soares-2014",
         "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "the-centro-integralism-and-fascism",
+      "year": 1932,
+      "date": "1932–1937",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Centro, integralism and fascism: what historians report",
+      "text": "The DHBB says that the Centro supported three things at the same time: the Vargas government, integralism and the neo-monarchist movement Pátria Nova. It explains this by the Centro's platform, which asked for a strong state able to defend the Church against communism. Some members joined Ação Integralista Brasileira. In the A Ordem of the early 1930s, Mônica Velloso finds “palavras de simpatia a Mussolini e Hitler”, words of sympathy for both and support for their nationalist proposals, together with criticism of “state absolutism”, above all in education. Velloso also reports hostility to Jews, which the review presented as religious and not racial. But in July 1931 Alceu Amoroso Lima wrote in the same review that Catholic doctrine and fascism were incompatible. On integralism the two sources differ: the DHBB speaks of support, Velloso of sympathy that was never open support.",
+      "dateNote": "The years are those the DHBB gives for the integralist movement. The issues of A Ordem could not be opened, so its words are known here through Velloso.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "velloso-1978"
       ]
     },
     {
@@ -1609,7 +1630,7 @@
     {
       "id": "helder-camara",
       "name": "Dom Helder Câmara",
-      "role": "Organiser of Catholic Action's national secretariat (1947) and its general chaplain until 1962; first secretary-general of the CNBB.",
+      "role": "Organiser of Catholic Action's national secretariat (1947) and its general chaplain until 1962; first secretary-general of the CNBB. As a young priest in Ceará he had headed the education section of the integralist movement.",
       "dates": "1909–1999",
       "country": "Brazil",
       "sources": [
@@ -1800,12 +1821,13 @@
       },
       {
         "title": "Integralismo is not Catholic integrism",
-        "text": "Ação Integralista Brasileira was the political movement of Plínio Salgado, founded in 1932. Catholic [[integrismo|integrism]] is a word for a strict position inside the Church. Some Catholics joined Salgado's movement. But Catholic Action's statutes put it outside party politics, and Alceu Amoroso Lima refused to recognise the integralists as the Catholic party.",
+        "text": "Ação Integralista Brasileira was the political movement of Plínio Salgado, founded in 1932. Catholic [[integrismo|integrism]] is a word for a strict position inside the Church. Some Catholics joined Salgado's movement, among them members of the Centro and the young priest Helder Câmara, and the DHBB says that the Centro supported it. But Catholic Action's statutes put it outside party politics, and Alceu Amoroso Lima refused to recognise the integralists as the Catholic party.",
         "sources": [
           "soares-2014",
           "velloso-1978",
           "dhbb-helder",
-          "dhbb-lec"
+          "dhbb-lec",
+          "dhbb-cdv"
         ]
       },
       {

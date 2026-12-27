@@ -24,7 +24,7 @@ is hosted in the portal's repository, in `projects/cdv/`.
 
 ## Status
 
-Written on 2026-12-27: 45 events, 9 facts, 15 figures, 8 organizations, 6
+Written on 2026-12-27: 46 events, 9 facts, 15 figures, 8 organizations, 6
 disambiguation items, 44 references. The main figure is the branch timeline.
 
 Known limits:
