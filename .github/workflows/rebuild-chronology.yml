@@ -40,11 +40,12 @@ jobs:
 
       - name: Rebuild the aggregation and the landing
         run: |
+          node build-projects.js
           node build-chronology.js
           node build-index.js
 
       - name: Check the rebuilt pages
-        run: node --test
+        run: node --test test/*.test.js
 
       - name: Commit and push if anything changed
         run: |

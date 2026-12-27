@@ -70,6 +70,10 @@ page and check the same sources.
 | [`santos`](https://github.com/cronologia/santos) | **Saints** — the canonization paths of the seers | [/santos/](https://cronologia.github.io/santos/) |
 | [`cristo`](https://github.com/cronologia/cristo) | **Jesus of Nazareth and the relics** — the life as the sources date it, and fourteen relics | [/cristo/](https://cronologia.github.io/cristo/) |
 
+Most projects have a repository of their own. A project can also live here, in
+[`projects/`](projects/README.md): same files, same address, and it can move to its
+own repository later.
+
 ### Support repositories
 
 | Repo | Role |
