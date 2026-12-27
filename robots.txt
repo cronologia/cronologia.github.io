@@ -3,6 +3,7 @@ Allow: /
 Sitemap: https://cronologia.github.io/sitemap.xml
 Sitemap: https://cronologia.github.io/fsspx/sitemap.xml
 Sitemap: https://cronologia.github.io/tfp/sitemap.xml
+Sitemap: https://cronologia.github.io/cdv/sitemap.xml
 Sitemap: https://cronologia.github.io/rcc/sitemap.xml
 Sitemap: https://cronologia.github.io/tl/sitemap.xml
 Sitemap: https://cronologia.github.io/celam/sitemap.xml

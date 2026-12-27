@@ -53,6 +53,7 @@ page and check the same sources.
 | [`celam`](https://github.com/cronologia/celam) | **CELAM** — the Latin American bishops' council as an institution, 1955– (interpretation disputes live in `tl`) | [/celam/](https://cronologia.github.io/celam/) |
 | [`grupopuebla`](https://github.com/cronologia/grupopuebla) | **Grupo de Puebla** — the progressive forum of individuals founded 2019, disambiguated from the Foro de São Paulo | [/grupopuebla/](https://cronologia.github.io/grupopuebla/) |
 | [`tfp`](https://github.com/cronologia/tfp) | **TFP / Plinio Corrêa de Oliveira** — the lay traditionalist movement founded 1960, its campaigns, split and heirs | [/tfp/](https://cronologia.github.io/tfp/) |
+| [`cdv`](projects/cdv/) | **Centro Dom Vital and Brazilian Catholic Action** — the lay organisations around the review *A Ordem*, 1921–1968 | [/cdv/](https://cronologia.github.io/cdv/) |
 | [`rcc`](https://github.com/cronologia/rcc) | **Renovação Carismática Católica** — the Catholic Charismatic Renewal, 1967–, with the Brazilian movement | [/rcc/](https://cronologia.github.io/rcc/) |
 | [`kofc`](https://github.com/cronologia/kofc) | **Knights of Columbus** — the Catholic fraternal benefit society founded in New Haven, 1882 | [/kofc/](https://cronologia.github.io/kofc/) |
 | [`olavo`](https://github.com/cronologia/olavo) | **Olavo de Carvalho** — the life, works and reception of the Brazilian philosopher and polemicist | [/olavo/](https://cronologia.github.io/olavo/) |

@@ -1,0 +1,2294 @@
+{
+  "meta": {
+    "title": "Centro Dom Vital and Brazilian Catholic Action — Chronology",
+    "subtitle": "Lay Catholics in Brazil, from the review A Ordem to the end of the student movements, 1921–1968",
+    "description": "A sourced chronology of the Centro Dom Vital, the Catholic Electoral League and Brazilian Catholic Action: how a small circle of writers in Rio grew into a national lay movement, and how its members parted.",
+    "language": "en",
+    "lastUpdated": "2026-12-27",
+    "layout": "river",
+    "siteUrl": "https://cronologia.github.io/cdv/",
+    "vizChips": [
+      {
+        "href": "#branch-timeline",
+        "label": "Who left, and when"
+      },
+      {
+        "href": "#threads",
+        "label": "Four threads"
+      },
+      {
+        "href": "#chronology-spine",
+        "label": "Events by decade"
+      }
+    ],
+    "dataQualityNote": "Many dates rest on one reference work, the Dicionário Histórico-Biográfico Brasileiro (DHBB) of FGV CPDOC; the entries say so where it is the only source. Several of the academic studies also rely on the same few books, by Bruneau, Mainwaring, Beozzo and Azzi, so two citations are not always two independent witnesses. The issues of A Ordem themselves could not be opened: what the review said is quoted from historians. Judgements on politics are given with the name of the person who makes them.",
+    "threads": {
+      "note": "The lanes are ours. They sort the events by the body that acted; an event can be in more than one lane.",
+      "lanes": [
+        {
+          "id": "centro",
+          "label": "The Centro and A Ordem",
+          "basis": "The association, its review and its own institutions. The DHBB and Godoy and Miguel treat them as one history.",
+          "sources": [
+            "dhbb-cdv",
+            "godoy-miguel-2017"
+          ]
+        },
+        {
+          "id": "politics",
+          "label": "Politics and elections",
+          "basis": "Campaigns, laws and elections in which the Centro or the LEC took part.",
+          "sources": [
+            "dhbb-lec",
+            "velloso-1978"
+          ]
+        },
+        {
+          "id": "acb",
+          "label": "Catholic Action",
+          "basis": "The national organisation, its statutes and its leaders, as the DHBB entry on the ACB defines it.",
+          "sources": [
+            "dhbb-acb"
+          ]
+        },
+        {
+          "id": "youth",
+          "label": "Youth branches",
+          "basis": "The AUC, JUC, JEC and JOC. The sources treat them as movements with a life of their own, above all after 1950.",
+          "sources": [
+            "dhbb-juc",
+            "paula-2007"
+          ]
+        }
+      ]
+    }
+  },
+  "chronologySpine": {},
+  "facts": [
+    {
+      "label": "What it was",
+      "value": "The Centro Dom Vital was a civil association of Catholic lay people “for the study, discussion and apostolate” of the Church's doctrine. Most members were intellectuals.",
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-sobral"
+      ]
+    },
+    {
+      "label": "Its review",
+      "value": "A Ordem, first published in August 1921, is nine months older than the Centro. It became the Centro's official organ and stopped in 1964.",
+      "sources": [
+        "dhbb-cdv",
+        "neves-2025",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "label": "The name",
+      "value": "It honours Dom Vital (1844–1878), bishop of Olinda, who was arrested in 1874 in the conflict between the bishops and the Empire of Brazil.",
+      "sources": [
+        "neves-2025",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "label": "Who led it",
+      "value": "Jackson de Figueiredo (1922–1928) and Alceu Amoroso Lima, from 1928 to 1966 according to the DHBB and to 1964 according to Godoy and Miguel. Gustavo Corção led it during Alceu's absence in 1951–1953.",
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-alceu",
+        "dhbb-corcao",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "label": "Size",
+      "value": "In Rio, from about 50 members in 1928 to about 500 in 1935, and about 650 in the 1950s. The scholar Scott Mainwaring, quoted by Godoy and Miguel, calls it “um instituto católico pequeno, mas de grande influência”.",
+      "sources": [
+        "dhbb-cdv",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "label": "What Catholic Action was",
+      "value": "A national organisation of lay people under the bishops, started in 1935 at the wish of Pius XI. Its statutes placed it “fora e acima” (outside and above) party politics.",
+      "sources": [
+        "soares-2014",
+        "dhbb-acb",
+        "quamvis-nostra"
+      ]
+    },
+    {
+      "label": "Its youth branches",
+      "value": "From 1950, five national movements: JAC (young people of the countryside), JEC (secondary school), JIC (“independent” circles), JOC (workers) and JUC (university).",
+      "sources": [
+        "dhbb-juc",
+        "paula-2007",
+        "costa-2024"
+      ]
+    },
+    {
+      "label": "How scholars disagree about it",
+      "value": "For Margaret Todaro, cited in the DHBB, the early Centro saw fascism as the natural ally of Catholicism against socialism. The DHBB says that the Centro supported integralism. Velloso finds in A Ordem veiled sympathy for integralism, but no open support; words of sympathy for Mussolini and Hitler; and an article of 1931 that calls fascism incompatible with Catholic doctrine. Guilherme Arduini warns against treating the group as uniform.",
+      "sources": [
+        "dhbb-cdv",
+        "velloso-1978",
+        "intelectuais-militancia-2012"
+      ]
+    },
+    {
+      "label": "After 1968",
+      "value": "This chronology ends in 1968, but the Centro did not. It reopened in November 1973, A Ordem returned in 1974, and Sobral Pinto became president again in January 1980.",
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-sobral",
+        "godoy-miguel-2017"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "a-ordem-first-issue",
+      "year": 1921,
+      "date": "1921-08",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "First issue of A Ordem",
+      "text": "A group of Catholic laymen led by Jackson de Figueiredo starts the monthly review A Ordem (“Order”), with the approval of Dom Sebastião Leme. Alceu Amoroso Lima later explained the name: Jackson wanted to fight “contra a Desordem em todos os domínios”, against disorder in every field.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "jackson-de-figueiredo",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "godoy-miguel-2017",
+        "neves-2025",
+        "velloso-1978",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "centro-dom-vital-founded",
+      "year": 1922,
+      "date": "1922-05",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Centro Dom Vital is founded",
+      "text": "Jackson de Figueiredo founds the Centro Dom Vital with the help of Dom Sebastião Leme, then coadjutor archbishop. It is an association of Catholic intellectuals, with a library, lectures and A Ordem as its official organ. First board: Jackson (president), Hamilton Nogueira (vice-president), Perilo Gomes, José Vicente de Sousa and Vilhena de Morais; the Jesuit Leonel Franca is chaplain. Leme approved the statutes in A Ordem, calling the foundation an event “de grande alcance religioso e social para o Brasil”. The name honours Dom Vital, the bishop of Olinda.",
+      "dateClaims": [
+        {
+          "year": 1922,
+          "date": "1922-05",
+          "by": "the DHBB, and Neves (2025), who adds that 25 Catholic intellectuals met that month",
+          "sources": [
+            "dhbb-cdv",
+            "neves-2025"
+          ]
+        },
+        {
+          "year": 1922,
+          "date": "1922-04",
+          "by": "Godoy and Miguel (2017), citing Riolando Azzi",
+          "sources": [
+            "godoy-miguel-2017"
+          ]
+        },
+        {
+          "year": 1921,
+          "by": "Segenreich, in a study of the PUC-Rio",
+          "sources": [
+            "segenreich-puc"
+          ]
+        }
+      ],
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "jackson-de-figueiredo",
+        "sebastiao-leme",
+        "hamilton-nogueira",
+        "leonel-franca"
+      ],
+      "highlight": "Centro Dom Vital",
+      "sources": [
+        "dhbb-cdv",
+        "neves-2025",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "campaign-for-religious-amendments",
+      "year": 1925,
+      "date": "1925-05",
+      "dateVerified": false,
+      "place": "Brazil",
+      "title": "Campaign for “religious amendments” to the Constitution",
+      "text": "When President Bernardes proposes to revise the Constitution, Leme and Jackson start a campaign through the Centro and A Ordem. They ask for religious teaching in state schools and for recognition of Catholicism as the religion of the majority. Neither amendment passes. The DHBB names Protestants, Freemasons and agnostics among the opponents.",
+      "dateNote": "Only the DHBB (the biographical dictionary of FGV CPDOC) gives this date among the sources that could be opened.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "jackson-de-figueiredo",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-lec"
+      ]
+    },
+    {
+      "id": "jackson-heads-the-censorship",
+      "year": 1925,
+      "date": "1925–1926",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Jackson de Figueiredo heads the government's censorship",
+      "text": "In its first year the Centro had backed Artur Bernardes for president against Nilo Peçanha. Jackson later quarrelled with him, was reconciled, and becomes the government's chief censor, working with the lawyer Sobral Pinto. According to the DHBB, Jackson usually acted in politics as an individual and not for the Church, but he often used the Centro and A Ordem to do it.",
+      "dateNote": "Only the DHBB (the biographical dictionary of FGV CPDOC) gives this date among the sources that could be opened.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "jackson-de-figueiredo",
+        "sobral-pinto"
+      ],
+      "sources": [
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "alceu-amoroso-lima-converts",
+      "year": 1928,
+      "date": "1928-06",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Alceu Amoroso Lima returns to the Church",
+      "text": "After four years of letters with Jackson de Figueiredo and reading Maritain and Chesterton, the literary critic Alceu Amoroso Lima (pen name Tristão de Ataíde) makes his profession of faith before Father Leonel Franca, goes to confession and takes communion for the first time as an adult.",
+      "dateNote": "Only the DHBB (the biographical dictionary of FGV CPDOC) gives this date among the sources that could be opened.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "jackson-de-figueiredo",
+        "leonel-franca"
+      ],
+      "sources": [
+        "dhbb-alceu"
+      ]
+    },
+    {
+      "id": "jackson-de-figueiredo-drowns",
+      "year": 1928,
+      "date": "1928-11-04",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Jackson de Figueiredo drowns; Alceu Amoroso Lima takes over",
+      "text": "Jackson falls into the sea while fishing with his young son and dies at 37. Within days Alceu Amoroso Lima takes over the Centro and A Ordem. On 26 February 1929 Leme writes that the review is starting “uma nova phase” as an organ of Catholic culture only. Historians describe the change differently: Godoy and Miguel see a move from party politics to doctrine and culture; the DHBB says that the new leader, though more liberal, kept the conservative line.",
+      "dateClaims": [
+        {
+          "year": 1928,
+          "date": "1928-11-04",
+          "by": "Hamilton Nogueira, quoted by Godoy and Miguel (2017); Neves (2025); Jalles de Paula (2012)",
+          "sources": [
+            "godoy-miguel-2017",
+            "neves-2025",
+            "intelectuais-militancia-2012"
+          ]
+        },
+        {
+          "year": 1928,
+          "date": "1928-11-14",
+          "by": "Soares (2014)",
+          "sources": [
+            "soares-2014"
+          ]
+        },
+        {
+          "year": 1928,
+          "date": "1928-12",
+          "by": "the DHBB entry on Alceu Amoroso Lima",
+          "sources": [
+            "dhbb-alceu"
+          ]
+        }
+      ],
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "jackson-de-figueiredo",
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "godoy-miguel-2017",
+        "neves-2025",
+        "intelectuais-militancia-2012",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "acao-universitaria-catolica",
+      "year": 1929,
+      "date": "1929",
+      "dateVerified": false,
+      "place": "Rio de Janeiro and São Paulo, Brazil",
+      "title": "Catholic University Action (AUC) begins",
+      "text": "The Centro opens its first branch for students, the Ação Universitária Católica. Soares records a foundation in Rio by Alceu Amoroso Lima and another in São Paulo by Plinio Corrêa de Oliveira, both in 1929. The Rio students publish the review Vida; from July 1930 A Ordem has a section for them. In 1935 the AUC becomes the Juventude Universitária Católica (JUC).",
+      "dateClaims": [
+        {
+          "year": 1929,
+          "by": "Alceu Amoroso Lima's memoir, used by Godoy and Miguel (2017), and Soares (2014)",
+          "sources": [
+            "godoy-miguel-2017",
+            "soares-2014"
+          ]
+        },
+        {
+          "year": 1930,
+          "by": "the DHBB: “at the beginning of the 1930s”",
+          "sources": [
+            "dhbb-cdv",
+            "dhbb-juc"
+          ]
+        }
+      ],
+      "threads": [
+        "centro",
+        "youth"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "plinio-correa-de-oliveira"
+      ],
+      "sources": [
+        "godoy-miguel-2017",
+        "soares-2014",
+        "velloso-1978",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "the-centro-and-the-1930-revolution",
+      "year": 1930,
+      "date": "1930",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The 1930 revolution divides the Centro",
+      "text": "Pedro de Oliveira Ribeiro, chief of police of President Washington Luís, asks the Centro to speak against the “revolutionary spirit”; Sobral Pinto wants it to support the revolution. Alceu Amoroso Lima keeps the Centro out of the dispute, though he criticises the movement in his own name. After Getúlio Vargas wins, the Centro supports the new government. The DHBB links this to the almost official recognition that the Church then received. In the São Paulo revolt of 1932 the Centro again took no side. Sobral Pinto kept criticising the government in A Ordem from 1931; Leme pressed for an end to the column, which closed in 1933.",
+      "dateNote": "Three entries of the same dictionary, the DHBB; no independent source was opened.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "sobral-pinto",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-alceu",
+        "dhbb-sobral"
+      ]
+    },
+    {
+      "id": "religious-teaching-decree",
+      "year": 1931,
+      "date": "1931-04-30",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Decree 19.941 allows religious teaching in state schools",
+      "text": "Vargas's provisional government makes religious teaching optional in primary, secondary and teacher-training schools. At least twenty pupils must ask for it, and parents may have a child excused. A Ordem praises the decree. The DHBB credits the Centro's contacts in the education ministry; Neves stresses the talks between Father Franca and the minister Francisco Campos.",
+      "threads": [
+        "politics"
+      ],
+      "figures": [
+        "leonel-franca"
+      ],
+      "sources": [
+        "decreto-19941",
+        "dhbb-cdv",
+        "velloso-1978",
+        "neves-2025"
+      ]
+    },
+    {
+      "id": "instituto-catolico-de-estudos-superiores",
+      "year": 1932,
+      "date": "1932-05",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Catholic Institute of Higher Studies opens",
+      "text": "The Centro starts courses in theology, philosophy and sociology for lay people, in the presence of Cardinal Leme and the nuncio. The same year it moves to a house on Praça 15, its home for twenty years. From 1933 the German Benedictine Martinho Michler teaches liturgy there. At a retreat for AUC students he celebrates, according to Costa (quoted by Godoy and Miguel), the first Mass facing the people in Brazil; the authors date the Brazilian liturgical movement from this circle.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "leonel-franca",
+        "sobral-pinto",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "godoy-miguel-2017",
+        "velloso-1978",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "liga-eleitoral-catolica-founded",
+      "year": 1932,
+      "date": "1932",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Leme creates the Catholic Electoral League (LEC)",
+      "text": "Alceu Amoroso Lima and Sobral Pinto propose a Catholic party for the coming elections. Leme refuses: he wants a body that stands beside or above the parties. The LEC registers Catholic voters and recommends candidates who accept its programme. Pandiá Calógeras is its honorary president and Alceu its secretary-general; most of the Centro's branches do its work in the states.",
+      "dateClaims": [
+        {
+          "year": 1932,
+          "by": "the DHBB entry on the LEC, Velloso (1978) and Soares (2014)",
+          "sources": [
+            "dhbb-lec",
+            "velloso-1978",
+            "soares-2014"
+          ]
+        },
+        {
+          "year": 1933,
+          "by": "the DHBB entry on Sobral Pinto",
+          "sources": [
+            "dhbb-sobral"
+          ]
+        }
+      ],
+      "threads": [
+        "politics",
+        "centro"
+      ],
+      "figures": [
+        "sebastiao-leme",
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "sobral-pinto"
+      ],
+      "highlight": "Electoral League",
+      "sources": [
+        "dhbb-lec",
+        "velloso-1978",
+        "goncalves-zulian-2024",
+        "soares-2014",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "the-centro-integralism-and-fascism",
+      "year": 1932,
+      "date": "1932–1937",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Centro, integralism and fascism: what historians report",
+      "text": "The DHBB says that the Centro supported three things at the same time: the Vargas government, integralism and the neo-monarchist movement Pátria Nova. It explains this by the Centro's platform, which asked for a strong state able to defend the Church against communism. Some members joined Ação Integralista Brasileira. In the A Ordem of the early 1930s, Mônica Velloso finds “palavras de simpatia a Mussolini e Hitler”, words of sympathy for both and support for their nationalist proposals, together with criticism of “state absolutism”, above all in education. Velloso also reports hostility to Jews, which the review presented as religious and not racial. But in July 1931 Alceu Amoroso Lima wrote in the same review that Catholic doctrine and fascism were incompatible. On integralism the two sources differ: the DHBB speaks of support, Velloso of sympathy that was never open support.",
+      "dateNote": "The years are those the DHBB gives for the integralist movement. The issues of A Ordem could not be opened, so its words are known here through Velloso.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "velloso-1978"
+      ]
+    },
+    {
+      "id": "lec-publishes-its-programme",
+      "year": 1933,
+      "date": "1933-03",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The LEC publishes its programme",
+      "text": "Candidates who want the League's support must accept three points: marriage without divorce, with civil effect for the religious wedding; religious teaching in state schools; and chaplains in the armed forces, prisons and hospitals. The full list has ten points, including freedom for Catholic unions and defence of private property. According to the DHBB, the integralists of Plínio Salgado asked the League to recognise them as the Catholic party, and Alceu Amoroso Lima refused.",
+      "dateClaims": [
+        {
+          "year": 1933,
+          "date": "1933-03",
+          "by": "the DHBB, which cites newspapers of 12–14 March 1933",
+          "sources": [
+            "dhbb-lec"
+          ]
+        },
+        {
+          "year": 1932,
+          "date": "1932-03",
+          "by": "Gonçalves and Zulian (2024)",
+          "sources": [
+            "goncalves-zulian-2024"
+          ]
+        }
+      ],
+      "threads": [
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "dhbb-lec",
+        "dhbb-alceu",
+        "goncalves-zulian-2024"
+      ]
+    },
+    {
+      "id": "constituent-assembly-election",
+      "year": 1933,
+      "date": "1933-05-03",
+      "dateVerified": true,
+      "place": "Brazil",
+      "title": "Election of the Constituent Assembly",
+      "text": "Most candidates backed by the LEC are elected. In São Paulo the League joins the Chapa Única list and elects five deputies, among them Plinio Corrêa de Oliveira, president of its state board. Its claim to be above parties is disputed. In Ceará it became a party itself. In Rio Grande do Sul it told voters to choose the PRL, and almost all the state board resigned in protest: the letter, printed on 11 June 1933, says that the secretary had changed an agreed statement.",
+      "threads": [
+        "politics"
+      ],
+      "figures": [
+        "plinio-correa-de-oliveira"
+      ],
+      "sources": [
+        "dhbb-lec",
+        "monteiro-2008",
+        "goncalves-zulian-2024"
+      ]
+    },
+    {
+      "id": "constitution-of-1934",
+      "year": 1934,
+      "date": "1934-07-16",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The 1934 Constitution accepts the LEC's main demands",
+      "text": "The text opens with trust in God. It protects marriage as indissoluble (art. 144), gives civil effect to religious weddings (art. 146), puts optional religious teaching in the timetable of state schools (art. 153) and allows religious assistance in the army, hospitals and prisons. The political scientist Thomas Bruneau, quoted in the DHBB, calls it “uma grande vitória para a Igreja”. In A Ordem Alceu Amoroso Lima wrote that Catholics were not asking for privileges.",
+      "threads": [
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "constituicao-1934",
+        "dhbb-lec",
+        "velloso-1978",
+        "soares-2014"
+      ]
+    },
+    {
+      "id": "acao-catolica-brasileira-founded",
+      "year": 1935,
+      "date": "1935-06-09",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The bishops promulgate the statutes of Brazilian Catholic Action",
+      "text": "Leme had sent the statutes to Rome on 24 August 1934. On the feast of Pentecost the bishops order Catholic Action to be set up in every diocese. It is defined as the laity's organised share in the apostolate of the hierarchy, outside and above party politics. On the Italian model it has four branches: men, women, young men and young women. Alceu Amoroso Lima is the national president. The AUC becomes the JUC, and the workers' groups the JOC. The Coligação Católica Brasileira, the coalition of lay associations that Leme had formed in 1929, is wound up; only the Centro keeps its place, as an auxiliary association.",
+      "dateClaims": [
+        {
+          "year": 1935,
+          "date": "1935-06-09",
+          "by": "a document of the Campinas diocesan board, which quotes the bishops' order (“aos nove de Junho, festa de Pentecostes, de 1935”), and Silva (2022)",
+          "sources": [
+            "campinas-acb",
+            "silva-2022"
+          ]
+        },
+        {
+          "year": 1935,
+          "date": "1935-07-09",
+          "by": "Costa (2024), who also says “Pentecost”; in 1935 Pentecost fell on 9 June",
+          "sources": [
+            "costa-2024"
+          ]
+        }
+      ],
+      "threads": [
+        "acb",
+        "centro",
+        "youth"
+      ],
+      "figures": [
+        "sebastiao-leme",
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "highlight": "Catholic Action",
+      "sources": [
+        "campinas-acb",
+        "silva-2022",
+        "soares-2014",
+        "velloso-1978",
+        "dhbb-acb",
+        "dhbb-cdv",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "alceu-on-the-parties-of-1935",
+      "year": 1935,
+      "date": "1935-07",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "A Ordem judges the political forces of 1935",
+      "text": "In “A Igreja e o momento político” Alceu Amoroso Lima rejects the National Liberation Alliance (ANL) as the main opponent of the Church. He writes that integralism is the movement closest to Catholics, but that he would side with the government if he had to choose. Velloso describes the review's attitude as “velada simpatia, nunca o apoiando abertamente”: veiled sympathy for integralism, never open support. He set conditions for Catholics who joined it, including no link with Catholic Action.",
+      "threads": [
+        "centro",
+        "politics"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "rodrigues-2013",
+        "velloso-1978"
+      ]
+    },
+    {
+      "id": "pius-xi-letter-quamvis-nostra",
+      "year": 1935,
+      "date": "1935-10-27",
+      "dateVerified": true,
+      "place": "Vatican City",
+      "title": "Pius XI writes to the Brazilian bishops on Catholic Action",
+      "text": "The letter Quamvis Nostra, to Cardinal Leme and the bishops, asks them to train lay apostles and to bring the existing associations together in Catholic Action. By its nature, he adds, Catholic Action must keep away from every party-political activity. A Ordem prints the letter in January 1936.",
+      "threads": [
+        "acb"
+      ],
+      "figures": [
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "quamvis-nostra",
+        "barbosa-2007",
+        "vieira-2024",
+        "velloso-1978"
+      ]
+    },
+    {
+      "id": "estado-novo-stops-the-lec",
+      "year": 1937,
+      "date": "1937-11-10",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Estado Novo stops the LEC",
+      "text": "Vargas replaces the 1934 Constitution and bans the parties. The League can no longer work, though the Church keeps its “guarantees and freedoms” in practice. By then the Centro has reached its widest extent: about twenty branches according to the DHBB, thirteen according to Arduini, cited by Godoy and Miguel. The League came back for the elections of 1945 and 1950, with less weight.",
+      "threads": [
+        "politics",
+        "centro"
+      ],
+      "sources": [
+        "dhbb-lec",
+        "dhbb-sobral",
+        "dhbb-cdv",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "alceu-turns-to-maritain",
+      "year": 1940,
+      "date": "c. 1940",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Alceu Amoroso Lima turns to Maritain",
+      "text": "Influenced by Jacques Maritain's “integral humanism”, Alceu begins to go back to liberal and democratic positions. He proposes a new platform for the Centro and rejects integralist ideas. The change divides Catholics who had worked together under Jackson: Foresti places the clearest conflict between Alceu and Plinio Corrêa de Oliveira in these years.",
+      "dateNote": "The sources describe a gradual change around 1940, not an event with a day.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "plinio-correa-de-oliveira"
+      ],
+      "sources": [
+        "dhbb-alceu",
+        "dhbb-cdv",
+        "foresti-2016"
+      ]
+    },
+    {
+      "id": "catholic-faculties-open",
+      "year": 1941,
+      "date": "1941-03",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Catholic Faculties, later PUC-Rio, begin classes",
+      "text": "The law and philosophy courses open with Father Leonel Franca as rector. The government had authorised them in a decree published on 30 October 1940. Segenreich and Arduini (cited by Godoy and Miguel) link the university to the experience of the Centro's Instituto Católico. The DHBB says that until then the Centro had been the main intellectual centre of Brazilian Catholicism.",
+      "dateClaims": [
+        {
+          "year": 1941,
+          "date": "1941-03",
+          "by": "PUC-Rio's own history and Segenreich",
+          "sources": [
+            "puc-rio-historia",
+            "segenreich-puc"
+          ]
+        },
+        {
+          "year": 1941,
+          "date": "1941-04",
+          "by": "the DHBB",
+          "sources": [
+            "dhbb-cdv"
+          ]
+        },
+        {
+          "year": 1940,
+          "by": "Soares (2014), for the official foundation",
+          "sources": [
+            "soares-2014"
+          ]
+        }
+      ],
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "leonel-franca",
+        "sebastiao-leme"
+      ],
+      "sources": [
+        "puc-rio-historia",
+        "segenreich-puc",
+        "godoy-miguel-2017",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "cardinal-leme-dies",
+      "year": 1942,
+      "date": "1942-10-17",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Cardinal Leme dies",
+      "text": "The Centro and Catholic Action lose the bishop who had created or protected them. Several authors see a gap in the leadership of the Brazilian Church after his death. His successor in Rio, Dom Jaime de Barros Câmara, takes office on 15 September 1943 and does not share his closeness to Alceu Amoroso Lima.",
+      "threads": [
+        "centro",
+        "acb"
+      ],
+      "figures": [
+        "sebastiao-leme",
+        "jaime-de-barros-camara",
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "silva-2022",
+        "dhbb-camara",
+        "barbosa-2007",
+        "intelectuais-militancia-2012"
+      ]
+    },
+    {
+      "id": "em-defesa-da-acao-catolica",
+      "year": 1943,
+      "date": "1943",
+      "dateVerified": true,
+      "place": "São Paulo, Brazil",
+      "title": "Plinio Corrêa de Oliveira publishes Em Defesa da Ação Católica",
+      "text": "Plinio, president of São Paulo's Catholic Action since 1940, argues that errors of doctrine are entering the movement, above all on the freedom of lay people towards the hierarchy. The nuncio Aloisi Masella writes the preface. For the biographer Roberto de Mattei, who sympathises with Plinio, it was the first broad reply to progressivism in Brazil. Zanotto says that it completed the conservatives' break with Catholic Action.",
+      "dateClaims": [
+        {
+          "year": 1943,
+          "date": "1943-03",
+          "by": "Caldeira (2013)",
+          "sources": [
+            "caldeira-2013"
+          ]
+        },
+        {
+          "year": 1943,
+          "date": "1943-06",
+          "by": "Roberto de Mattei",
+          "sources": [
+            "mattei-defence"
+          ]
+        }
+      ],
+      "threads": [
+        "acb"
+      ],
+      "figures": [
+        "plinio-correa-de-oliveira"
+      ],
+      "sources": [
+        "caldeira-2013",
+        "mattei-defence",
+        "zanotto-2020",
+        "foresti-2016"
+      ]
+    },
+    {
+      "id": "plinios-group-leaves-catholic-action",
+      "year": 1943,
+      "date": "1943",
+      "dateVerified": false,
+      "place": "São Paulo, Brazil",
+      "title": "Plinio's group leaves Catholic Action",
+      "text": "According to the DHBB, the group left in 1943 because it opposed the new ideas of the Belgian priest Joseph Cardijn. Zanotto says that Plinio lost the presidency of the archdiocesan board, and links this to the appointment of Dom Carlos Carmelo de Vasconcelos Motta as archbishop, which Zanotto also places in 1943. But the DHBB dates that appointment to August 1944, so the loss of the post may belong to that year. What the group did next is told in the TFP chronology.",
+      "dateClaims": [
+        {
+          "year": 1943,
+          "by": "Zanotto (2020) for the loss of the post; the DHBB for the group's departure",
+          "sources": [
+            "zanotto-2020",
+            "dhbb-acb"
+          ]
+        },
+        {
+          "year": 1944,
+          "by": "English Wikipedia and the TFP chronology of this family for the loss of the post; the DHBB and Soares (2014) for the arrival of the new archbishop",
+          "sources": [
+            "wikipedia-plinio",
+            "cronologia-tfp",
+            "dhbb-mota",
+            "soares-2014"
+          ]
+        }
+      ],
+      "threads": [
+        "acb"
+      ],
+      "figures": [
+        "plinio-correa-de-oliveira"
+      ],
+      "sources": [
+        "dhbb-acb",
+        "zanotto-2020",
+        "dhbb-mota",
+        "soares-2014",
+        "wikipedia-plinio",
+        "cronologia-tfp"
+      ]
+    },
+    {
+      "id": "alceu-leaves-catholic-action",
+      "year": 1945,
+      "date": "1945",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Alceu Amoroso Lima leaves the presidency of Catholic Action",
+      "text": "After ten years he goes, “forçado pelas divergências” with Dom Jaime Câmara, who according to the DHBB did not accept his more open line. He stays at the head of the Centro. When the Vargas regime falls the same year, members of the Centro go different ways in politics, without directions from it: to the UDN, the Christian Democrats or Sobral Pinto's Democratic Resistance.",
+      "threads": [
+        "acb",
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "jaime-de-barros-camara",
+        "sobral-pinto"
+      ],
+      "sources": [
+        "dhbb-alceu",
+        "soares-2014",
+        "dhbb-cdv",
+        "intelectuais-militancia-2012"
+      ]
+    },
+    {
+      "id": "national-secretariat-of-catholic-action",
+      "year": 1947,
+      "date": "1947",
+      "dateVerified": true,
+      "place": "Belo Horizonte, Brazil",
+      "title": "Helder Câmara organises the national secretariat",
+      "text": "A first national meeting in Rio (31 May to 9 June 1946) had adopted new statutes. Now a congress in Belo Horizonte, with 29 bishops, decides to create a national secretariat and a review for chaplains. Father Helder Câmara is put in charge and becomes the general chaplain of Catholic Action, a post he keeps until 1962. Silva dates the congress from 31 August to 7 September.",
+      "threads": [
+        "acb"
+      ],
+      "figures": [
+        "helder-camara"
+      ],
+      "sources": [
+        "silva-2022",
+        "dhbb-helder",
+        "dhbb-acb",
+        "dhbb-camara",
+        "soares-2014"
+      ]
+    },
+    {
+      "id": "joc-organised-nationally",
+      "year": 1948,
+      "date": "1948",
+      "dateVerified": true,
+      "place": "São Paulo, Brazil",
+      "title": "The Catholic workers' youth (JOC) is organised nationally",
+      "text": "Groups had existed in several cities since the early 1930s. Estevez says that the bishops recognised the JOC at its first national study week, in São Paulo in October 1948. Silva credits Father José Távora, who founded it in Rio that year on the model of the Belgian priest Joseph Cardijn: young workers acting among their own. Its method, “see, judge, act”, became the pattern for the other youth branches.",
+      "threads": [
+        "youth",
+        "acb"
+      ],
+      "sources": [
+        "estevez-2011",
+        "silva-2022",
+        "dhbb-acb",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "catholic-action-reorganised-by-milieu",
+      "year": 1950,
+      "date": "1950-07",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Catholic Action is reorganised by social milieu",
+      "text": "The fourth national week replaces the Italian model, based on age and sex, with the French, Belgian and Canadian one, based on milieu. Five youth movements are now national: JAC (country), JEC (secondary school), JIC (“independent” circles), JOC (workers) and JUC (university). Each bishop could still decide whether to adopt it. Paula notes the paradox: the statutes kept the laity under the hierarchy, but the new form gave the movements the room to move away from it.",
+      "threads": [
+        "acb",
+        "youth"
+      ],
+      "figures": [
+        "helder-camara"
+      ],
+      "highlight": "Five youth movements",
+      "sources": [
+        "paula-2007",
+        "silva-2022",
+        "dhbb-juc",
+        "dhbb-acb"
+      ]
+    },
+    {
+      "id": "corcao-leads-the-centro",
+      "year": 1951,
+      "date": "1951–1953",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Gustavo Corção leads the Centro while Alceu is away",
+      "text": "Alceu Amoroso Lima goes to work in Washington and Corção takes his place. He speaks to JUC groups in many cities. When Alceu returns in 1953 the two leaders disagree, and the DHBB speaks of an internal crisis that lasted ten years. In 1952, after twenty years, the Centro also has to leave its house on Praça 15.",
+      "dateClaims": [
+        {
+          "year": 1951,
+          "by": "the DHBB, in the entries on the Centro and on Corção",
+          "sources": [
+            "dhbb-cdv",
+            "dhbb-corcao"
+          ]
+        },
+        {
+          "year": 1950,
+          "by": "Jalles de Paula (2012), for Alceu's departure",
+          "sources": [
+            "intelectuais-militancia-2012"
+          ]
+        }
+      ],
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "gustavo-corcao",
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-corcao",
+        "intelectuais-militancia-2012",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "cnbb-grows-out-of-catholic-action",
+      "year": 1952,
+      "date": "1952",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The bishops' conference grows out of Catholic Action",
+      "text": "Helder Câmara, chaplain of Catholic Action, uses its secretariat to prepare the [[cnbb|CNBB]] and becomes its first secretary-general. Barbosa says that the conference worked at first in the rooms of Catholic Action and with its militants. The DHBB draws a consequence: the movement now dealt with a national body instead of single bishops, and gained freedom. Silva gives the date 14 October. The CNBB's own history is told in other chronologies of this family.",
+      "threads": [
+        "acb"
+      ],
+      "figures": [
+        "helder-camara"
+      ],
+      "sources": [
+        "dhbb-acb",
+        "dhbb-helder",
+        "barbosa-2007",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "the-centro-gets-its-own-house",
+      "year": 1957,
+      "date": "1957-06-17",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The Centro opens its own house and a youth wing",
+      "text": "From 17 to 24 June the Centro celebrates its first home of its own, after what Alceu Amoroso Lima calls 35 years as nomads. On 4 November, the anniversary of Jackson's death, students and young graduates form the Ala Moça. Godoy and Miguel, who take these dates from A Ordem, see a new start; the Centro had about 650 members and wanted a thousand.",
+      "dateNote": "One study only, which quotes A Ordem of 1957 and 1958. The issues themselves could not be opened.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide"
+      ],
+      "sources": [
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "the-historical-ideal-debate",
+      "year": 1959,
+      "date": "1959-07-12",
+      "dateVerified": true,
+      "place": "Belo Horizonte, Brazil",
+      "title": "The JUC debates a “historical ideal” for Brazil",
+      "text": "At the ninth national council (12–18 July) Father Almery Bezerra, chaplain in Recife, proposes that the JUC work out a “historical ideal”, a term from Maritain, to guide Christians in politics. Silva calls the meeting the great turning point of the movement: political action became part of its idea of mission.",
+      "threads": [
+        "youth"
+      ],
+      "sources": [
+        "gaviao-2008",
+        "silva-2022",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "jucs-ten-year-congress",
+      "year": 1960,
+      "date": "1960",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The JUC's ten-year congress calls for structural change",
+      "text": "The Centre-West team, led by students from Belo Horizonte such as Herbert José de Souza, presents a text on a Christian historical ideal for the Brazilian people. It condemns capitalism “as it was realised in history” and asks for land reform and state control of basic industries. Some bishops and chaplains object. In the same year the JUC allies with communists and others on the left in elections of the National Union of Students (UNE).",
+      "dateNote": "The DHBB calls the text “Algumas diretivas…” and names Herbert José de Souza; Gavião calls it “Algumas diretrizes…” and says that Antônio Otávio Cintra presented it.",
+      "threads": [
+        "youth"
+      ],
+      "figures": [
+        "herbert-jose-de-souza"
+      ],
+      "sources": [
+        "dhbb-juc",
+        "gaviao-2008",
+        "dias-2008"
+      ]
+    },
+    {
+      "id": "basic-education-movement-meb",
+      "year": 1961,
+      "date": "1961-03-21",
+      "dateVerified": true,
+      "place": "Brazil",
+      "title": "The Basic Education Movement (MEB) begins",
+      "text": "Decree 50.370 supports radio schools run by the bishops' conference in the poorer regions. Bishops sit on the national board, but lay people run the movement, and the DHBB says that most of them came from Catholic Action, mainly secondary and university students who saw in it a way to come closer to the poor. In 1961 the bishops told the JUC to work there and not with the Peasant Leagues.",
+      "threads": [
+        "youth",
+        "acb"
+      ],
+      "sources": [
+        "decreto-50370",
+        "dhbb-meb",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "puc-students-manifesto-and-corcao",
+      "year": 1961,
+      "date": "1961-04",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "The PUC students' manifesto; Corção attacks it",
+      "text": "The student directorate of PUC-Rio, led by the JUC member Aldo Arantes, publishes a manifesto based on the “historical consciousness” of the Jesuit Henrique de Lima Vaz. Professors of the university object. From the Centro Dom Vital Gustavo Corção writes two critical articles, and Vaz replies in the students' paper O Metropolitano. Beozzo, quoted by Silva, sees in this episode the seed of a Catholic left.",
+      "dateClaims": [
+        {
+          "year": 1961,
+          "date": "1961-04",
+          "by": "the DHBB",
+          "sources": [
+            "dhbb-juc"
+          ]
+        },
+        {
+          "year": 1961,
+          "date": "1961-06",
+          "by": "Costa (2024), who also dates Vaz's article 25–26 June",
+          "sources": [
+            "costa-2024"
+          ]
+        }
+      ],
+      "threads": [
+        "youth",
+        "centro"
+      ],
+      "figures": [
+        "aldo-arantes",
+        "gustavo-corcao",
+        "henrique-de-lima-vaz"
+      ],
+      "sources": [
+        "silva-2022",
+        "dhbb-juc",
+        "costa-2024"
+      ]
+    },
+    {
+      "id": "aldo-arantes-and-the-une",
+      "year": 1961,
+      "date": "1961-07",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "A JUC member is elected to lead the UNE and leaves the JUC",
+      "text": "Aldo Arantes is elected president of the National Union of Students on a list of the left that includes communists. Cardinal Jaime Câmara reacts, and Arantes leaves the JUC. The sources disagree on how: “expelled” (the DHBB entry on Ação Popular, and Costa), “withdrew” (the DHBB entry on the JUC), or made to choose between the two (Barbosa and Semeraro, quoted by Silva). In a letter of 2 August the JUC's chaplain, Friar Romeu Dale, had asked Helder Câmara to trust the students.",
+      "dateNote": "No source gives the day of the election. Silva (2022) places the congress just before the letter of 2 August.",
+      "dateClaims": [
+        {
+          "year": 1961,
+          "by": "Silva (2022), Costa (2024) and the DHBB",
+          "sources": [
+            "silva-2022",
+            "costa-2024",
+            "dhbb-juc"
+          ]
+        },
+        {
+          "year": 1960,
+          "by": "Camila Silva (2020)",
+          "sources": [
+            "silva-c-2020"
+          ]
+        }
+      ],
+      "threads": [
+        "youth"
+      ],
+      "figures": [
+        "aldo-arantes",
+        "jaime-de-barros-camara",
+        "helder-camara"
+      ],
+      "sources": [
+        "dhbb-juc",
+        "dhbb-ap",
+        "costa-2024",
+        "barbosa-2007",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "natal-council-of-the-juc",
+      "year": 1961,
+      "date": "1961-07",
+      "dateVerified": true,
+      "place": "Natal, Brazil",
+      "title": "The JUC's Natal council; the local bishop withdraws his group",
+      "text": "The theme is “O Evangelho como fonte da revolução brasileira”, the Gospel as a source of the Brazilian revolution. Dom Eugênio Sales, who runs the diocese and is present as an observer, disapproves and separates the JUC of Natal from the national body. A critical report by the Jesuit Pedro Calderon Beltrão goes to the bishops.",
+      "threads": [
+        "youth"
+      ],
+      "figures": [
+        "eugenio-sales"
+      ],
+      "sources": [
+        "dhbb-juc",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "bishops-directives-to-the-juc",
+      "year": 1961,
+      "date": "1961-10",
+      "dateVerified": true,
+      "place": "Brazil",
+      "title": "The bishops give the JUC directives",
+      "text": "The episcopal commission for Catholic Action says that socialism may not be presented to Christians as the solution to social problems, and that no doctrine of violence may be accepted. From 1962 a JUC leader who stands for student office must first give up the post in the JUC. Dias reads the text as the hierarchy using its full authority; Costa notes that it also urges Catholics to take part in politics and cites John XXIII's Mater et magistra.",
+      "dateNote": "Silva gives the day as 5 October.",
+      "threads": [
+        "youth",
+        "acb"
+      ],
+      "figures": [
+        "helder-camara"
+      ],
+      "sources": [
+        "dias-2008",
+        "silva-2022",
+        "costa-2024",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "acao-popular-leaves-the-juc",
+      "year": 1962,
+      "date": "1962-06",
+      "dateVerified": false,
+      "place": "Belo Horizonte, Brazil",
+      "title": "JUC members found Ação Popular, outside Catholic Action",
+      "text": "Students and young professionals want a political movement that does not depend on the bishops. The new group is not confessional, although most of its members come from the JUC and the JEC, and many keep both memberships. Its first coordinator is Herbert José de Souza. The DHBB calls Father Vaz its main ideologist; Vaz himself said that he neither founded nor joined it. For Catholic Action the story of Ação Popular ends here.",
+      "dateClaims": [
+        {
+          "year": 1962,
+          "date": "1962-05-31",
+          "to": 1962,
+          "toDate": "1962-06-03",
+          "by": "the DHBB: congress of 31 May to 3 June in Belo Horizonte",
+          "sources": [
+            "dhbb-ap"
+          ]
+        },
+        {
+          "year": 1962,
+          "date": "1962-06",
+          "by": "Dias (2008): the name was adopted at a second meeting",
+          "sources": [
+            "dias-2008"
+          ]
+        },
+        {
+          "year": 1963,
+          "date": "1963-02",
+          "by": "Dias (2008), for the founding congress in Bahia, which the DHBB counts as the second congress",
+          "sources": [
+            "dias-2008"
+          ]
+        }
+      ],
+      "threads": [
+        "youth"
+      ],
+      "figures": [
+        "herbert-jose-de-souza",
+        "henrique-de-lima-vaz"
+      ],
+      "highlight": "Ação Popular departs",
+      "sources": [
+        "dhbb-ap",
+        "dhbb-juc",
+        "dias-2008",
+        "costa-2024"
+      ]
+    },
+    {
+      "id": "corcao-leaves-the-centro",
+      "year": 1963,
+      "date": "1963",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Corção leaves the Centro with about 200 members",
+      "text": "Ten years of disagreement with Alceu Amoroso Lima end in a split. The DHBB links it to the changes under John XXIII and the Council, which Corção rejected. Júlio Fleichman, who left with him, blames Alceu's “leftist” positions; he recalls that Cardinal Câmara asked Alceu to resign, that Alceu refused, and that the cardinal did nothing more. What Corção did next is told in the Gustavo Corção chronology.",
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "gustavo-corcao",
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "jaime-de-barros-camara"
+      ],
+      "highlight": "Corção leaves",
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-corcao",
+        "fleichman-interview",
+        "cronologia-corcao"
+      ]
+    },
+    {
+      "id": "bishops-letter-to-dom-padim",
+      "year": 1963,
+      "date": "1963-12-28",
+      "dateVerified": false,
+      "place": "Brazil",
+      "title": "Bishops warn Catholic Action about Ação Popular",
+      "text": "Dom Cândido Padim had replaced Helder Câmara as general chaplain in 1962 and had come to support the students' social action. A letter from the heads of the seven church regions, among them Vicente Scherer, Agnelo Rossi, Eugênio Sales and Cardinal Câmara, asks that chaplains keep to the Church's teaching. It says that Ação Popular does not represent “authentic Christian thought” and that JEC members should not join.",
+      "dateNote": "Three entries of the same dictionary; one of them cites the Jornal do Brasil of 28 December 1963, the day the letter went to the press. No independent source was opened.",
+      "threads": [
+        "acb",
+        "youth"
+      ],
+      "figures": [
+        "candido-padim",
+        "helder-camara",
+        "jaime-de-barros-camara",
+        "eugenio-sales"
+      ],
+      "sources": [
+        "dhbb-ap",
+        "dhbb-acb",
+        "dhbb-camara"
+      ]
+    },
+    {
+      "id": "a-ordem-stops",
+      "year": 1964,
+      "date": "1964",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "A Ordem stops",
+      "text": "The review closes after 43 years. The DHBB gives the reason as disagreements among its contributors.",
+      "dateNote": "Only the DHBB gives 1964. Godoy and Miguel say that a new period of the review runs from 1974, which agrees with an interruption.",
+      "threads": [
+        "centro"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "catholic-action-after-the-1964-coup",
+      "year": 1964,
+      "date": "1964",
+      "dateVerified": true,
+      "place": "Brazil",
+      "title": "After the coup: militants persecuted, Dom Padim removed",
+      "text": "After President João Goulart is overthrown in March, militants of Catholic Action are persecuted; a confidential report from the JEC to Dom Padim described the situation region by region and spoke of many members lost. The DHBB says that Dom Padim was removed and that conservatives took charge. Dom Vicente Scherer becomes head of the bishops' secretariat for the laity for 1964–1968.",
+      "dateNote": "Silva (2022) has Dom Padim assisting the JUC until 1965. The persecution rests on two independent sources; the removal rests on the DHBB alone.",
+      "threads": [
+        "acb",
+        "youth"
+      ],
+      "figures": [
+        "candido-padim"
+      ],
+      "sources": [
+        "dhbb-acb",
+        "paula-2007",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "the-juc-breaks-with-the-hierarchy",
+      "year": 1966,
+      "date": "1966",
+      "dateVerified": false,
+      "place": "Antônio Carlos, Brazil",
+      "title": "Catholic Action loses its national structure; the JUC breaks away",
+      "text": "In 1965, during the Second Vatican Council, the bishops' assembly debates lay action: Helder Câmara and Cândido Padim defend the right to take positions on worldly matters; Vicente Scherer and others want closer control, and win. The movements go back under each diocese. At its 1966 council in Antônio Carlos (Minas Gerais) the JUC separates from the hierarchy and tells its members to go on working for social change.",
+      "dateNote": "Two entries of the same dictionary, the DHBB; no independent source was opened.",
+      "threads": [
+        "acb",
+        "youth"
+      ],
+      "figures": [
+        "helder-camara",
+        "candido-padim"
+      ],
+      "sources": [
+        "dhbb-juc",
+        "dhbb-acb"
+      ]
+    },
+    {
+      "id": "alceu-leaves-and-the-cardinal-dismisses-the-board",
+      "year": 1966,
+      "date": "1966–1968",
+      "dateVerified": false,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Alceu leaves the Centro; the cardinal dismisses its next board",
+      "text": "After Alceu Amoroso Lima goes, Cardinal Câmara first refuses to name a successor. In 1967 he calls an election: Sobral Pinto becomes president, with Hamilton Nogueira on the board. The cardinal dismisses them after eight months. The DHBB dates the Centro's loss of influence from June 1968. A list of presidents used by Godoy and Miguel tells it differently: Eduardo Prado de Mendonça from 1967 to 1971, and Sobral Pinto only after that.",
+      "dateClaims": [
+        {
+          "year": 1966,
+          "by": "the DHBB, for the end of Alceu's presidency",
+          "sources": [
+            "dhbb-cdv",
+            "dhbb-alceu"
+          ]
+        },
+        {
+          "year": 1964,
+          "by": "Godoy and Miguel (2017), for the end of Alceu's presidency",
+          "sources": [
+            "godoy-miguel-2017"
+          ]
+        }
+      ],
+      "threads": [
+        "centro"
+      ],
+      "figures": [
+        "alceu-amoroso-lima-tristao-de-ataide",
+        "jaime-de-barros-camara",
+        "sobral-pinto",
+        "hamilton-nogueira"
+      ],
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-alceu",
+        "dhbb-sobral",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "end-of-the-specialised-movements",
+      "year": 1968,
+      "date": "1968",
+      "dateVerified": true,
+      "place": "Brazil",
+      "title": "The youth movements of Catholic Action end as national bodies",
+      "text": "The JUC disappears in the political crisis of 1968, without support from the Church. Paula says that the bishops' secretariat removed the national team of the JEC in that year, and adds that its members went on meeting in some regions: the end of the national bodies was not the end of every group. The DHBB describes the JUC as a forerunner of the Church's later social pastoral work and quotes the theologian Gustavo Gutiérrez, for whom liberation theology took its first steps there.",
+      "dateNote": "The DHBB gives 1966–1968 for the end of the JUC.",
+      "threads": [
+        "youth",
+        "acb"
+      ],
+      "sources": [
+        "dhbb-juc",
+        "paula-2007",
+        "gaviao-2008",
+        "silva-2022"
+      ]
+    }
+  ],
+  "branchTimeline": {
+    "heading": "One trunk and its departures",
+    "navLabel": "Departures",
+    "note": "The line of the Centro Dom Vital, and the bodies and groups that came out of it or out of Catholic Action. A branch that stops has ended by that year; a branch that reaches the edge went on after 1968. Catholic Action was created by the bishops, but its leader and its student branch came from the Centro.",
+    "end": 1968,
+    "pxPerYear": 16,
+    "trunk": {
+      "id": "centro",
+      "label": "Centro Dom Vital",
+      "start": 1922,
+      "note": "Founded in May 1922, around a review that had started in 1921. After June 1968 it lost influence, and it reopened in 1973.",
+      "sources": [
+        "dhbb-cdv",
+        "neves-2025"
+      ]
+    },
+    "branches": [
+      {
+        "id": "corcao",
+        "label": "Corção's group",
+        "year": 1963,
+        "note": "Corção leaves with about 200 members; in 1968 the group founds Permanência. Continued in the Gustavo Corção chronology.",
+        "sources": [
+          "dhbb-cdv",
+          "dhbb-corcao",
+          "fleichman-interview",
+          "cronologia-corcao"
+        ]
+      },
+      {
+        "id": "acb",
+        "label": "Catholic Action (ACB)",
+        "year": 1935,
+        "end": 1966,
+        "note": "Promulgated by the bishops on 9 June 1935. From 1966 it was placed under each diocese and slowly emptied.",
+        "sources": [
+          "campinas-acb",
+          "dhbb-acb"
+        ]
+      },
+      {
+        "id": "plinio",
+        "label": "Plinio's group",
+        "year": 1943,
+        "from": "acb",
+        "note": "Leaves São Paulo's Catholic Action (1943; other sources say 1944). Continued in the TFP chronology.",
+        "sources": [
+          "dhbb-acb",
+          "zanotto-2020",
+          "cronologia-tfp"
+        ]
+      },
+      {
+        "id": "lec",
+        "label": "Electoral League (LEC)",
+        "year": 1932,
+        "end": 1962,
+        "note": "Prepared by the Centro at Leme's wish. Inactive from 1937 to 1945. In 1962 it was renamed Aliança Eleitoral pela Família, which is where the line stops.",
+        "sources": [
+          "dhbb-lec",
+          "velloso-1978"
+        ]
+      },
+      {
+        "id": "juc",
+        "label": "Students: AUC, then JUC",
+        "year": 1929,
+        "end": 1968,
+        "note": "Began in the Centro as the AUC in 1929 and passed to Catholic Action as the JUC in 1935; national from 1950. It ended between 1966 and 1968.",
+        "sources": [
+          "dhbb-juc",
+          "godoy-miguel-2017",
+          "velloso-1978",
+          "gaviao-2008"
+        ]
+      },
+      {
+        "id": "ap",
+        "label": "Ação Popular",
+        "year": 1962,
+        "from": "juc",
+        "note": "Political movement started by members of the JUC and the JEC, outside the Church's structures.",
+        "sources": [
+          "dhbb-ap",
+          "dias-2008"
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "jackson-de-figueiredo",
+      "name": "Jackson de Figueiredo",
+      "role": "Writer and journalist from Sergipe. Founder of A Ordem and of the Centro Dom Vital, and its first president.",
+      "dates": "1891–1928",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-cdv",
+        "neves-2025",
+        "intelectuais-militancia-2012"
+      ]
+    },
+    {
+      "id": "sebastiao-leme",
+      "name": "Dom Sebastião Leme",
+      "role": "Archbishop of Rio de Janeiro and cardinal. Protector of the Centro; creator of the LEC and of Brazilian Catholic Action.",
+      "dates": "1882–1942",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-cdv",
+        "dhbb-lec",
+        "dhbb-acb",
+        "soares-2014"
+      ]
+    },
+    {
+      "id": "alceu-amoroso-lima-tristao-de-ataide",
+      "name": "Alceu Amoroso Lima (Tristão de Ataíde)",
+      "role": "Literary critic. Led the Centro from 1928 to the 1960s, was secretary-general of the LEC and first national president of Catholic Action.",
+      "dates": "1893–1983",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-alceu",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "id": "leonel-franca",
+      "name": "Leonel Franca SJ",
+      "role": "Jesuit, chaplain of the Centro and first rector of the Catholic Faculties, later PUC-Rio.",
+      "dates": "1893–1948",
+      "country": "Brazil",
+      "sources": [
+        "soares-2014",
+        "neves-2025",
+        "puc-rio-historia"
+      ]
+    },
+    {
+      "id": "hamilton-nogueira",
+      "name": "Hamilton Nogueira",
+      "role": "Physician, vice-president of the Centro's first board and again on its board in 1967.",
+      "dates": "1897–1981",
+      "country": "Brazil",
+      "sources": [
+        "godoy-miguel-2017",
+        "neves-2025",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "sobral-pinto",
+      "name": "Heráclito Sobral Pinto",
+      "role": "Lawyer and political writer in A Ordem until 1933. He defended the communists Luís Carlos Prestes and Harry Berger in court under Vargas; president of the Centro in 1967.",
+      "dates": "1893–1991",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-sobral",
+        "dhbb-cdv"
+      ]
+    },
+    {
+      "id": "plinio-correa-de-oliveira",
+      "name": "Plinio Corrêa de Oliveira",
+      "role": "LEC deputy in 1934 and president of São Paulo's Catholic Action from 1940; critic of the movement's new course. Later founder of the TFP.",
+      "dates": "1908–1995",
+      "country": "Brazil",
+      "sources": [
+        "zanotto-2020",
+        "caldeira-2013",
+        "dhbb-lec"
+      ]
+    },
+    {
+      "id": "jaime-de-barros-camara",
+      "name": "Dom Jaime de Barros Câmara",
+      "role": "Archbishop of Rio de Janeiro from 1943 and cardinal. In conflict with Alceu Amoroso Lima and later with the JUC.",
+      "dates": "1894–1971",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-camara",
+        "dhbb-cdv",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "helder-camara",
+      "name": "Dom Helder Câmara",
+      "role": "Organiser of Catholic Action's national secretariat (1947) and its general chaplain until 1962; first secretary-general of the CNBB. As a young priest in Ceará he had headed the education section of the integralist movement.",
+      "dates": "1909–1999",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-helder",
+        "dhbb-acb"
+      ]
+    },
+    {
+      "id": "gustavo-corcao",
+      "name": "Gustavo Corção",
+      "role": "Engineer and writer, converted in 1939. Led the Centro in 1951–1953 and left it in 1963.",
+      "dates": "1896–1978",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-corcao",
+        "cronologia-corcao"
+      ]
+    },
+    {
+      "id": "candido-padim",
+      "name": "Dom Cândido Padim",
+      "role": "Bishop. National chaplain of the JUC from 1961 and general chaplain of Catholic Action from 1962 until his removal in 1964.",
+      "dates": "dates not given in the sources read",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-juc",
+        "dhbb-acb"
+      ]
+    },
+    {
+      "id": "eugenio-sales",
+      "name": "Dom Eugênio Sales",
+      "role": "Head of the diocese of Natal; separated its JUC from the national body in 1961.",
+      "dates": "dates not given in the sources read",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-juc",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "henrique-de-lima-vaz",
+      "name": "Henrique de Lima Vaz SJ",
+      "role": "Jesuit philosopher whose idea of “historical consciousness” shaped the JUC after 1960.",
+      "dates": "1921–2002",
+      "country": "Brazil",
+      "sources": [
+        "costa-2024",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "id": "aldo-arantes",
+      "name": "Aldo Arantes",
+      "role": "Student leader at PUC-Rio, member of the JUC, president of the UNE in 1961.",
+      "dates": "dates not given in the sources read",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-juc",
+        "silva-2022"
+      ]
+    },
+    {
+      "id": "herbert-jose-de-souza",
+      "name": "Herbert José de Souza",
+      "role": "JUC leader in Belo Horizonte; first national coordinator of Ação Popular.",
+      "dates": "dates not given in the sources read",
+      "country": "Brazil",
+      "sources": [
+        "dhbb-juc",
+        "dhbb-ap"
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "name": "Centro Dom Vital",
+      "founded": "May 1922 (April 1922 in one study)",
+      "place": "Rio de Janeiro, Brazil",
+      "relation": "The association at the centre of this chronology, with branches in other cities from the end of the 1920s.",
+      "sources": [
+        "dhbb-cdv",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "name": "Liga Eleitoral Católica (LEC)",
+      "founded": "1932",
+      "place": "Rio de Janeiro, Brazil",
+      "relation": "Campaign organisation for Catholic voters, created by Leme and prepared by the Centro. Active in 1933–1937, again in 1945 and 1950, and renamed Aliança Eleitoral pela Família in 1962.",
+      "sources": [
+        "dhbb-lec",
+        "velloso-1978"
+      ]
+    },
+    {
+      "name": "Ação Católica Brasileira (ACB)",
+      "founded": "June 1935 (statutes of 9 June)",
+      "place": "Brazil",
+      "relation": "The bishops' national organisation of lay people. The Centro was one of its auxiliary associations.",
+      "sources": [
+        "campinas-acb",
+        "dhbb-acb",
+        "godoy-miguel-2017"
+      ]
+    },
+    {
+      "name": "Juventude Universitária Católica (JUC)",
+      "founded": "1935, from the AUC; national movement from July 1950",
+      "place": "Brazil",
+      "relation": "University branch of Catholic Action. Ended between 1966 and 1968.",
+      "sources": [
+        "dhbb-juc",
+        "velloso-1978"
+      ]
+    },
+    {
+      "name": "Juventude Estudantil Católica (JEC)",
+      "founded": "July 1950, as a national movement",
+      "place": "Brazil",
+      "relation": "Secondary-school branch of Catholic Action. Its national team was removed in 1968.",
+      "sources": [
+        "paula-2007",
+        "dhbb-juc"
+      ]
+    },
+    {
+      "name": "Juventude Operária Católica (JOC)",
+      "founded": "1948, as a national movement; local groups from the 1930s",
+      "place": "Brazil",
+      "relation": "Young workers' branch of Catholic Action, on the model of Joseph Cardijn.",
+      "sources": [
+        "estevez-2011",
+        "silva-2022"
+      ]
+    },
+    {
+      "name": "Movimento de Educação de Base (MEB)",
+      "founded": "March 1961 (decree of 21 March)",
+      "place": "Brazil",
+      "relation": "Radio schools run by the bishops' conference with federal support. Most of the lay staff came from Catholic Action.",
+      "sources": [
+        "decreto-50370",
+        "dhbb-meb"
+      ]
+    },
+    {
+      "name": "Ação Popular (AP)",
+      "founded": "1962 (founding congress in 1963 in one study)",
+      "place": "Belo Horizonte, Brazil",
+      "relation": "Political movement started by members of the JUC and the JEC, outside Catholic Action.",
+      "sources": [
+        "dhbb-ap",
+        "dias-2008"
+      ]
+    }
+  ],
+  "disambiguation": {
+    "note": "Several of these names look alike, and some of the people belonged to more than one group.",
+    "items": [
+      {
+        "title": "The Centro Dom Vital is not Catholic Action",
+        "text": "The Centro was a private association of intellectuals, founded in 1922. Catholic Action was the bishops' own organisation, set up in every diocese from 1935. For ten years Alceu Amoroso Lima led both, and from 1935 the Centro was an auxiliary of Catholic Action, but each had its own members and statutes.",
+        "sources": [
+          "dhbb-cdv",
+          "dhbb-acb",
+          "velloso-1978",
+          "godoy-miguel-2017"
+        ]
+      },
+      {
+        "title": "The LEC was not a party",
+        "text": "Leme refused the idea of a Catholic party. The LEC recommended candidates of any party who accepted its programme. In practice the line was not always kept: in Ceará the League became a party, and in São Paulo it joined an electoral list.",
+        "sources": [
+          "dhbb-lec",
+          "dhbb-helder",
+          "velloso-1978"
+        ]
+      },
+      {
+        "title": "Catholic Action (1935) is not Ação Popular (1962)",
+        "text": "Ação Popular was a political movement, not a Church body. Members of the JUC and the JEC started it partly to act without the bishops' permission. Some stayed in both, so the two are easily confused.",
+        "sources": [
+          "dhbb-ap",
+          "dhbb-acb",
+          "dias-2008"
+        ]
+      },
+      {
+        "title": "Integralismo is not Catholic integrism",
+        "text": "Ação Integralista Brasileira was the political movement of Plínio Salgado, founded in 1932. Catholic [[integrismo|integrism]] is a word for a strict position inside the Church. Some Catholics joined Salgado's movement, among them members of the Centro and the young priest Helder Câmara, and the DHBB says that the Centro supported it. But Catholic Action's statutes put it outside party politics, and Alceu Amoroso Lima refused to recognise the integralists as the Catholic party.",
+        "sources": [
+          "soares-2014",
+          "velloso-1978",
+          "dhbb-helder",
+          "dhbb-lec",
+          "dhbb-cdv"
+        ]
+      },
+      {
+        "title": "Two Plinios, and two Câmaras",
+        "text": "Plínio Salgado led the integralists; Plinio Corrêa de Oliveira led São Paulo's Catholic Action. Dom Jaime de Barros Câmara was the cardinal of Rio; Dom Helder Câmara organised Catholic Action and the CNBB.",
+        "sources": [
+          "soares-2014",
+          "zanotto-2020",
+          "dhbb-camara",
+          "dhbb-helder"
+        ]
+      },
+      {
+        "title": "AUC and JUC",
+        "text": "The Ação Universitária Católica (AUC, from 1929) was the student group of the Centro. In 1935 it became the Juventude Universitária Católica (JUC) and passed to Catholic Action. The JUC of the 1960s is that body after the reform of 1950.",
+        "sources": [
+          "dhbb-juc",
+          "velloso-1978",
+          "godoy-miguel-2017"
+        ]
+      }
+    ]
+  },
+  "sourcing": {},
+  "references": [
+    {
+      "id": "dhbb-cdv",
+      "title": "Centro Dom Vital",
+      "url": "https://raw.githubusercontent.com/cpdoc/dhbb/master/text/8739.text",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Kornis, Mônica",
+      "lang": "pt",
+      "evidence": "fundada em maio de 1922 no Rio de Janeiro por Jackson de Figueiredo"
+    },
+    {
+      "id": "dhbb-acb",
+      "title": "Ação Católica Brasileira (ACB)",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/acao-catolica-brasileira-acb",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Kornis, Mônica",
+      "lang": "pt",
+      "evidence": "a partir de junho de 1935 esses estatutos foram promulgados por todos os bispos do país"
+    },
+    {
+      "id": "dhbb-lec",
+      "title": "Liga Eleitoral Católica (LEC)",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/liga-eleitoral-catolica-lec",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Kornis, Mônica",
+      "lang": "pt",
+      "evidence": "Associação civil de âmbito nacional criada em 1932 no Rio de Janeiro"
+    },
+    {
+      "id": "dhbb-juc",
+      "title": "Juventude Universitária Católica (JUC)",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/juventude-universitaria-catolica-juc",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Kornis, Mônica",
+      "lang": "pt",
+      "evidence": "reconhecida nacionalmente pela hierarquia eclesiástica em julho de 1950"
+    },
+    {
+      "id": "dhbb-ap",
+      "title": "Ação Popular (AP)",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/acao-popular-ap",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Kornis, Mônica",
+      "lang": "pt",
+      "evidence": "entre 31 de maio e 3 de junho de 1962"
+    },
+    {
+      "id": "dhbb-meb",
+      "title": "Movimento de Educação de Base (MEB)",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/movimento-de-educacao-de-base-meb",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Cunha, Luís Antônio",
+      "lang": "pt",
+      "evidence": "A maioria dos leigos que trabalhava com o MEB vinha dos setores da Ação Católica"
+    },
+    {
+      "id": "dhbb-alceu",
+      "title": "Lima, Alceu Amoroso",
+      "url": "https://raw.githubusercontent.com/cpdoc/dhbb/master/text/2839.text",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Ferreira, Marieta de Morais",
+      "lang": "pt",
+      "evidence": "se completou afinal em junho de 1928"
+    },
+    {
+      "id": "dhbb-corcao",
+      "title": "Gustavo Corção Braga",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/gustavo-corcao-braga",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Ferreira, Marieta de Morais",
+      "lang": "pt",
+      "evidence": "em 1963 Corção afastou-se da instituição, seguido por cerca de duzentos associados"
+    },
+    {
+      "id": "dhbb-helder",
+      "title": "Hélder Pessoa Câmara",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/helder-pessoa-camara",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "lang": "pt",
+      "evidence": "Em 1947 o padre Hélder organizou o secretariado nacional da Ação Católica Brasileira (ACB)"
+    },
+    {
+      "id": "dhbb-sobral",
+      "title": "Heráclito Fontoura Sobral Pinto",
+      "url": "https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/heraclito-fontoura-sobral-pinto",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "author": "Coutinho, Amélia",
+      "lang": "pt",
+      "evidence": "Em 1967, Sobral Pinto foi eleito presidente do Centro Dom Vital"
+    },
+    {
+      "id": "dhbb-camara",
+      "title": "Jaime de Barros Câmara",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/jaime-de-barros-camara",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "lang": "pt",
+      "evidence": "Em 17 de outubro de 1942, a morte do cardeal dom Sebastião Leme"
+    },
+    {
+      "id": "dhbb-mota",
+      "title": "Mota, Carlos Carmelo de Vasconcelos",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/mota-carlos-carmelo-de-vasconcelos",
+      "publisher": "Dicionário Histórico-Biográfico Brasileiro, FGV CPDOC",
+      "type": "encyclopedia",
+      "lang": "pt",
+      "evidence": "Permaneceu no Maranhão até 1944, quando foi nomeado, em agosto, para a arquidiocese de São Paulo"
+    },
+    {
+      "id": "godoy-miguel-2017",
+      "title": "O Centro Dom Vital nos tempos de Alceu Amoroso Lima (1928-1950)",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/32011/19124",
+      "publisher": "Revista Brasileira de História das Religiões, Ano X, n. 28",
+      "type": "academic",
+      "author": "Godoy, João Miguel Teixeira de; Miguel, Bruna Aparecida",
+      "issued": "2017",
+      "lang": "pt"
+    },
+    {
+      "id": "velloso-1978",
+      "title": "A Ordem: uma revista de doutrina, política e cultura católica",
+      "url": "https://periodicos.fgv.br/rcp/article/download/59839/58163/126541",
+      "publisher": "Revista de Ciência Política, FGV",
+      "type": "academic",
+      "author": "Velloso, Mônica Pimenta",
+      "issued": "1978",
+      "lang": "pt"
+    },
+    {
+      "id": "rodrigues-2013",
+      "title": "Imprensa católica no Brasil entre os anos 1928-1940: a revista A Ordem",
+      "url": "https://periodicos.ufms.br/index.php/AlbRHis/article/download/4036/3221",
+      "publisher": "Albuquerque: revista de história, v. 5, n. 9",
+      "type": "academic",
+      "author": "Rodrigues, Cândido Moreira",
+      "issued": "2013",
+      "lang": "pt"
+    },
+    {
+      "id": "neves-2025",
+      "title": "Jackson de Figueiredo e a educação: a mente do escritor e as mãos do editor (1908-1928)",
+      "url": "https://ri.uepg.br/server/api/core/bitstreams/1335c71c-9827-4467-b585-084286da9563/content",
+      "publisher": "Universidade Estadual de Ponta Grossa",
+      "type": "academic",
+      "author": "Neves, Bianca",
+      "issued": "2025",
+      "lang": "pt"
+    },
+    {
+      "id": "soares-2014",
+      "title": "Pensamento católico brasileiro: influências e tendências",
+      "url": "https://www.marilia.unesp.br/Home/Publicacoes/pensamento-catolico_ebook.pdf",
+      "publisher": "Oficina Universitária / Cultura Acadêmica, UNESP Marília",
+      "type": "book",
+      "author": "Soares, Edvaldo",
+      "issued": "2014",
+      "lang": "pt"
+    },
+    {
+      "id": "intelectuais-militancia-2012",
+      "title": "Intelectuais e militância católica no Brasil",
+      "url": "https://www.pliniocorreadeoliveira.info/TD_2012_INTELECTUAIS_E_MILITANCIA_CATOLICA_NO_BRASIL.pdf",
+      "publisher": "EdUFMT",
+      "type": "book",
+      "publisherNote": "academic work, read in the copy on a site of the Plinio Corrêa de Oliveira movement",
+      "author": "Rodrigues, Cândido Moreira; Paula, Christiane Jalles de",
+      "issued": "2012",
+      "lang": "pt"
+    },
+    {
+      "id": "monteiro-2008",
+      "title": "Os católicos gaúchos e a construção da ordem política: a Liga Eleitoral Católica",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/26645/14286",
+      "publisher": "Revista Brasileira de História das Religiões, Ano I, n. 2",
+      "type": "academic",
+      "author": "Monteiro, Lorena Madruga",
+      "issued": "2008",
+      "lang": "pt"
+    },
+    {
+      "id": "goncalves-zulian-2024",
+      "title": "A Liga Eleitoral Católica no Paraná: um instrumento político-religioso de autoconsagração",
+      "url": "https://periodicos.fgv.br/mosaico/article/download/91075/86068",
+      "publisher": "Mosaico (FGV), v. 16, n. 25",
+      "type": "academic",
+      "author": "Gonçalves, Ricardo Enguel; Zulian, Rosângela Wosiack",
+      "issued": "2024",
+      "lang": "pt"
+    },
+    {
+      "id": "vieira-2024",
+      "title": "A Ação Católica em Belo Horizonte: Dom Cabral e o laicato na capital entre 1930–1940",
+      "url": "https://periodicos.fgv.br/mosaico/article/download/91110/86070/207497",
+      "publisher": "Mosaico (FGV), v. 16, n. 25",
+      "type": "academic",
+      "author": "Vieira, Lucas Lolli",
+      "issued": "2024",
+      "lang": "pt"
+    },
+    {
+      "id": "barbosa-2007",
+      "title": "A esquerda católica na formação do PT",
+      "url": "https://www.marilia.unesp.br/Home/Pos-Graduacao/CienciasSociais/Dissertacoes/barbosa_ia_me_mar.pdf",
+      "publisher": "UNESP Marília",
+      "type": "academic",
+      "author": "Barbosa, Imerson Alves",
+      "issued": "2007",
+      "lang": "pt"
+    },
+    {
+      "id": "silva-2022",
+      "title": "A Juventude Universitária Católica e o processo de conscientização",
+      "url": "https://tede.unisantos.br/bitstream/tede/7959/1/Alexander%20Marques%20da%20Silva.pdf",
+      "publisher": "Universidade Católica de Santos",
+      "type": "academic",
+      "author": "Silva, Alexander Marques da",
+      "issued": "2022",
+      "lang": "pt"
+    },
+    {
+      "id": "paula-2007",
+      "title": "Leigos engajados na política: a Juventude Estudantil Católica enquanto movimento social (1958-1966)",
+      "url": "https://tede2.pucrs.br/tede2/bitstream/tede/2541/1/388949.pdf",
+      "publisher": "PUCRS",
+      "type": "academic",
+      "author": "Paula, Eder Coelho",
+      "issued": "2007",
+      "lang": "pt"
+    },
+    {
+      "id": "costa-2024",
+      "title": "Juventude(s) Universitária(s) Católica(s) (1961-1964)",
+      "url": "https://www.maxwell.vrac.puc-rio.br/68760/68760.PDF",
+      "publisher": "PUC-Rio",
+      "type": "academic",
+      "author": "Costa, João Paulo Medeiros da",
+      "issued": "2024",
+      "lang": "pt"
+    },
+    {
+      "id": "gaviao-2008",
+      "title": "Religião e reformas sociais (1960-1964)",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/26646/14287",
+      "publisher": "Revista Brasileira de História das Religiões, Ano I, n. 2",
+      "type": "academic",
+      "author": "Gavião, Fábio Pires",
+      "issued": "2008",
+      "lang": "pt"
+    },
+    {
+      "id": "dias-2008",
+      "title": "Da esquerda católica à esquerda revolucionária: a Ação Popular na história do catolicismo",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/26635/14277",
+      "publisher": "Revista Brasileira de História das Religiões, Ano I, n. 1",
+      "type": "academic",
+      "author": "Dias, Reginaldo Benedito",
+      "issued": "2008",
+      "lang": "pt"
+    },
+    {
+      "id": "silva-c-2020",
+      "title": "Participação feminina na política e na ação popular: do marianismo ao cristocentrismo na Ação Católica Brasileira",
+      "url": "https://ojs.ufgd.edu.br/historiaemreflexao/article/download/11907/6090/40682",
+      "publisher": "Revista Eletrônica História em Reflexão, v. 14, n. 27",
+      "type": "academic",
+      "author": "Silva, Camila de Jesus",
+      "issued": "2020",
+      "lang": "pt"
+    },
+    {
+      "id": "estevez-2011",
+      "title": "A Igreja e os trabalhadores católicos: um estudo sobre a JOC",
+      "url": "https://periodicos.ufrn.br/mneme/article/download/1028/979/3768",
+      "publisher": "Mneme (UFRN), v. 11, n. 29",
+      "type": "academic",
+      "author": "Estevez, Alejandra Luisa Magalhães",
+      "issued": "2011",
+      "lang": "pt"
+    },
+    {
+      "id": "foresti-2016",
+      "title": "Fragmentos do pensamento conservador no Brasil na década de 1940",
+      "url": "https://www.pliniocorreadeoliveira.info/TD_201604_Plinio_Acao_Catolica_TFP_Luiz_Foresti.pdf",
+      "publisher": "Verinotio, n. 21",
+      "type": "academic",
+      "publisherNote": "academic work, read in the copy on a site of the Plinio Corrêa de Oliveira movement",
+      "author": "Foresti, Luiz Felipe Loureiro",
+      "issued": "2016-04",
+      "lang": "pt"
+    },
+    {
+      "id": "caldeira-2013",
+      "title": "Em defesa da Ação Católica: Plínio Corrêa de Oliveira, um baluarte da tradição",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/22629/12697",
+      "publisher": "Revista Brasileira de História das Religiões, Ano VI, n. 16",
+      "type": "academic",
+      "author": "Caldeira, Rodrigo Coppe",
+      "issued": "2013-05",
+      "lang": "pt"
+    },
+    {
+      "id": "zanotto-2020",
+      "title": "Reforma Agrária em foco: o discurso de Plínio Corrêa de Oliveira (1960-1995)",
+      "url": "https://www.pliniocorreadeoliveira.info/TD_2020_RA_PCO_Zanotto.pdf",
+      "publisher": "Acervus",
+      "type": "book",
+      "publisherNote": "academic work, read in the copy on a site of the Plinio Corrêa de Oliveira movement",
+      "author": "Zanotto, Gizele",
+      "issued": "2020",
+      "lang": "pt"
+    },
+    {
+      "id": "segenreich-puc",
+      "title": "Análise do processo de construção da(s) identidade(s) institucional(ais) de uma universidade: a contribuição de Castells",
+      "url": "https://seer.ucp.br/seer/index.php/trevo/article/view/78/66",
+      "publisher": "Universidade Católica de Petrópolis",
+      "type": "academic",
+      "author": "Segenreich, Stella Cecilia Duarte",
+      "lang": "pt"
+    },
+    {
+      "id": "mattei-defence",
+      "title": "The Crusader of the 20th Century, ch. III.7: “In Defence of Catholic Action”",
+      "url": "https://www.pliniocorreadeoliveira.info/UKCR_0307_defence_catholic_action.htm",
+      "publisher": "pliniocorreadeoliveira.info",
+      "type": "book",
+      "publisherNote": "site of the Plinio Corrêa de Oliveira movement; sympathetic",
+      "author": "Mattei, Roberto de",
+      "lang": "en",
+      "evidence": "was published in June 1943"
+    },
+    {
+      "id": "fleichman-interview",
+      "title": "Entrevista com Julio Fleichman: A crise é de fé",
+      "url": "https://permanencia.org.br/index.php/paginas/detalhar_gustavo_corcao/367",
+      "publisher": "Permanência",
+      "type": "testimony",
+      "publisherNote": "site of the association founded by Corção's group; a personal recollection",
+      "author": "Fleichman, Júlio",
+      "lang": "pt",
+      "evidence": "Então, saímos do Centro Dom Vital e, mais tarde, em 1968, fundamos a Permanência"
+    },
+    {
+      "id": "quamvis-nostra",
+      "title": "Lettera Quamvis Nostra al Cardinale Sebastiano Leme de Silveira Cintra",
+      "url": "https://www.vatican.va/content/pius-xi/it/letters/documents/hf_p-xi_lett_19351027_quamvis-nostra.html",
+      "publisher": "La Santa Sede",
+      "type": "official",
+      "author": "Pius XI",
+      "issued": "1935-10-27",
+      "lang": "it",
+      "evidence": "ogni attività e atteggiamento di partito politico"
+    },
+    {
+      "id": "decreto-19941",
+      "title": "Decreto nº 19.941, de 30 de abril de 1931",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19941-30-abril-1931-518529-publicacaooriginal-1-pe.html",
+      "publisher": "Câmara dos Deputados",
+      "type": "official",
+      "issued": "1931-04-30",
+      "lang": "pt",
+      "evidence": "Dispõe sobre a instrução religiosa nos cursos primário, secundário e normal"
+    },
+    {
+      "id": "constituicao-1934",
+      "title": "Constituição da República dos Estados Unidos do Brasil de 1934",
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1930-1939/constituicao-1934-16-julho-1934-365196-publicacaooriginal-1-pl.html",
+      "publisher": "Câmara dos Deputados",
+      "type": "official",
+      "issued": "1934-07-16",
+      "lang": "pt",
+      "evidence": "O ensino religioso será de freqüencia facultativa"
+    },
+    {
+      "id": "decreto-50370",
+      "title": "Decreto nº 50.370, de 21 de março de 1961",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-publicacaooriginal-1-pe.html",
+      "publisher": "Câmara dos Deputados",
+      "type": "official",
+      "issued": "1961-03-21",
+      "lang": "pt",
+      "evidence": "Dispõe sôbre um programa de educação de base"
+    },
+    {
+      "id": "campinas-acb",
+      "title": "CMP 2.3.3.35",
+      "url": "https://atom.cmu.unicamp.br/uploads/r/centro-de-memoria-unicamp/4/7/6/476ff1d3e3556009ba5e6cec1f57067effbf1ca113e9637ff9a190a263956467/74953733-3f10-4ece-a0d8-3cb58a6b875f-CMP_2.3.3.35.pdf",
+      "publisher": "Centro de Memória – Unicamp",
+      "type": "archive",
+      "publisherNote": "scanned document on Catholic Action in the diocese of Campinas; it quotes the bishops' order of 1935",
+      "lang": "pt"
+    },
+    {
+      "id": "puc-rio-historia",
+      "title": "História",
+      "url": "https://www.puc-rio.br/sobrepuc/historia/",
+      "publisher": "PUC-Rio",
+      "type": "web",
+      "lang": "pt",
+      "evidence": "As atividades dos primeiros cursos, Direito e Filosofia, iniciaram em março de 1941"
+    },
+    {
+      "id": "wikipedia-plinio",
+      "title": "Plinio Corrêa de Oliveira",
+      "url": "https://en.wikipedia.org/wiki/Plinio_Corr%C3%AAa_de_Oliveira",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "lang": "en",
+      "evidence": "a position he lost in 1944 after publishing In Defense of Catholic Action (1943)"
+    },
+    {
+      "id": "cronologia-tfp",
+      "title": "Tradition, Family and Property — Chronology",
+      "url": "https://cronologia.github.io/tfp/",
+      "publisher": "Cronologia",
+      "type": "web",
+      "publisherNote": "sister site in this project family; it carries its own sources",
+      "lang": "en"
+    },
+    {
+      "id": "cronologia-corcao",
+      "title": "Gustavo Corção — Chronology",
+      "url": "https://cronologia.github.io/corcao/",
+      "publisher": "Cronologia",
+      "type": "web",
+      "publisherNote": "sister site in this project family; it carries its own sources",
+      "lang": "en"
+    }
+  ]
+}

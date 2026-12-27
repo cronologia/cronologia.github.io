@@ -1,0 +1,222 @@
+{
+  "generatedBy": "scripts/archive-refs.js",
+  "updatedAt": "2026-12-27",
+  "snapshots": {
+    "https://en.wikipedia.org/wiki/Plinio_Corr%C3%AAa_de_Oliveira": {
+      "refId": "wikipedia-plinio",
+      "archiveUrl": "https://web.archive.org/web/20261208122450/https://en.wikipedia.org/wiki/Plinio_Corr%C3%AAa_de_Oliveira",
+      "timestamp": "20261208122450",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.fgv.br/mosaico/article/download/91075/86068": {
+      "refId": "goncalves-zulian-2024",
+      "archiveUrl": "https://web.archive.org/web/20250613213231/https://periodicos.fgv.br/mosaico/article/download/91075/86068",
+      "timestamp": "20250613213231",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.fgv.br/mosaico/article/download/91110/86070/207497": {
+      "refId": "vieira-2024",
+      "archiveUrl": "https://web.archive.org/web/20250613213412/https://periodicos.fgv.br/mosaico/article/download/91110/86070/207497",
+      "timestamp": "20250613213412",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.fgv.br/rcp/article/download/59839/58163/126541": {
+      "refId": "velloso-1978",
+      "archiveUrl": "https://web.archive.org/web/20261012065831/https://periodicos.fgv.br/rcp/article/download/59839/58163/126541",
+      "timestamp": "20261012065831",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/22629/12697": {
+      "refId": "caldeira-2013",
+      "archiveUrl": "https://web.archive.org/web/20200318184740/http://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/22629/12697",
+      "timestamp": "20200318184740",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/26635/14277": {
+      "refId": "dias-2008",
+      "archiveUrl": "https://web.archive.org/web/20251017233248/https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/26635/14277",
+      "timestamp": "20251017233248",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/32011/19124": {
+      "refId": "godoy-miguel-2017",
+      "archiveUrl": "https://web.archive.org/web/20201126015055/http://www.periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/32011/19124/",
+      "timestamp": "20201126015055",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.ufms.br/index.php/AlbRHis/article/download/4036/3221": {
+      "refId": "rodrigues-2013",
+      "archiveUrl": "https://web.archive.org/web/20240917031928/https://periodicos.ufms.br/index.php/AlbRHis/article/download/4036/3221",
+      "timestamp": "20240917031928",
+      "checkedAt": "2026-12-27"
+    },
+    "https://permanencia.org.br/index.php/paginas/detalhar_gustavo_corcao/367": {
+      "refId": "fleichman-interview",
+      "archiveUrl": "https://web.archive.org/web/20260824073102/https://permanencia.org.br/index.php/paginas/detalhar_gustavo_corcao/367",
+      "timestamp": "20260824073102",
+      "checkedAt": "2026-12-27"
+    },
+    "https://raw.githubusercontent.com/cpdoc/dhbb/master/text/2839.text": {
+      "refId": "dhbb-alceu",
+      "archiveUrl": "https://web.archive.org/web/20260824073018/https://raw.githubusercontent.com/cpdoc/dhbb/master/text/2839.text",
+      "timestamp": "20260824073018",
+      "checkedAt": "2026-12-27"
+    },
+    "https://raw.githubusercontent.com/cpdoc/dhbb/master/text/8739.text": {
+      "refId": "dhbb-cdv",
+      "archiveUrl": "https://web.archive.org/web/20260824072958/https://raw.githubusercontent.com/cpdoc/dhbb/master/text/8739.text",
+      "timestamp": "20260824072958",
+      "checkedAt": "2026-12-27"
+    },
+    "https://ri.uepg.br/server/api/core/bitstreams/1335c71c-9827-4467-b585-084286da9563/content": {
+      "refId": "neves-2025",
+      "archiveUrl": "https://web.archive.org/web/20261005012921/https://ri.uepg.br/server/api/core/bitstreams/1335c71c-9827-4467-b585-084286da9563/content",
+      "timestamp": "20261005012921",
+      "checkedAt": "2026-12-27"
+    },
+    "https://seer.ucp.br/seer/index.php/trevo/article/view/78/66": {
+      "refId": "segenreich-puc",
+      "archiveUrl": "https://web.archive.org/web/20200805210342/http://seer.ucp.br/seer/index.php/trevo/article/view/78/66",
+      "timestamp": "20200805210342",
+      "checkedAt": "2026-12-27"
+    },
+    "https://tede.unisantos.br/bitstream/tede/7959/1/Alexander%20Marques%20da%20Silva.pdf": {
+      "refId": "silva-2022",
+      "archiveUrl": "https://web.archive.org/web/20260105032845/https://tede.unisantos.br/bitstream/tede/7959/1/Alexander%20Marques%20da%20Silva.pdf",
+      "timestamp": "20260105032845",
+      "checkedAt": "2026-12-27"
+    },
+    "https://tede2.pucrs.br/tede2/bitstream/tede/2541/1/388949.pdf": {
+      "refId": "paula-2007",
+      "archiveUrl": "https://web.archive.org/web/20251209212149/https://tede2.pucrs.br/tede2/bitstream/tede/2541/1/388949.pdf",
+      "timestamp": "20251209212149",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.marilia.unesp.br/Home/Pos-Graduacao/CienciasSociais/Dissertacoes/barbosa_ia_me_mar.pdf": {
+      "refId": "barbosa-2007",
+      "archiveUrl": "https://web.archive.org/web/20260405233420/https://www.marilia.unesp.br/Home/Pos-Graduacao/CienciasSociais/Dissertacoes/barbosa_ia_me_mar.pdf",
+      "timestamp": "20260405233420",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.marilia.unesp.br/Home/Publicacoes/pensamento-catolico_ebook.pdf": {
+      "refId": "soares-2014",
+      "archiveUrl": "https://web.archive.org/web/20240425061930/https://www.marilia.unesp.br/Home/Publicacoes/pensamento-catolico_ebook.pdf",
+      "timestamp": "20240425061930",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.maxwell.vrac.puc-rio.br/68760/68760.PDF": {
+      "refId": "costa-2024",
+      "archiveUrl": "https://web.archive.org/web/20250430043752/https://www.maxwell.vrac.puc-rio.br/68760/68760.PDF",
+      "timestamp": "20250430043752",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.pliniocorreadeoliveira.info/TD_2012_INTELECTUAIS_E_MILITANCIA_CATOLICA_NO_BRASIL.pdf": {
+      "refId": "intelectuais-militancia-2012",
+      "archiveUrl": "https://web.archive.org/web/20240517171649/https://www.pliniocorreadeoliveira.info/TD_2012_INTELECTUAIS_E_MILITANCIA_CATOLICA_NO_BRASIL.pdf",
+      "timestamp": "20240517171649",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.pliniocorreadeoliveira.info/TD_201604_Plinio_Acao_Catolica_TFP_Luiz_Foresti.pdf": {
+      "refId": "foresti-2016",
+      "archiveUrl": "https://web.archive.org/web/20220701235427/https://pliniocorreadeoliveira.info/TD_201604_Plinio_Acao_Catolica_TFP_Luiz_Foresti.pdf",
+      "timestamp": "20220701235427",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.pliniocorreadeoliveira.info/TD_2020_RA_PCO_Zanotto.pdf": {
+      "refId": "zanotto-2020",
+      "archiveUrl": "https://web.archive.org/web/20251210200642/https://www.pliniocorreadeoliveira.info/TD_2020_RA_PCO_Zanotto.pdf",
+      "timestamp": "20251210200642",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.pliniocorreadeoliveira.info/UKCR_0307_defence_catholic_action.htm": {
+      "refId": "mattei-defence",
+      "archiveUrl": "https://web.archive.org/web/20251207002943/https://www.pliniocorreadeoliveira.info/UKCR_0307_defence_catholic_action.htm",
+      "timestamp": "20251207002943",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.puc-rio.br/sobrepuc/historia/": {
+      "refId": "puc-rio-historia",
+      "archiveUrl": "https://web.archive.org/web/20261111153217/https://puc-rio.br/sobrepuc/historia/",
+      "timestamp": "20261111153217",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.vatican.va/content/pius-xi/it/letters/documents/hf_p-xi_lett_19351027_quamvis-nostra.html": {
+      "refId": "quamvis-nostra",
+      "archiveUrl": "https://web.archive.org/web/20261004051301/https://www.vatican.va/content/pius-xi/it/letters/documents/hf_p-xi_lett_19351027_quamvis-nostra.html",
+      "timestamp": "20261004051301",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/gustavo-corcao-braga": {
+      "refId": "dhbb-corcao",
+      "archiveUrl": "https://web.archive.org/web/20251221101220/https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/gustavo-corcao-braga",
+      "timestamp": "20251221101220",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/helder-pessoa-camara": {
+      "refId": "dhbb-helder",
+      "archiveUrl": "https://web.archive.org/web/20261104203941/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/helder-pessoa-camara",
+      "timestamp": "20261104203941",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/jaime-de-barros-camara": {
+      "refId": "dhbb-camara",
+      "archiveUrl": "https://web.archive.org/web/20261102140947/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/jaime-de-barros-camara",
+      "timestamp": "20261102140947",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/acao-catolica-brasileira-acb": {
+      "refId": "dhbb-acb",
+      "archiveUrl": "https://web.archive.org/web/20261119001006/https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/acao-catolica-brasileira-acb",
+      "timestamp": "20261119001006",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/acao-popular-ap": {
+      "refId": "dhbb-ap",
+      "archiveUrl": "https://web.archive.org/web/20261126010702/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/acao-popular-ap",
+      "timestamp": "20261126010702",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/juventude-universitaria-catolica-juc": {
+      "refId": "dhbb-juc",
+      "archiveUrl": "https://web.archive.org/web/20261004190458/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/juventude-universitaria-catolica-juc",
+      "timestamp": "20261004190458",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/liga-eleitoral-catolica-lec": {
+      "refId": "dhbb-lec",
+      "archiveUrl": "https://web.archive.org/web/20261206072227/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/liga-eleitoral-catolica-lec",
+      "timestamp": "20261206072227",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/movimento-de-educacao-de-base-meb": {
+      "refId": "dhbb-meb",
+      "archiveUrl": "https://web.archive.org/web/20261214151355/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/movimento-de-educacao-de-base-meb",
+      "timestamp": "20261214151355",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/heraclito-fontoura-sobral-pinto": {
+      "refId": "dhbb-sobral",
+      "archiveUrl": "https://web.archive.org/web/20250620014715/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/heraclito-fontoura-sobral-pinto",
+      "timestamp": "20250620014715",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www2.camara.leg.br/legin/fed/consti/1930-1939/constituicao-1934-16-julho-1934-365196-publicacaooriginal-1-pl.html": {
+      "refId": "constituicao-1934",
+      "archiveUrl": "https://web.archive.org/web/20261215112904/https://www2.camara.leg.br/legin/fed/consti/1930-1939/constituicao-1934-16-julho-1934-365196-publicacaooriginal-1-pl.html",
+      "timestamp": "20261215112904",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19941-30-abril-1931-518529-publicacaooriginal-1-pe.html": {
+      "refId": "decreto-19941",
+      "archiveUrl": "https://web.archive.org/web/20261204050007/https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19941-30-abril-1931-518529-publicacaooriginal-1-pe.html",
+      "timestamp": "20261204050007",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-publicacaooriginal-1-pe.html": {
+      "refId": "decreto-50370",
+      "archiveUrl": "https://web.archive.org/web/20261118003610/https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-publicacaooriginal-1-pe.html",
+      "timestamp": "20261118003610",
+      "checkedAt": "2026-12-27"
+    }
+  }
+}
