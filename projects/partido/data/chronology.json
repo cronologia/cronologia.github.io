@@ -984,7 +984,8 @@
       "sources": [
         "marina-2009",
         "bassuma-2009",
-        "bnews-bassuma"
+        "bnews-bassuma",
+        "ihu-marina-2009"
       ]
     },
     {
@@ -1297,7 +1298,9 @@
       "sources": [
         "carta-8-congresso",
         "edinho-2025",
-        "gleisi-2017"
+        "gleisi-2017",
+        "gazeta-edinho-2025",
+        "bdf-gleisi-2017"
       ]
     },
     {
@@ -1465,7 +1468,8 @@
       "role": "Metalworker of the Convergência Socialista, arrested in the strike of 1980; expelled in 1992, later leader of the PSTU.",
       "country": "Brazil",
       "sources": [
-        "ze-maria-2014"
+        "ze-maria-2014",
+        "gazeta-pstu-2010"
       ]
     },
     {
@@ -1547,7 +1551,8 @@
       "role": "Senator for Acre and environment minister; left the party in August 2009.",
       "country": "Brazil",
       "sources": [
-        "marina-2009"
+        "marina-2009",
+        "ihu-marina-2009"
       ]
     },
     {
@@ -1589,7 +1594,8 @@
       "role": "Senator for Paraná; in 2017 the first woman elected president of the party.",
       "country": "Brazil",
       "sources": [
-        "gleisi-2017"
+        "gleisi-2017",
+        "bdf-gleisi-2017"
       ]
     },
     {
@@ -1598,7 +1604,8 @@
       "role": "Former mayor of Araraquara; elected president of the party in July 2025.",
       "country": "Brazil",
       "sources": [
-        "edinho-2025"
+        "edinho-2025",
+        "gazeta-edinho-2025"
       ]
     }
   ],
@@ -2675,6 +2682,41 @@
       "type": "news",
       "issued": "2026-12-10",
       "lang": "pt"
+    },
+    {
+      "id": "gazeta-edinho-2025",
+      "title": "Quem é Edinho Silva, novo presidente do PT",
+      "url": "https://www.gazetadopovo.com.br/republica/edinho-silva-novo-presidente-do-pt/",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "lang": "pt"
+    },
+    {
+      "id": "bdf-gleisi-2017",
+      "title": "Gleisi Hoffmann é a primeira mulher a presidir o Partido dos Trabalhadores",
+      "url": "https://www.brasildefato.com.br/2017/06/04/gleisi-hoffmann-e-a-primeira-mulher-a-presidir-o-partido-dos-trabalhadores",
+      "publisher": "Brasil de Fato",
+      "type": "news",
+      "lang": "pt",
+      "issued": "2017-06-04"
+    },
+    {
+      "id": "ihu-marina-2009",
+      "title": "Da fábrica para a selva. “A candidatura Marina é uma mutação na política brasileira”. Entrevista especial com Luiz Werneck Vianna",
+      "url": "https://ihu.unisinos.br/entrevistas/24977-da-fabrica-para-a-selva-a-candidatura-marina-e-uma-mutacao-na-politica-brasileira-entrevista-especial-com-luiz-werneck-vianna",
+      "publisher": "Instituto Humanitas Unisinos",
+      "type": "news",
+      "lang": "pt",
+      "issued": "2009-08-19"
+    },
+    {
+      "id": "gazeta-pstu-2010",
+      "title": "PSTU oficializa candidatura de Zé Maria à Presidência da República",
+      "url": "https://www.gazetadopovo.com.br/vida-publica/pstu-oficializa-candidatura-de-ze-maria-a-presidencia-da-republica-02dk6x3x98cr2mwgjf3u7n0we",
+      "publisher": "Gazeta do Povo",
+      "type": "news",
+      "lang": "pt",
+      "issued": "2010-06-27"
     }
   ]
 }

@@ -88,8 +88,8 @@ The first chronologies form two threads that cross in Brazil: the **Latin Americ
 left** (fsp, fed by the church base communities documented in tl) and
 **Catholicism after Vatican II** (tl on one side, fsspx on the other). Later ones
 add reported Marian apparitions and the Church's judgments on them, the relics
-attributed to Christ, and intellectual biographies. Candidate projects — the PT,
-the Fórum Social Mundial, the Brazilian New Right and more — are tracked as
+attributed to Christ, and intellectual biographies. Candidate projects — the
+Fórum Social Mundial, the Brazilian New Right and more — are tracked as
 issues in this repository.
 
 ## Architecture (shared by all projects)

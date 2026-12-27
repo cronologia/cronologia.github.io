@@ -210,9 +210,9 @@ const S = {
   bce: 'BCE',
   howHeading: 'How these sites work',
   nextHeading: "What's next",
-  roadmap: 'Candidate chronologies — the Partido dos Trabalhadores, the Fórum Social Mundial, the Brazilian New Right and more — are tracked as issues in the {link}. Suggestions welcome.',
+  roadmap: 'Candidate chronologies — the Fórum Social Mundial, the Brazilian New Right and more — are tracked as issues in the {link}. Suggestions welcome.',
   roadmapLink: 'portal repository',
-  footer: "Cronologia — open data on {gh}. MIT licensed. Each chronology's dataset lives in its own public repository.",
+  footer: "Cronologia — open data on {gh}. MIT licensed. Each chronology's dataset is public.",
   langLabel: 'Language',
 };
 

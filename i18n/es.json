@@ -15,14 +15,14 @@
     "By century": "Por siglo",
     "By decade": "Por década",
     "CELAM": "CELAM",
-    "Candidate chronologies — the Partido dos Trabalhadores, the Fórum Social Mundial, the Brazilian New Right and more — are tracked as issues in the {link}. Suggestions welcome.": "Cronologías candidatas — el Partido dos Trabalhadores, el Fórum Social Mundial, la Nueva Derecha brasileña y más — se siguen como issues en el {link}. Las sugerencias son bienvenidas.",
+    "Candidate chronologies — the Fórum Social Mundial, the Brazilian New Right and more — are tracked as issues in the {link}. Suggestions welcome.": "Cronologías candidatas — el Fórum Social Mundial, la Nueva Derecha brasileña y más — se siguen como issues en el {link}. Las sugerencias son bienvenidas.",
     "Catholic Charismatic Renewal": "Renovación Carismática Católica",
     "Cell shade and the printed count encode the same number (never colour alone).": "El tono de la celda y el número impreso codifican el mismo valor (nunca solo el color).",
     "Chronologies of individual authors whose trajectories cross several of the other projects — documented as lives and works, with contested characterizations attributed, never adjudicated.": "Cronologías de autores individuales cuyas trayectorias cruzan varios de los demás proyectos — documentadas como vidas y obras, con las caracterizaciones controvertidas atribuidas, nunca adjudicadas.",
     "Cited definitions of the recurring terms, one page per term, so every chronology links to the same stable explanation instead of redefining it.": "Definiciones citadas de los términos recurrentes, una página por término, para que cada cronología enlace a la misma explicación estable en lugar de redefinirla.",
     "Contested characterizations are attributed — who says so, when — with sources across the spectrum, labeled for perspective.": "Las caracterizaciones controvertidas se atribuyen — quién lo dice, cuándo — con fuentes de todo el espectro, etiquetadas por perspectiva.",
     "Counts are generated from the projects' public datasets ({date}).": "Los conteos se generan a partir de los datasets públicos de los proyectos ({date}).",
-    "Cronologia — open data on {gh}. MIT licensed. Each chronology's dataset lives in its own public repository.": "Cronologia — datos abiertos en {gh}. Licencia MIT. El dataset de cada cronología vive en su propio repositorio público.",
+    "Cronologia — open data on {gh}. MIT licensed. Each chronology's dataset is public.": "Cronologia — datos abiertos en {gh}. Licencia MIT. El dataset de cada cronología es público.",
     "Cronologia — source-referenced chronologies of contested subjects": "Cronologia — cronologías de temas controvertidos referenciadas a fuentes",
     "Durable evidence": "Evidencia duradera",
     "Esoteric and perennialist currents": "Corrientes esotéricas y perennialistas",
@@ -122,6 +122,7 @@
     "← Cronologia": "← Cronologia",
     "← Scroll the grid sideways for earlier periods.": "← Desplace la cuadrícula hacia los lados para ver los períodos anteriores.",
     "⏳ Master chronology →": "⏳ Cronología general →",
-    "📖 Shared glossary →": "📖 Glosario compartido →"
+    "📖 Shared glossary →": "📖 Glosario compartido →",
+    "as of {date}": "situación al {date}"
   }
 }
