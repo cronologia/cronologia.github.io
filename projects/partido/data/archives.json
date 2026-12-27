@@ -1,0 +1,565 @@
+{
+  "generatedBy": "scripts/archive-refs.js",
+  "updatedAt": "2026-12-27",
+  "snapshots": {
+    "https://agenciabrasil.ebc.com.br/geral/noticia/2014-03/operacao-lava-jato-policia-federal-prende-24-suspeitos": {
+      "refId": "agbr-lavajato-2014",
+      "archiveUrl": "https://web.archive.org/web/20250715081433/https://agenciabrasil.ebc.com.br/geral/noticia/2014-03/operacao-lava-jato-policia-federal-prende-24-suspeitos",
+      "timestamp": "20250715081433",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2019-06/site-publica-mensagens-atribuidas-moro-e-forca-tarefa-da-lava-jato": {
+      "refId": "agbr-mensagens-2019",
+      "archiveUrl": "https://web.archive.org/web/20261015001114/https://agenciabrasil.ebc.com.br/justica/noticia/2019-06/site-publica-mensagens-atribuidas-moro-e-forca-tarefa-da-lava-jato",
+      "timestamp": "20261015001114",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2021-03/stf-considera-que-moro-foi-parcial-nos-processos-de-lula": {
+      "refId": "agbr-moro-2021",
+      "archiveUrl": "https://web.archive.org/web/20261113023404/https://agenciabrasil.ebc.com.br/justica/noticia/2021-03/stf-considera-que-moro-foi-parcial-nos-processos-de-lula",
+      "timestamp": "20261113023404",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2021-04/stf-mantem-anulacao-das-condenacoes-de-lula": {
+      "refId": "agbr-stf-abril-2021",
+      "archiveUrl": "https://web.archive.org/web/20261024225447/https://agenciabrasil.ebc.com.br/justica/noticia/2021-04/stf-mantem-anulacao-das-condenacoes-de-lula",
+      "timestamp": "20261024225447",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/toffoli-anula-atos-de-moro-contra-vaccari-neto-na-lava-jato": {
+      "refId": "agbr-vaccari-2025",
+      "archiveUrl": "https://web.archive.org/web/20260617195047/https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/toffoli-anula-atos-de-moro-contra-vaccari-neto-na-lava-jato",
+      "timestamp": "20260617195047",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2015-03/formacao-de-quadrilha-sera-investigada-em-inquerito-especifico": {
+      "refId": "agbr-inquerito-2015",
+      "archiveUrl": "https://web.archive.org/web/20250408044250/https://agenciabrasil.ebc.com.br/politica/noticia/2015-03/formacao-de-quadrilha-sera-investigada-em-inquerito-especifico",
+      "timestamp": "20250408044250",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2016-10/dirceu-recebe-perdao-de-pena-no-processo-do-mensalao": {
+      "refId": "agbr-dirceu-2016",
+      "archiveUrl": "https://web.archive.org/web/20260919211717/https://agenciabrasil.ebc.com.br/politica/noticia/2016-10/dirceu-recebe-perdao-de-pena-no-processo-do-mensalao",
+      "timestamp": "20260919211717",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2017-06/palocci-e-condenado-12-anos-de-prisao-por-corrupcao-e-lavagem-de-dinheiro": {
+      "refId": "agbr-palocci-2017",
+      "archiveUrl": "https://web.archive.org/web/20250710003744/https://agenciabrasil.ebc.com.br/politica/noticia/2017-06/palocci-e-condenado-12-anos-de-prisao-por-corrupcao-e-lavagem-de-dinheiro",
+      "timestamp": "20250710003744",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2018-01/desembargadores-do-trf4-mantem-condenacao-de-lula-no-caso-triplex": {
+      "refId": "agbr-trf4-2018",
+      "archiveUrl": "https://web.archive.org/web/20261113021613/https://agenciabrasil.ebc.com.br/politica/noticia/2018-01/desembargadores-do-trf4-mantem-condenacao-de-lula-no-caso-triplex",
+      "timestamp": "20261113021613",
+      "checkedAt": "2026-12-27"
+    },
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais": {
+      "refId": "agbr-votos-2026",
+      "archiveUrl": "https://web.archive.org/web/20261223004839/https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/votacao-de-lula-e-maior-ja-recebida-por-um-presidenciavel-no-pais",
+      "timestamp": "20261223004839",
+      "checkedAt": "2026-12-27"
+    },
+    "https://books.scielo.org/id/khwkr": {
+      "refId": "keck-1991",
+      "archiveUrl": "https://web.archive.org/web/20261220085814/http://books.scielo.org/id/khwkr",
+      "timestamp": "20261220085814",
+      "checkedAt": "2026-12-27"
+    },
+    "https://conjur.com.br/2007-ago-28/stf_aceita_acao_penal_40_denunciados_mensalao/": {
+      "refId": "conjur-ap470-2007",
+      "archiveUrl": "https://web.archive.org/web/20221120220722/https://www.conjur.com.br/2007-ago-28/stf_aceita_acao_penal_40_denunciados_mensalao",
+      "timestamp": "20221120220722",
+      "checkedAt": "2026-12-27"
+    },
+    "https://conjur.com.br/2015-mar-16/tesoureiro-pt-alvo-denuncia-operacao-lava-jato/": {
+      "refId": "conjur-vaccari-2015",
+      "archiveUrl": "https://web.archive.org/web/20210316172939/https://www.conjur.com.br/2015-mar-16/tesoureiro-pt-alvo-denuncia-operacao-lava-jato",
+      "timestamp": "20210316172939",
+      "checkedAt": "2026-12-27"
+    },
+    "https://conjur.com.br/2018-dez-10/moraes-rejeita-tres-mandados-seguranca-dilma-rousseff/": {
+      "refId": "conjur-moraes-2018",
+      "archiveUrl": "https://web.archive.org/web/20250328052330/https://www.conjur.com.br/2018-dez-10/moraes-rejeita-tres-mandados-seguranca-dilma-rousseff/",
+      "timestamp": "20250328052330",
+      "checkedAt": "2026-12-27"
+    },
+    "https://conjur.com.br/2025-ago-15/supremo-mantem-anulacao-de-atos-da-lava-jato-contra-palocci/": {
+      "refId": "conjur-palocci-2025",
+      "archiveUrl": "https://web.archive.org/web/20250815235507/https://www.conjur.com.br/2025-ago-15/supremo-mantem-anulacao-de-atos-da-lava-jato-contra-palocci/",
+      "timestamp": "20250815235507",
+      "checkedAt": "2026-12-27"
+    },
+    "https://deuslovult.org/2010/08/27/apelo-a-todos-os-brasileiros/": {
+      "refId": "apelo-2010",
+      "archiveUrl": "https://web.archive.org/web/20231120060528/https://www.deuslovult.org/2010/08/27/apelo-a-todos-os-brasileiros/",
+      "timestamp": "20231120060528",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/atuacao-na-camara-dos-deputados/": {
+      "refId": "fpa-camara",
+      "archiveUrl": "https://web.archive.org/web/20260819051919/https://fpabramo.org.br/atuacao-na-camara-dos-deputados/",
+      "timestamp": "20260819051919",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/carta-ao-povo-brasileiro-por-luiz-inacio-lula-da-silva/": {
+      "refId": "carta-2002",
+      "archiveUrl": "https://web.archive.org/web/20261004092221/https://fpabramo.org.br/carta-ao-povo-brasileiro-por-luiz-inacio-lula-da-silva/",
+      "timestamp": "20261004092221",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/csbh/manifesto-de-fundacao-do-partido-dos-trabalhadores/": {
+      "refId": "manifesto-1980",
+      "archiveUrl": "https://web.archive.org/web/20260812171400/https://fpabramo.org.br/manifesto-de-fundacao-do-partido-dos-trabalhadores/",
+      "timestamp": "20260812171400",
+      "via": "https://fpabramo.org.br/manifesto-de-fundacao-do-partido-dos-trabalhadores/",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/resumo-dos-encontros-do-pt/": {
+      "refId": "fpa-encontros",
+      "archiveUrl": "https://web.archive.org/web/20261018174850/https://fpabramo.org.br/resumo-dos-encontros-do-pt/",
+      "timestamp": "20261018174850",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/wp-content/uploads/2018/05/3-99_2CongressoNacioanl_resolucoes.pdf": {
+      "refId": "ii-congresso-1999",
+      "archiveUrl": "https://web.archive.org/web/20261126015807/https://fpabramo.org.br/wp-content/uploads/2018/05/3-99_2CongressoNacioanl_resolucoes.pdf",
+      "timestamp": "20261126015807",
+      "checkedAt": "2026-12-27"
+    },
+    "https://fpabramo.org.br/wp-content/uploads/2026/01/Organizacao-Partidaria-Volume-1.pdf": {
+      "refId": "resolucoes-organizativas",
+      "archiveUrl": "https://web.archive.org/web/20260422145026/https://fpabramo.org.br/wp-content/uploads/2026/01/Organizacao-Partidaria-Volume-1.pdf",
+      "timestamp": "20260422145026",
+      "checkedAt": "2026-12-27"
+    },
+    "https://ihu.unisinos.br/entrevistas/24977-da-fabrica-para-a-selva-a-candidatura-marina-e-uma-mutacao-na-politica-brasileira-entrevista-especial-com-luiz-werneck-vianna": {
+      "refId": "ihu-marina-2009",
+      "archiveUrl": "https://web.archive.org/web/20221008184031/https://www.ihu.unisinos.br/entrevistas/24977-da-fabrica-para-a-selva-a-candidatura-marina-e-uma-mutacao-na-politica-brasileira-entrevista-especial-com-luiz-werneck-vianna",
+      "timestamp": "20221008184031",
+      "checkedAt": "2026-12-27"
+    },
+    "https://ihu.unisinos.br/entrevistas/37038-%60%60a-credibilidade-da-cnbb-esta-sendo-colocada-em-xeque%60%60-entrevista-especial-com-dom-luiz-demetrio-valentini-": {
+      "refId": "demetrio-2010",
+      "archiveUrl": "https://web.archive.org/web/20260617200403/https://ihu.unisinos.br/entrevistas/37038-%60%60a-credibilidade-da-cnbb-esta-sendo-colocada-em-xeque%60%60-entrevista-especial-com-dom-luiz-demetrio-valentini-",
+      "timestamp": "20260617200403",
+      "checkedAt": "2026-12-27"
+    },
+    "https://internationalviewpoint.org/A-new-party-the-PSoL": {
+      "refId": "iv-psol",
+      "archiveUrl": "https://web.archive.org/web/20260417161331/https://internationalviewpoint.org/A-new-party-the-PSoL",
+      "timestamp": "20260417161331",
+      "checkedAt": "2026-12-27"
+    },
+    "https://istoe.com.br/tse-conclui-totalizacao-das-secoes-eleitorais-no-segundo-turno": {
+      "refId": "istoe-tse-2018",
+      "archiveUrl": "https://web.archive.org/web/20260612151750/https://istoe.com.br/tse-conclui-totalizacao-das-secoes-eleitorais-no-segundo-turno",
+      "timestamp": "20260612151750",
+      "checkedAt": "2026-12-27"
+    },
+    "https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffoli-livra-vaccari-da-lava-jato-e-2a-turma-anula-processos-contra-palocci/": {
+      "refId": "jbr-vaccari-2025",
+      "archiveUrl": "https://web.archive.org/web/20251105002455/https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffoli-livra-vaccari-da-lava-jato-e-2a-turma-anula-processos-contra-palocci/",
+      "timestamp": "20251105002455",
+      "checkedAt": "2026-12-27"
+    },
+    "https://jornaldebrasilia.com.br/noticias/politica-e-poder/trf-1-rejeita-recurso-do-mpf-e-mantem-encerrada-acao-do-sitio-de-atibaia-contra-lula/": {
+      "refId": "jbr-atibaia-2025",
+      "archiveUrl": "https://web.archive.org/web/20251104101337/https://jornaldebrasilia.com.br/noticias/politica-e-poder/trf-1-rejeita-recurso-do-mpf-e-mantem-encerrada-acao-do-sitio-de-atibaia-contra-lula/",
+      "timestamp": "20251104101337",
+      "checkedAt": "2026-12-27"
+    },
+    "https://jornaldebrasilia.com.br/noticias/politica-e-poder/veja-o-que-aconteceu-com-os-processos-contra-o-presidente-lula/": {
+      "refId": "jbr-processos-2025",
+      "archiveUrl": "https://web.archive.org/web/20251104115939/https://jornaldebrasilia.com.br/noticias/politica-e-poder/veja-o-que-aconteceu-com-os-processos-contra-o-presidente-lula/",
+      "timestamp": "20251104115939",
+      "checkedAt": "2026-12-27"
+    },
+    "https://jornalgrandebahia.com.br/?p=10425": {
+      "refId": "bassuma-2009",
+      "archiveUrl": "https://web.archive.org/web/20220310133358/https://www.jornalgrandebahia.com.br/2009/09/diretorio-nacional-do-pt-suspende-os-direitos-partidarios-dos-deputados-federais-luiz-bassuma-pt-ba-e-henrique-afonso-pt-ac/",
+      "timestamp": "20220310133358",
+      "via": "https://jornalgrandebahia.com.br/2009/09/diretorio-nacional-do-pt-suspende-os-direitos-partidarios-dos-deputados-federais-luiz-bassuma-pt-ba-e-henrique-afonso-pt-ac/",
+      "checkedAt": "2026-12-27"
+    },
+    "https://movimentorevista.com.br/2023/12/20-years-of-the-day-of-the-radicals/": {
+      "refId": "movimento-radicals",
+      "archiveUrl": "https://web.archive.org/web/20260818231912/https://movimentorevista.com.br/2023/12/20-years-of-the-day-of-the-radicals/",
+      "timestamp": "20260818231912",
+      "checkedAt": "2026-12-27"
+    },
+    "https://noticias.stf.jus.br/postsnoticias/stf-confirma-suspeicao-de-sergio-moro-na-acao-do-triplex-do-guaruja/": {
+      "refId": "stf-suspeicao-2021",
+      "archiveUrl": "https://web.archive.org/web/20261023111755/https://noticias.stf.jus.br/postsnoticias/stf-confirma-suspeicao-de-sergio-moro-na-acao-do-triplex-do-guaruja/",
+      "timestamp": "20261023111755",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.uem.br/ojs/index.php/EspacoAcademico/article/download/11621/6256": {
+      "refId": "ozai-estrela",
+      "archiveUrl": "https://web.archive.org/web/20180505185151/http://www.periodicos.uem.br/ojs/index.php/EspacoAcademico/article/download/11621/6256",
+      "timestamp": "20180505185151",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.unb.br/index.php/rbcp/article/download/1710/1504": {
+      "refId": "amaral-2010",
+      "archiveUrl": "https://web.archive.org/web/20240916074527/https://periodicos.unb.br/index.php/rbcp/article/download/1710/1504",
+      "timestamp": "20240916074527",
+      "checkedAt": "2026-12-27"
+    },
+    "https://periodicos.unb.br/index.php/rbcp/article/download/1895/1668/3249": {
+      "refId": "machado-2012",
+      "archiveUrl": "https://web.archive.org/web/20250117180024/https://periodicos.unb.br/index.php/rbcp/article/download/1895/1668/3249",
+      "timestamp": "20250117180024",
+      "checkedAt": "2026-12-27"
+    },
+    "https://revistaperseu.fpabramo.org.br/index.php/revista-perseu/article/download/286/237": {
+      "refId": "perseu-tendencias",
+      "archiveUrl": "https://web.archive.org/web/20250602101842/https://revistaperseu.fpabramo.org.br/index.php/revista-perseu/article/download/286/237/",
+      "timestamp": "20250602101842",
+      "checkedAt": "2026-12-27"
+    },
+    "https://revistapesquisa.fapesp.br/e-facil-ser-etico-na-oposicao/": {
+      "refId": "rodrigues-2005",
+      "archiveUrl": "https://web.archive.org/web/20240301220234/https://revistapesquisa.fapesp.br/e-facil-ser-etico-na-oposicao/",
+      "timestamp": "20240301220234",
+      "checkedAt": "2026-12-27"
+    },
+    "https://revistapesquisa.fapesp.br/o-outono-da-estrela/": {
+      "refId": "fapesp-outono",
+      "archiveUrl": "https://web.archive.org/web/20260521181544/https://revistapesquisa.fapesp.br/o-outono-da-estrela/",
+      "timestamp": "20260521181544",
+      "checkedAt": "2026-12-27"
+    },
+    "https://static.scielo.org/scielobooks/cghr3/pdf/rodrigues-9788579820267.pdf": {
+      "refId": "rodrigues-2009",
+      "archiveUrl": "https://web.archive.org/web/20240416175105/https://static.scielo.org/scielobooks/cghr3/pdf/rodrigues-9788579820267.pdf",
+      "timestamp": "20240416175105",
+      "checkedAt": "2026-12-27"
+    },
+    "https://vermelho.org.br/?p=205939": {
+      "refId": "cdd-2010",
+      "archiveUrl": "https://web.archive.org/web/20261115192438/https://vermelho.org.br/2010/09/13/cnbb-de-sp-recomenda-nao-votar-em-pt-catolicas-rebatem/",
+      "timestamp": "20261115192438",
+      "via": "https://vermelho.org.br/2010/09/13/cnbb-de-sp-recomenda-nao-votar-em-pt-catolicas-rebatem/",
+      "checkedAt": "2026-12-27"
+    },
+    "https://vidaefamilia.org.br/?p=4305": {
+      "refId": "cnbb-nota-2010",
+      "archiveUrl": "https://web.archive.org/web/20260812181124/https://vidaefamilia.org.br/nota-da-cnbb-em-relacao-ao-momento-eleitoral/",
+      "timestamp": "20260812181124",
+      "via": "https://vidaefamilia.org.br/nota-da-cnbb-em-relacao-ao-momento-eleitoral/",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.aosfatos.org/noticias/lula-engana-ao-dizer-dilma-foi-absolvida-pedaladas/": {
+      "refId": "aosfatos-2023",
+      "archiveUrl": "https://web.archive.org/web/20261021135925/https://www.aosfatos.org/noticias/lula-engana-ao-dizer-dilma-foi-absolvida-pedaladas/",
+      "timestamp": "20261021135925",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.brasildefato.com.br/2017/06/04/gleisi-hoffmann-e-a-primeira-mulher-a-presidir-o-partido-dos-trabalhadores": {
+      "refId": "bdf-gleisi-2017",
+      "archiveUrl": "https://web.archive.org/web/20240703134117/https://www.brasildefato.com.br/2017/06/04/gleisi-hoffmann-e-a-primeira-mulher-a-presidir-o-partido-dos-trabalhadores/",
+      "timestamp": "20240703134117",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.camara.leg.br/noticias/497243-dilma-rousseff-perde-o-mandato-mas-podera-ocupar-funcoes-publicas": {
+      "refId": "camara-impeachment",
+      "archiveUrl": "https://web.archive.org/web/20210314174842/https://www.camara.leg.br/noticias/497243-dilma-rousseff-perde-o-mandato-mas-podera-ocupar-funcoes-publicas/",
+      "timestamp": "20210314174842",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.camara.leg.br/tv/427795-stf-absolve-oito-condenados-do-mensalao-do-crime-de-formacao-de-quadrilha/": {
+      "refId": "camara-quadrilha-2014",
+      "archiveUrl": "https://web.archive.org/web/20260929160331/https://www.camara.leg.br/tv/427795-stf-absolve-oito-condenados-do-mensalao-do-crime-de-formacao-de-quadrilha/",
+      "timestamp": "20260929160331",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cambridge.org/core/product/868C1E92009B8F1936AA5131A8A7FCEB": {
+      "refId": "tunon-2026",
+      "archiveUrl": "https://web.archive.org/web/20260225065735/https://www.cambridge.org/core/journals/american-political-science-review/article/when-the-church-votes-left-how-progressive-bishops-supported-the-workers-party-in-brazil/868C1E92009B8F1936AA5131A8A7FCEB",
+      "timestamp": "20260225065735",
+      "via": "https://www.cambridge.org/core/journals/american-political-science-review/article/when-the-church-votes-left-how-progressive-bishops-supported-the-workers-party-in-brazil/868C1E92009B8F1936AA5131A8A7FCEB",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cartacapital.com.br/justica/stf-anula-todas-as-condenacoes-de-jose-dirceu-na-lava-jato/": {
+      "refId": "carta-dirceu-2024",
+      "archiveUrl": "https://web.archive.org/web/20250916045259/https://www.cartacapital.com.br/justica/stf-anula-todas-as-condenacoes-de-jose-dirceu-na-lava-jato/",
+      "timestamp": "20250916045259",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cartacapital.com.br/politica/com-criticas-a-trump-e-foco-em-reeleicao-de-lula-pt-aprova-manifesto/": {
+      "refId": "carta-8-congresso",
+      "archiveUrl": "https://web.archive.org/web/20260427184258/https://www.cartacapital.com.br/politica/com-criticas-a-trump-e-foco-em-reeleicao-de-lula-pt-aprova-manifesto/",
+      "timestamp": "20260427184258",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cnnbrasil.com.br/eleicoes/com-78-mil-votos-jose-dirceu-nao-consegue-se-eleger-deputado-federal/": {
+      "refId": "cnn-dirceu-2026",
+      "archiveUrl": "https://web.archive.org/web/20261008194826/https://www.cnnbrasil.com.br/eleicoes/com-78-mil-votos-jose-dirceu-nao-consegue-se-eleger-deputado-federal/",
+      "timestamp": "20261008194826",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cnnbrasil.com.br/politica/edinho-silva-e-eleito-novo-presidente-nacional-do-pt/": {
+      "refId": "edinho-2025",
+      "archiveUrl": "https://web.archive.org/web/20250912195859/https://www.cnnbrasil.com.br/politica/edinho-silva-e-eleito-novo-presidente-nacional-do-pt/",
+      "timestamp": "20250912195859",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.cnnbrasil.com.br/politica/juiza-de-brasilia-rejeita-denuncia-contra-lula-sobre-sitio-de-atibaia/": {
+      "refId": "cnn-atibaia-2021",
+      "archiveUrl": "https://web.archive.org/web/20250801124116/https://www.cnnbrasil.com.br/politica/juiza-de-brasilia-rejeita-denuncia-contra-lula-sobre-sitio-de-atibaia/",
+      "timestamp": "20250801124116",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.congressoemfoco.com.br/noticia/2655/marina-silva-sai-do-pt-e-deve-se-filiar-ao-pv": {
+      "refId": "marina-2009",
+      "archiveUrl": "https://web.archive.org/web/20250911180806/https://www.congressoemfoco.com.br/noticia/2655/marina-silva-sai-do-pt-e-deve-se-filiar-ao-pv",
+      "timestamp": "20250911180806",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.congressoemfoco.com.br/noticia/53703/lula-foi-contra-a-criacao-do-pt-diz-ze-maria": {
+      "refId": "ze-maria-2014",
+      "archiveUrl": "https://web.archive.org/web/20260808055651/https://www.congressoemfoco.com.br/noticia/53703/lula-foi-contra-a-criacao-do-pt-diz-ze-maria",
+      "timestamp": "20260808055651",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.congressoemfoco.com.br/noticia/65534/debate-sobre-aborto-volta-a-dividir-o-pt": {
+      "refId": "aborto-pt-2008",
+      "archiveUrl": "https://web.archive.org/web/20260711203952/https://www.congressoemfoco.com.br/noticia/65534/debate-sobre-aborto-volta-a-dividir-o-pt",
+      "timestamp": "20260711203952",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.congressoemfoco.com.br/noticias/stf-concede-perdao-de-penas-a-todo-o-nucleo-politico-do-mensalao/": {
+      "refId": "indulto-2016",
+      "archiveUrl": "https://web.archive.org/web/20260614095957/https://www.congressoemfoco.com.br/noticia/46068/stf-concede-perdao-de-penas-a-todo-o-nucleo-politico-do-mensalao",
+      "timestamp": "20260614095957",
+      "via": "https://www.congressoemfoco.com.br/noticia/46068/stf-concede-perdao-de-penas-a-todo-o-nucleo-politico-do-mensalao",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.conjur.com.br/2015-mar-04/stf-extingue-pena-genoino-base-indulto-natalino/": {
+      "refId": "conjur-genoino-2015",
+      "archiveUrl": "https://web.archive.org/web/20250425194828/https://www.conjur.com.br/2015-mar-04/stf-extingue-pena-genoino-base-indulto-natalino/",
+      "timestamp": "20250425194828",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.conjur.com.br/2019-dez-31/novembro-prisao-instancia-derrubada-lula-solto/": {
+      "refId": "conjur-solto-2019",
+      "archiveUrl": "https://web.archive.org/web/20261013080211/https://conjur.com.br/2019-dez-31/novembro-prisao-instancia-derrubada-lula-solto/",
+      "timestamp": "20261013080211",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.conjur.com.br/2023-set-26/stf-rejeita-acoes-rito-impeachment-dilma-rousseff/": {
+      "refId": "conjur-stf-2023",
+      "archiveUrl": "https://web.archive.org/web/20231011224936/https://www.conjur.com.br/2023-set-26/stf-rejeita-acoes-rito-impeachment-dilma-rousseff",
+      "timestamp": "20231011224936",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/economia/com-perdas-em-corrupcao-petrobras-tem-prejuizo-de-r-21-bi-em-2014-e1yv4z1ebf3d75nzvtvzekaus/": {
+      "refId": "gazeta-petrobras-2015",
+      "archiveUrl": "https://web.archive.org/web/20151227150605/http://www.gazetadopovo.com.br/economia/com-perdas-em-corrupcao-petrobras-tem-prejuizo-de-r-21-bi-em-2014-e1yv4z1ebf3d75nzvtvzekaus",
+      "timestamp": "20151227150605",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/ideias/psol-20-anos-esquerda-raiz-pautas-identitarias/": {
+      "refId": "gazeta-psol",
+      "archiveUrl": "https://web.archive.org/web/20250721231607/https://www.gazetadopovo.com.br/ideias/psol-20-anos-esquerda-raiz-pautas-identitarias/",
+      "timestamp": "20250721231607",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/politica/republica/eleicoes-2018/tse-declara-lula-ficha-suja-e-barra-candidatura-a-presidente-asxph67p2se4b15e7h70aqgom/": {
+      "refId": "gazeta-tse-2018",
+      "archiveUrl": "https://web.archive.org/web/20191121194619/https://www.gazetadopovo.com.br/politica/republica/eleicoes-2018/tse-declara-lula-ficha-suja-e-barra-candidatura-a-presidente-asxph67p2se4b15e7h70aqgom/",
+      "timestamp": "20191121194619",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/republica/breves/justica-do-df-arquiva-caso-do-triplex-do-guaruja-atribuido-a-lula-na-lava-jato/": {
+      "refId": "gazeta-triplex-2022",
+      "archiveUrl": "https://web.archive.org/web/20261023111753/https://www.gazetadopovo.com.br/republica/breves/justica-do-df-arquiva-caso-do-triplex-do-guaruja-atribuido-a-lula-na-lava-jato/",
+      "timestamp": "20261023111753",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/republica/edinho-silva-novo-presidente-do-pt/": {
+      "refId": "gazeta-edinho-2025",
+      "archiveUrl": "https://web.archive.org/web/20261029202923/https://www.gazetadopovo.com.br/republica/edinho-silva-novo-presidente-do-pt/",
+      "timestamp": "20261029202923",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/republica/mpf-acaba-com-a-forca-tarefa-da-lava-jato-investigacao-continua-com-estrutura-reduzida/": {
+      "refId": "gazeta-forca-tarefa-2021",
+      "archiveUrl": "https://web.archive.org/web/20240914172344/https://www.gazetadopovo.com.br/republica/mpf-acaba-com-a-forca-tarefa-da-lava-jato-investigacao-continua-com-estrutura-reduzida/",
+      "timestamp": "20240914172344",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/republica/pgr-recorre-decisao-anulou-condenacoes-jose-dirceu/": {
+      "refId": "gazeta-dirceu-2024",
+      "archiveUrl": "https://web.archive.org/web/20250415194015/https://www.gazetadopovo.com.br/republica/pgr-recorre-decisao-anulou-condenacoes-jose-dirceu/",
+      "timestamp": "20250415194015",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/republica/tcu-afasta-responsabilidade-dilma-pedaladas-fiscais-2014/": {
+      "refId": "gazeta-tcu-2026",
+      "archiveUrl": "https://web.archive.org/web/20261221103051/https://www.gazetadopovo.com.br/republica/tcu-afasta-responsabilidade-dilma-pedaladas-fiscais-2014/",
+      "timestamp": "20261221103051",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.gazetadopovo.com.br/vida-publica/eleicoes/2010/panfleto-mostra-divergencia-dentro-da-igreja-catolica-00oe96d4mq382snenwmrtmj4e": {
+      "refId": "panfleto-2010",
+      "archiveUrl": "https://web.archive.org/web/20251215175245/https://www.gazetadopovo.com.br/vida-publica/eleicoes/2010/panfleto-mostra-divergencia-dentro-da-igreja-catolica-00oe96d4mq382snenwmrtmj4e/",
+      "timestamp": "20251215175245",
+      "via": "https://www.gazetadopovo.com.br/vida-publica/eleicoes/2010/panfleto-mostra-divergencia-dentro-da-igreja-catolica-00oe96d4mq382snenwmrtmj4e/",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.ipsnews.net/2009/08/brazil-former-environment-minister-shakes-up-political-scene/": {
+      "refId": "ips-marina-2009",
+      "archiveUrl": "https://web.archive.org/web/20261216192249/https://www.ipsnews.net/2009/08/brazil-former-environment-minister-shakes-up-political-scene/",
+      "timestamp": "20261216192249",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.jornalopcao.com.br/ultimas-noticias/senadora-gleisi-hoffmannn-e-eleita-presidente-nacional-do-pt-96499/": {
+      "refId": "opcao-gleisi-2017",
+      "archiveUrl": "https://web.archive.org/web/20220116194414/https://www.jornalopcao.com.br/ultimas-noticias/senadora-gleisi-hoffmannn-e-eleita-presidente-nacional-do-pt-96499/",
+      "timestamp": "20220116194414",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.marilia.unesp.br/Home/Pos-Graduacao/CienciasSociais/Dissertacoes/barbosa_ia_me_mar.pdf": {
+      "refId": "barbosa-2007",
+      "archiveUrl": "https://web.archive.org/web/20260405233420/https://www.marilia.unesp.br/Home/Pos-Graduacao/CienciasSociais/Dissertacoes/barbosa_ia_me_mar.pdf",
+      "timestamp": "20260405233420",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.metro1.com.br/noticias/eleicoes-2026/190464,tse-e-stf-descartam-anulacao-da-eleicao-apos-flavio-bolsonaro-contestar-resultado": {
+      "refId": "metro1-2026",
+      "archiveUrl": "https://web.archive.org/web/20261101053000/https://www.metro1.com.br/noticias/eleicoes-2026/190464,tse-e-stf-descartam-anulacao-da-eleicao-apos-flavio-bolsonaro-contestar-resultado",
+      "timestamp": "20261101053000",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/169687/supremo-conclui-julgamento-do-mensalao": {
+      "refId": "migalhas-ap470-2012",
+      "archiveUrl": "https://web.archive.org/web/20251118044001/https://www.migalhas.com.br/quentes/169687/supremo-conclui-julgamento-do-mensalao",
+      "timestamp": "20251118044001",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/227223/duque-e-vaccari-sao-condenados-por-envolvimento-em-esquema-da-lava-jato": {
+      "refId": "migalhas-vaccari-2015",
+      "archiveUrl": "https://web.archive.org/web/20260515071405/https://www.migalhas.com.br/quentes/227223/duque-e-vaccari-sao-condenados-por-envolvimento-em-esquema-da-lava-jato",
+      "timestamp": "20260515071405",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/239430/jose-dirceu-e-condenado-a-23-anos-na-lava-jato": {
+      "refId": "migalhas-dirceu-2016",
+      "archiveUrl": "https://web.archive.org/web/20260609084443/https://www.migalhas.com.br/quentes/239430/jose-dirceu-e-condenado-a-23-anos-na-lava-jato",
+      "timestamp": "20260609084443",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/266017/trf-da-4--regiao-aumenta-penas-de-dirceu-e-duque-e-absolve-vaccari": {
+      "refId": "migalhas-trf4-2017",
+      "archiveUrl": "https://web.archive.org/web/20260421230937/https://www.migalhas.com.br/quentes/266017/trf-da-4--regiao-aumenta-penas-de-dirceu-e-duque-e-absolve-vaccari",
+      "timestamp": "20260421230937",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/275378/lula-enfrenta-possibilidade-de-prisao-pela-3--vez--relembre": {
+      "refId": "migalhas-lula-1981",
+      "archiveUrl": "https://web.archive.org/web/20220705222018/https://www.migalhas.com.br/quentes/275378/lula-enfrenta-possibilidade-de-prisao-pela-3--vez--relembre",
+      "timestamp": "20220705222018",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/347494/stf-moro-foi-parcial-ao-condenar-lula": {
+      "refId": "migalhas-moro-2021",
+      "archiveUrl": "https://web.archive.org/web/20261024225446/https://www.migalhas.com.br/quentes/347494/stf-moro-foi-parcial-ao-condenar-lula",
+      "timestamp": "20261024225446",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/392191/trf-1-mantem-arquivada-acao-contra-dilma-rousseff-por-pedaladas": {
+      "refId": "migalhas-trf1-2023",
+      "archiveUrl": "https://web.archive.org/web/20260309153632/https://www.migalhas.com.br/quentes/392191/trf-1-mantem-arquivada-acao-contra-dilma-rousseff-por-pedaladas",
+      "timestamp": "20260309153632",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/407841/2-turma-do-stf-extingue-condenacao-da-lava-jato-contra-jose-dirceu": {
+      "refId": "migalhas-dirceu-2024",
+      "archiveUrl": "https://web.archive.org/web/20240521193217/https://www.migalhas.com.br/quentes/407841/2-turma-do-stf-extingue-condenacao-da-lava-jato-contra-jose-dirceu",
+      "timestamp": "20240521193217",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.migalhas.com.br/quentes/469299/apos-uma-decada-tcu-afasta-responsabilizacao-de-dilma-e-belchior": {
+      "refId": "migalhas-tcu-2026",
+      "archiveUrl": "https://web.archive.org/web/20261129165948/https://www.migalhas.com.br/quentes/469299/apos-uma-decada-tcu-afasta-responsabilizacao-de-dilma-e-belchior",
+      "timestamp": "20261129165948",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.udesc.br/arquivos/faed/id_cpmenu/6182/Vitor_Rollin_Prudencio_Disserta__o_16363812190968_6182.pdf": {
+      "refId": "prudencio-2021",
+      "archiveUrl": "https://web.archive.org/web/20260125070322/https://www.udesc.br/arquivos/faed/id_cpmenu/6182/Vitor_Rollin_Prudencio_Disserta__o_16363812190968_6182.pdf",
+      "timestamp": "20260125070322",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.vatican.va/content/benedict-xvi/pt/speeches/2010/october/documents/hf_ben-xvi_spe_20101028_ad-limina-brasile.html": {
+      "refId": "bento-2010",
+      "archiveUrl": "https://web.archive.org/web/20260623180541/https://www.vatican.va/content/benedict-xvi/pt/speeches/2010/october/documents/hf_ben-xvi_spe_20101028_ad-limina-brasile.html",
+      "timestamp": "20260623180541",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www.wsws.org/en/articles/2003/12/braz-d16.html": {
+      "refId": "wsws-2003",
+      "archiveUrl": "https://web.archive.org/web/20251014201430/https://www.wsws.org/en/articles/2003/12/braz-d16.html",
+      "timestamp": "20251014201430",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www12.senado.leg.br/noticias/materias/2014/10/26/dilma-e-reeleita-presidente-do-brasil": {
+      "refId": "senado-2014",
+      "archiveUrl": "https://web.archive.org/web/20261121113117/https://www12.senado.leg.br/noticias/materias/2014/10/26/dilma-e-reeleita-presidente-do-brasil",
+      "timestamp": "20261121113117",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www12.senado.leg.br/noticias/materias/2016/08/31/dilma-rousseff-perde-o-mandato-e-temer-e-confirmado-presidente": {
+      "refId": "senado-impeachment",
+      "archiveUrl": "https://web.archive.org/web/20261121213740/https://www12.senado.leg.br/noticias/materias/2016/08/31/dilma-rousseff-perde-o-mandato-e-temer-e-confirmado-presidente",
+      "timestamp": "20261121213740",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www12.senado.leg.br/noticias/materias/2022/10/30/lula-e-eleito-presidente-da-republica-pela-terceira-vez": {
+      "refId": "senado-2022",
+      "archiveUrl": "https://web.archive.org/web/20261223222539/https://www12.senado.leg.br/noticias/materias/2022/10/30/lula-e-eleito-presidente-da-republica-pela-terceira-vez",
+      "timestamp": "20261223222539",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca": {
+      "refId": "senado-camara-2026",
+      "archiveUrl": "https://web.archive.org/web/20261020012245/https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca",
+      "timestamp": "20261020012245",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-e-reeleito-para-quarto-mandato-de-presidente": {
+      "refId": "senado-2026",
+      "archiveUrl": "https://web.archive.org/web/20261224001332/https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-e-reeleito-para-quarto-mandato-de-presidente",
+      "timestamp": "20261224001332",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/jose-dirceu-de-oliveira-e-silva": {
+      "refId": "dhbb-dirceu",
+      "archiveUrl": "https://web.archive.org/web/20261124160604/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/jose-dirceu-de-oliveira-e-silva",
+      "timestamp": "20261124160604",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/luis-inacio-da-silva": {
+      "refId": "dhbb-lula",
+      "archiveUrl": "https://web.archive.org/web/20261104093017/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/luis-inacio-da-silva",
+      "timestamp": "20261104093017",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/central-unica-dos-trabalhadores-cut": {
+      "refId": "dhbb-cut",
+      "archiveUrl": "https://web.archive.org/web/20261011204738/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/central-unica-dos-trabalhadores-cut",
+      "timestamp": "20261011204738",
+      "checkedAt": "2026-12-27"
+    },
+    "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-tematico/partido-dos-trabalhadores-pt": {
+      "refId": "dhbb-pt",
+      "archiveUrl": "https://web.archive.org/web/20261012121348/https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/partido-dos-trabalhadores-pt",
+      "timestamp": "20261012121348",
+      "checkedAt": "2026-12-27"
+    }
+  }
+}

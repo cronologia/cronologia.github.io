@@ -61,6 +61,7 @@ const PROJECTS = [
   { id: 'santos', label: 'Saints', color: '#8a6a16', dark: '#5c460e', file: 'data/chronology.json' },
   { id: 'cristo', label: 'Jesus and the relics', color: '#4338a0', dark: '#2d2570', file: 'data/chronology.json' },
   { id: 'cdv', label: 'Centro Dom Vital', color: '#4d6127', dark: '#35431b', file: 'data/chronology.json' },
+  { id: 'partido', label: 'Partido dos Trabalhadores', color: '#a626b3', dark: '#74187f', file: 'data/chronology.json' },
 ];
 
 const ANALYTICS = `  <!-- Google tag (gtag.js) -->
@@ -171,6 +172,7 @@ const S = {
   // Suffix for years before the common era: a negative year is that many
   // years BCE (-4 is 4 BCE; there is no year 0), as in core#100.
   bce: 'BCE',
+  asOf: 'as of {date}',
   flagTitle: 'date not fully verified — see the project page',
   eventOne: 'event',
   eventMany: 'events',
@@ -242,6 +244,9 @@ function adaptStandard(data, id) {
     dateVerified: ev.dateVerified !== false,
     title: ev.title,
     text: ev.text || '',
+    // A status claim ("we found no ruling") is only true as of the day it was
+    // checked. The page's own generation date cannot stand in for it.
+    asOf: ev.asOf || null,
     link: `${SITE}/${id}/#chronology`,
     cited: (ev.sources || []).length > 0,
   }));
@@ -409,6 +414,15 @@ function langSwitch(lang, t) {
   return `<nav class="lang-switch" aria-label="${esc(t(S.langLabel))}">${links}</nav>`;
 }
 
+/** ' (as of 27 December 2026)' for an event that carries `asOf`, else ''. */
+function asOfNote(ev, lang, t) {
+  if (!ev.asOf) return '';
+  const locale = { en: 'en-GB', es: 'es', pt: 'pt-BR' }[lang] || lang;
+  const date = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' })
+    .format(new Date(`${ev.asOf}T00:00:00Z`));
+  return ` <span class="as-of">(${esc(t(S.asOf).replace('{date}', date))})</span>`;
+}
+
 function renderPage(lang, t, events, counts, matrix, generatedAt) {
   const chipCss = PROJECTS.map(
     (p) => `    .chip-${p.id} { --pc: ${p.color}; --pd: ${p.dark}; }\n    .ev-${p.id} { --pc: ${p.color}; --pd: ${p.dark}; border-left-color: ${p.color}; } .ev-${p.id} .ev-project { color: ${p.dark}; }`
@@ -433,7 +447,7 @@ function renderPage(lang, t, events, counts, matrix, generatedAt) {
         <div class="ev-body">
           <span class="ev-project">${esc(ev.projectLabel)}</span>
           <h3><a href="${esc(ev.link)}">${esc(stripMarkers(ev.title))}</a></h3>
-          ${ev.text ? `<p>${renderText(ev.text)}</p>` : ''}
+          ${ev.text ? `<p>${renderText(ev.text)}${asOfNote(ev, lang, t)}</p>` : ''}
         </div>
       </article>\n`;
   }

@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "title": "<Subject> — Cronologia",
+    "subtitle": "Chronology of <subject> (<years>)",
+    "description": "An open, source-referenced chronology of <subject>.",
+    "language": "en",
+    "siteUrl": "https://cronologia.github.io/PROJECT/",
+    "lastUpdated": "2026-01-01",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome.",
+    "layout": "river",
+    "threads": {
+      "note": "<visible editorial statement: these lanes are a reading of the chronology, not a neutral fact>",
+      "lanes": [
+        {
+          "id": "origins",
+          "label": "<first storyline>",
+          "basis": "<what grounds this lane — the actor's own periodization, a scholarly framework; cite it>",
+          "sources": [
+            "example-ref"
+          ]
+        },
+        {
+          "id": "reception",
+          "label": "<second storyline (attributed, not adopted)>",
+          "basis": "<a lane label prints verbatim, so it may carry a hedge>"
+        }
+      ]
+    },
+    "vizChips": [
+      {
+        "href": "#chronology",
+        "label": "📜 Chronology"
+      },
+      {
+        "href": "#lineage",
+        "label": "🌳 Genealogy"
+      },
+      {
+        "href": "#branch-timeline",
+        "label": "🚇 Divisions"
+      },
+      {
+        "href": "#numbers-chart",
+        "label": "📊 Numbers"
+      }
+    ]
+  },
+  "approvalLadder": {
+    "navLabel": "Church judgment",
+    "note": "<what was judged, by whom, and what was never ruled on>",
+    "stages": [
+      {
+        "label": "<diocesan inquiry — name the object if it is not the apparition>",
+        "when": "1971",
+        "who": "<the authority that acted>",
+        "status": "inconclusive",
+        "outcome": "<what the act says, quoted or closely paraphrased>",
+        "sources": [
+          "example-ref"
+        ]
+      },
+      {
+        "label": "<Rome — the feast and the shrine (not the apparition)>",
+        "when": "1975",
+        "status": "adjacent",
+        "outcome": "<an act of cult: it honours the devotion and does not rule on the event>",
+        "sources": [
+          "example-ref"
+        ]
+      },
+      {
+        "label": "<Rome — the apparition>",
+        "status": "not-found",
+        "noDocument": "<what was searched, and that no ruling was found>"
+      }
+    ]
+  },
+  "chronologySpine": {
+    "navLabel": "Over time",
+    "collapseAfter": 2
+  },
+  "facts": [
+    {
+      "label": "What it is",
+      "value": "<one-sentence neutral description>",
+      "sources": [
+        "example-ref"
+      ]
+    },
+    {
+      "label": "Founded",
+      "value": "<date, place — with the founding actor>",
+      "sources": [
+        "example-ref"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "example-event",
+      "year": 1970,
+      "date": "1970-01-01",
+      "dateVerified": true,
+      "place": "Rome, Italy",
+      "title": "<event>",
+      "text": "<one neutral sentence>",
+      "highlight": "<key event>",
+      "threads": [
+        "origins"
+      ],
+      "sources": [
+        "example-ref"
+      ],
+      "figures": [
+        "example-person"
+      ]
+    },
+    {
+      "id": "example-disputed-event",
+      "year": 1980,
+      "date": "1980",
+      "dateVerified": false,
+      "place": "Paris, France",
+      "title": "<event with uncertain date>",
+      "text": "<sources disagree — say how. Prose fields may cross-link the shared glossary with an inline marker, e.g. a [[latae-sententiae|latae sententiae]] penalty or plain [[schism]].>",
+      "dateNote": "<prose about the dating: which sources disagree, and what the date still rests on>",
+      "dateClaims": [
+        {
+          "year": 1979,
+          "by": "<who dates it to 1979, and from what evidence>",
+          "sources": [
+            "example-ref"
+          ]
+        },
+        {
+          "year": 1980,
+          "date": "1980-03",
+          "to": 1981,
+          "toDate": "1981-02-10",
+          "by": "<who gives a range — `to` closes it>",
+          "sources": [
+            "example-survey"
+          ]
+        }
+      ],
+      "threads": [
+        "origins",
+        "reception"
+      ],
+      "sources": [
+        "example-ref"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "example-person",
+      "name": "<name>",
+      "role": "<role, neutrally described; attribute any contested characterization>",
+      "dates": "b. 1950",
+      "country": "<country>",
+      "sources": [
+        "example-ref"
+      ],
+      "asOf": "2026-01-01"
+    }
+  ],
+  "organizations": [
+    {
+      "name": "<related organization>",
+      "founded": "1975",
+      "place": "<place>",
+      "relation": "<relationship to the subject — including what it is NOT, for common confusions>",
+      "sources": [
+        "example-ref"
+      ]
+    }
+  ],
+  "lineage": {
+    "heading": "Genealogy",
+    "navLabel": "Genealogy",
+    "note": "<who consecrated/initiated whom — and which links are NOT lineage. Attribute contested validity/status characterizations to who says so and when.>",
+    "trees": [
+      {
+        "title": "<main line — from <founder>>",
+        "summary": "<one-sentence orientation for this branch>",
+        "sources": [
+          "example-ref"
+        ],
+        "root": {
+          "name": "<founder>",
+          "detail": "<consecrated/initiated when, where, by whom>",
+          "sources": [
+            "example-ref"
+          ],
+          "children": [
+            {
+              "name": "<direct successor>",
+              "detail": "<place, date>",
+              "status": "<time-bounded status, attributed (e.g. 'X declared ... in YYYY; the group disputes it')>",
+              "sources": [
+                "example-ref"
+              ]
+            },
+            {
+              "name": "<associated figure — NOT a successor>",
+              "edge": "indirect",
+              "edgeLabel": "association, not consecration",
+              "detail": "<the indirect link, attributed — renders with a DASHED connector>",
+              "sources": [
+                "example-ref"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "<separate line — no connection to the main line>",
+        "separate": true,
+        "summary": "<included for disambiguation only; `separate: true` sets it apart visually>",
+        "sources": [
+          "example-ref"
+        ],
+        "root": {
+          "name": "<other founder>",
+          "detail": "<origin of this distinct line>",
+          "sources": [
+            "example-ref"
+          ]
+        }
+      }
+    ]
+  },
+  "branchTimeline": {
+    "heading": "Divisions at a glance",
+    "navLabel": "Divisions",
+    "note": "<how the organization's divisions forked over time; contested labels ('schism', 'expulsion') attributed to who uses them>",
+    "end": 2026,
+    "trunk": {
+      "id": "main",
+      "label": "<organization>",
+      "start": 1970,
+      "note": "<founding — date, place, actor>",
+      "sources": [
+        "example-ref"
+      ]
+    },
+    "branches": [
+      {
+        "id": "split-a",
+        "label": "<first split>",
+        "year": 1983,
+        "note": "<who left / was expelled and why — attributed>",
+        "sources": [
+          "example-ref"
+        ]
+      },
+      {
+        "id": "split-b",
+        "label": "<group that ended>",
+        "year": 1988,
+        "end": 2002,
+        "note": "<a branch with an `end` year (merged/reconciled/dissolved) renders a terminal dot>",
+        "sources": [
+          "example-ref"
+        ]
+      },
+      {
+        "id": "split-c",
+        "label": "<split from a split>",
+        "year": 2012,
+        "from": "split-a",
+        "note": "<`from` forks this branch off split-a's line instead of the trunk>",
+        "sources": [
+          "example-ref"
+        ]
+      }
+    ]
+  },
+  "numbersChart": {
+    "heading": "How big is it? — contested numbers",
+    "navLabel": "Numbers",
+    "note": "<two different questions, two different methods — e.g. a movement counts its own participants while an external survey estimates a population share. Both bear on 'how big is it', but they are not the same measurement.>",
+    "unitNote": "These series use different units and different methods (self-report vs. external survey). They are shown on separate axes and are NOT directly comparable — only their sources make either number meaningful. Contested numbers are never silently unified onto one scale.",
+    "series": [
+      {
+        "label": "<what this series measures — the movement's own estimate>",
+        "sourceLabel": "<who reported it — e.g. the movement itself, self-report>",
+        "unit": "million participants",
+        "axisMax": 4,
+        "sources": [
+          "example-ref"
+        ],
+        "points": [
+          {
+            "year": 1994,
+            "value": 3.8,
+            "display": "≈ 3.8 million participants (1994, self-reported)"
+          }
+        ]
+      },
+      {
+        "label": "<what this series measures — an external survey>",
+        "sourceLabel": "<who reported it — e.g. an independent survey organization>",
+        "unit": "% share",
+        "axisMax": 100,
+        "sources": [
+          "example-survey"
+        ],
+        "points": [
+          {
+            "year": 2006,
+            "value": 50,
+            "display": "≈ half of the population, by survey estimate"
+          }
+        ]
+      }
+    ]
+  },
+  "map": {
+    "navLabel": "Map",
+    "note": "<one sentence framing what the map claims — and what an unfilled country does not mean>",
+    "unlistedLabel": "not yet documented here",
+    "tiers": [
+      {
+        "id": "core",
+        "label": "<what the strongest tier asserts>"
+      },
+      {
+        "id": "presence",
+        "label": "<what the second tier asserts>"
+      }
+    ],
+    "countries": [
+      {
+        "code": "BR",
+        "name": "<country>",
+        "tier": "core",
+        "note": "<why it sits in this tier — cited>",
+        "sources": [
+          "example-ref"
+        ]
+      },
+      {
+        "code": "AR",
+        "name": "<country>",
+        "tier": "presence",
+        "note": "<why — cited>",
+        "sources": [
+          "example-ref"
+        ]
+      }
+    ]
+  },
+  "placesMap": {
+    "navLabel": "Map of events"
+  },
+  "catalogue": {
+    "navLabel": "Catalogue",
+    "intro": "<which objects are listed, and by what rule>",
+    "items": [
+      {
+        "id": "example-object",
+        "name": "<object>",
+        "site": "Paris, France",
+        "where": "<the building where it is kept>",
+        "object": "<what it is, neutrally>",
+        "visibility": "<when it can be seen>",
+        "attested": "<the first document that mentions it>",
+        "dating": "<any scientific dating, attributed>",
+        "church": "<acts of Church authorities about it>",
+        "sources": [
+          "example-ref"
+        ]
+      }
+    ]
+  },
+  "disambiguation": {
+    "note": "<why this subject is contested terrain>",
+    "items": [
+      {
+        "title": "<X ≠ Y>",
+        "text": "<the distinction people flatten, stated with attribution — e.g. [[sedevacantism]] is not the same as [[schism]] (link ids must exist in data/glossary-terms.json)>",
+        "sources": [
+          "example-ref"
+        ]
+      }
+    ]
+  },
+  "sourcing": {
+    "navLabel": "About the data"
+  },
+  "references": [
+    {
+      "id": "example-ref",
+      "title": "<title>",
+      "url": "https://example.org",
+      "publisher": "<publisher (perspective label if not obvious)>",
+      "type": "encyclopedia",
+      "author": "<Surname, Given>",
+      "issued": "2001-05",
+      "lang": "en",
+      "evidence": "<a few words copied from the page>"
+    },
+    {
+      "id": "example-survey",
+      "title": "<survey title — the external estimate>",
+      "url": "https://example.org/survey",
+      "publisher": "<independent survey organization>",
+      "publisherNote": "<what this source is, in the project's own voice — a perspective label, or why a dead link was accepted. Prose, and translated; the publisher above is a name, and is not.>",
+      "type": "report"
+    }
+  ]
+}

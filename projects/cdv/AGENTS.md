@@ -429,20 +429,20 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Working agreements
 
-1. **Edit data, not output.** Change `data/chronology.json`, run
-   `node build.js`, commit the regenerated `docs/` in the same change.
+1. **Edit data, not output.** Change `data/chronology.json`, then run
+   `node build-projects.js && node build-chronology.js && node build-index.js`
+   from the portal's root and commit the result with the data. `docs/` is
+   ignored here: the published copy is `/cdv/` at the root.
 2. **Keep the build green.** `node scripts/validate-data.js`, `node build.js`
    and `node --test` must all pass, in that order (some tests read the built
-   `docs/`); CI fails if `docs/` drifts.
+   `docs/`); CI (`projects.yml` at the root) fails if `/cdv/` drifts.
 3. **Cite every fact; flag every uncertainty; attribute every contested
    characterization.** The validator enforces non-empty `sources[]`.
 4. **A merged PR is finished** — branch fresh from `main` for new work.
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five rules of the `sourcing-rules` skill apply, with the subject rules above.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending

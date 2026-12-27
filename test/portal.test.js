@@ -112,3 +112,15 @@ test('a download that fails for a moment is tried again; a missing file is not',
   await assert.rejects(chronology.fetchJson('u', { wait: 1 }), /503 u/);
   assert.strictEqual(calls(), 5);
 });
+
+test('a dated status claim keeps its date on the combined timeline', () => {
+  const partido = JSON.parse(read('projects', 'partido', 'data', 'chronology.json'));
+  const dated = partido.events.filter((e) => e.asOf);
+  assert.ok(dated.length > 0);
+  for (const [lang, phrase] of [['en', 'as of '], ['es', 'situación al '], ['pt', 'situação em ']]) {
+    const html = read(lang, 'chronology', 'index.html');
+    const cards = html.split('<article class="ev ev-partido"').slice(1);
+    const shown = cards.filter((c) => c.split('</article>')[0].includes(`<span class="as-of">(${phrase}`));
+    assert.strictEqual(shown.length, dated.length, lang);
+  }
+});
