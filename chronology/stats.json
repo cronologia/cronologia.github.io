@@ -1,7 +1,7 @@
 {
-  "events": 939,
-  "projects": 24,
-  "generatedAt": "2026-12-26",
+  "events": 989,
+  "projects": 25,
+  "generatedAt": "2026-12-27",
   "years": {
     "fsp": [
       1990,
@@ -98,6 +98,10 @@
     "cristo": [
       -6,
       2026
+    ],
+    "cdv": [
+      1921,
+      1968
     ]
   }
 }

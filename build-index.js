@@ -129,6 +129,7 @@ const GROUPS = [
     cards: [
       { id: 'fsspx', cls: 'p-fsspx', title: 'Society of Saint Pius X', desc: 'The traditionalist priestly society founded by Marcel Lefebvre and its relationship with the Holy See — from Écône 1988 to the 2026 rupture, with the full episcopal genealogy of the traditionalist lines.' },
       { id: 'tfp', cls: 'p-tfp', title: 'TFP / Plinio Corrêa de Oliveira', desc: "The lay traditionalist movement founded in 1960 — the campaigns, the 1985 CNBB note, the succession dispute, and the two branches of today: the Heralds of the Gospel and the IPCO." },
+      { id: 'cdv', cls: 'p-cdv', title: 'Centro Dom Vital and Catholic Action', desc: 'Lay Catholics in Brazil, 1921–1968 — the review A Ordem, the Centro Dom Vital, the Catholic Electoral League and Catholic Action with its student branch — and the departures that lead on to the TFP, Ação Popular and Gustavo Corção’s Permanência.' },
       { id: 'rcc', cls: 'p-rcc', title: 'Catholic Charismatic Renewal', desc: "The Catholic Charismatic Renewal from the 1967 Duquesne Weekend to CHARIS — with the Brazilian movement: Rahm and Dougherty, Canção Nova, Shalom, the CNBB's 1994 guidelines and the media wave." },
       { id: 'tl', cls: 'p-tl', title: 'Liberation Theology', desc: 'The Latin American theological movement — Medellín, Gutiérrez, the Vatican instructions, the martyrs and the later reception — with a map of where its story happened.' },
       { id: 'celam', cls: 'p-celam', title: 'CELAM', desc: "The Latin American bishops' council as an institution — the five General Conferences (Rio to Aparecida), the assemblies, presidencies and reforms; the interpretation wars live in the TL project." },
@@ -195,14 +196,14 @@ const PRINCIPLES = [
 
 const S = {
   title: 'Cronologia — source-referenced chronologies of contested subjects',
-  metaDesc: 'Open, source-referenced chronologies of contested subjects in political and religious history — twenty-four projects covering movements and institutions of the Catholic Church, the Latin American left, the Traditionalist School, reported Marian apparitions and the Church judgments on them, the relics attributed to Christ, and the intellectuals between them. Every fact cited to a public source.',
+  metaDesc: 'Open, source-referenced chronologies of contested subjects in political and religious history — twenty-five projects covering movements and institutions of the Catholic Church, the Latin American left, the Traditionalist School, reported Marian apparitions and the Church judgments on them, the relics attributed to Christ, and the intellectuals between them. Every fact cited to a public source.',
   subtitle: 'Source-referenced chronologies of contested subjects',
   lead: 'Timelines of organizations, movements and reported events in political and religious history — centred on Latin America, and following subjects beyond it where their story goes. Every fact cited to a public source, every uncertain date flagged, every contested claim attributed to its author. On argued-about ground, a verifiable timeline is more useful than another opinion.',
   masterStrong: '⏳ Master chronology →',
   masterSpan: 'All {events} events of the {projects} projects on one filterable timeline — see the intersections side by side.',
   glossaryStrong: '📖 Shared glossary →',
   glossarySpan: 'Cited definitions of the recurring terms, one page per term, so every chronology links to the same stable explanation instead of redefining it.',
-  groupingStrong: 'Twenty-four chronologies, grouped by subject area.',
+  groupingStrong: 'Twenty-five chronologies, grouped by subject area.',
   groupingNote: 'The groups below are a navigational aid, not a claim about the subjects. Projects listed together are not thereby asserted to share a programme, an alliance, an origin or an identity — several of them are opposed to each other, and the datasets document that with sources. Each chronology stands on its own.',
   cardYears: 'Events {from}–{to}',
   bce: 'BCE',
@@ -323,6 +324,7 @@ ${ANALYTICS}
       --celam: #831843; --celam-dark: #5a0f2e;
       --puebla: #c2410c; --puebla-dark: #8a2d08;
       --tfp: #713f12; --tfp-dark: #4a290b;
+      --cdv: #4d6127; --cdv-dark: #35431b;
       --rcc: #be185d; --rcc-dark: #831244;
       --olavo: #7d5a1a; --olavo-dark: #4e3810;
       --guadalupe: #9c3848; --guadalupe-dark: #6e2733;
@@ -355,6 +357,7 @@ ${ANALYTICS}
         --celam-dark: oklch(from var(--celam) calc(l * .76) c h);
         --puebla-dark: oklch(from var(--puebla) calc(l * .76) c h);
         --tfp-dark: oklch(from var(--tfp) calc(l * .76) c h);
+        --cdv-dark: oklch(from var(--cdv) calc(l * .76) c h);
         --rcc-dark: oklch(from var(--rcc) calc(l * .76) c h);
         --olavo-dark: oklch(from var(--olavo) calc(l * .76) c h);
         --guadalupe-dark: oklch(from var(--guadalupe) calc(l * .76) c h);
@@ -406,6 +409,7 @@ ${ANALYTICS}
     .p-celam { --c: var(--celam); border-top-color: var(--celam); } .p-celam .years, .p-celam h3 { color: var(--celam-dark); }
     .p-puebla { --c: var(--puebla); border-top-color: var(--puebla); } .p-puebla .years, .p-puebla h3 { color: var(--puebla-dark); }
     .p-tfp { --c: var(--tfp); border-top-color: var(--tfp); } .p-tfp .years, .p-tfp h3 { color: var(--tfp-dark); }
+    .p-cdv { --c: var(--cdv); border-top-color: var(--cdv); } .p-cdv .years, .p-cdv h3 { color: var(--cdv-dark); }
     .p-rcc { --c: var(--rcc); border-top-color: var(--rcc); } .p-rcc .years, .p-rcc h3 { color: var(--rcc-dark); }
     .p-olavo { --c: var(--olavo); border-top-color: var(--olavo); } .p-olavo .years, .p-olavo h3 { color: var(--olavo-dark); }
     .p-guadalupe { --c: var(--guadalupe); border-top-color: var(--guadalupe); } .p-guadalupe .years, .p-guadalupe h3 { color: var(--guadalupe-dark); }

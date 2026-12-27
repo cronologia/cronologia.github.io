@@ -60,6 +60,7 @@ const PROJECTS = [
   { id: 'marioferreirasantos', label: 'Mário Ferreira dos Santos', color: '#7b2d5e', dark: '#521d3f', file: 'data/chronology.json' },
   { id: 'santos', label: 'Saints', color: '#8a6a16', dark: '#5c460e', file: 'data/chronology.json' },
   { id: 'cristo', label: 'Jesus and the relics', color: '#4338a0', dark: '#2d2570', file: 'data/chronology.json' },
+  { id: 'cdv', label: 'Centro Dom Vital', color: '#4d6127', dark: '#35431b', file: 'data/chronology.json' },
 ];
 
 const ANALYTICS = `  <!-- Google tag (gtag.js) -->
